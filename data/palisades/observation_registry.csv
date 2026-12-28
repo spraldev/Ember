@@ -1,0 +1,6 @@
+id,local_time,road,cross_street,direction,tmc_hint
+P1,2025-01-07T11:45:00-08:00,Sunset Blvd,Temescal Canyon Rd,EB,106+12327
+P2,2025-01-07T12:00:00-08:00,Temescal Canyon Rd,CA-1,SB,106-31229
+P3,2025-01-07T12:15:00-08:00,Sunset Blvd,Allenford Ave,EB,106+12329
+P4,2025-01-07T13:00:00-08:00,CA-1,Temescal Canyon Rd,SB,106-06057
+P5,2025-01-07T13:00:00-08:00,Entrada Dr,San Vicente Blvd,NB,106+16338

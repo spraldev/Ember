@@ -1,0 +1,6773 @@
+[
+  {
+    "closed_roads": [],
+    "index": 40,
+    "people": {
+      "accepted": 27,
+      "at_origin": 340,
+      "boarding": 2,
+      "transferring": 13,
+      "traveling": 12,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 8
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 0,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 9,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 17,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 25,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 43,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 47,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 61,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 26,
+        "road": 112,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 136,
+        "vehicles": 2
+      }
+    ],
+    "t_s": 1200.0,
+    "tick": 1200,
+    "vehicles": [
+      {
+        "id": 51,
+        "kind": "background",
+        "offset_m": 0.0,
+        "road": 0
+      },
+      {
+        "id": 52,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 17
+      },
+      {
+        "id": 53,
+        "kind": "household",
+        "offset_m": 34.4,
+        "road": 136
+      },
+      {
+        "id": 54,
+        "kind": "household",
+        "offset_m": 115.9,
+        "road": 0
+      },
+      {
+        "id": 56,
+        "kind": "household",
+        "offset_m": 200.0,
+        "road": 136
+      },
+      {
+        "id": 57,
+        "kind": "background",
+        "offset_m": 124.0,
+        "road": 61
+      },
+      {
+        "id": 58,
+        "kind": "fleet",
+        "offset_m": 100.0,
+        "road": 112
+      },
+      {
+        "id": 59,
+        "kind": "background",
+        "offset_m": 83.7,
+        "road": 43
+      },
+      {
+        "id": 60,
+        "kind": "household",
+        "offset_m": 136.7,
+        "road": 25
+      },
+      {
+        "id": 61,
+        "kind": "background",
+        "offset_m": 62.2,
+        "road": 9
+      },
+      {
+        "id": 62,
+        "kind": "background",
+        "offset_m": 33.0,
+        "road": 9
+      },
+      {
+        "id": 63,
+        "kind": "household",
+        "offset_m": 161.0,
+        "road": 47
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 41,
+    "people": {
+      "accepted": 33,
+      "at_origin": 337,
+      "boarding": 4,
+      "transferring": 14,
+      "traveling": 6,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 8
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 9,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 25,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 71,
+        "road": 37,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 17,
+        "road": 58,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 26,
+        "road": 76,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 79,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1230.0,
+    "tick": 1230,
+    "vehicles": [
+      {
+        "id": 57,
+        "kind": "background",
+        "offset_m": 50.0,
+        "road": 97
+      },
+      {
+        "id": 58,
+        "kind": "fleet",
+        "offset_m": 34.8,
+        "road": 76
+      },
+      {
+        "id": 59,
+        "kind": "background",
+        "offset_m": 11.7,
+        "road": 79
+      },
+      {
+        "id": 60,
+        "kind": "household",
+        "offset_m": 62.8,
+        "road": 37
+      },
+      {
+        "id": 61,
+        "kind": "background",
+        "offset_m": 195.9,
+        "road": 25
+      },
+      {
+        "id": 62,
+        "kind": "background",
+        "offset_m": 161.5,
+        "road": 25
+      },
+      {
+        "id": 63,
+        "kind": "household",
+        "offset_m": 89.3,
+        "road": 58
+      },
+      {
+        "id": 64,
+        "kind": "household",
+        "offset_m": 97.8,
+        "road": 37
+      },
+      {
+        "id": 65,
+        "kind": "background",
+        "offset_m": 33.0,
+        "road": 9
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 42,
+    "people": {
+      "accepted": 33,
+      "at_origin": 328,
+      "boarding": 3,
+      "transferring": 15,
+      "traveling": 15,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 8
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 6,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 9,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 23,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 25,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 37,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 26,
+        "road": 58,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 61,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 63,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 65,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1260.0,
+    "tick": 1260,
+    "vehicles": [
+      {
+        "id": 57,
+        "kind": "background",
+        "offset_m": 185.2,
+        "road": 115
+      },
+      {
+        "id": 58,
+        "kind": "fleet",
+        "offset_m": 162.1,
+        "road": 58
+      },
+      {
+        "id": 59,
+        "kind": "background",
+        "offset_m": 144.1,
+        "road": 97
+      },
+      {
+        "id": 60,
+        "kind": "household",
+        "offset_m": 197.9,
+        "road": 136
+      },
+      {
+        "id": 61,
+        "kind": "background",
+        "offset_m": 124.0,
+        "road": 61
+      },
+      {
+        "id": 62,
+        "kind": "background",
+        "offset_m": 91.3,
+        "road": 61
+      },
+      {
+        "id": 63,
+        "kind": "household",
+        "offset_m": 13.8,
+        "road": 37
+      },
+      {
+        "id": 65,
+        "kind": "background",
+        "offset_m": 161.5,
+        "road": 25
+      },
+      {
+        "id": 66,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 23
+      },
+      {
+        "id": 67,
+        "kind": "background",
+        "offset_m": 185.9,
+        "road": 9
+      },
+      {
+        "id": 68,
+        "kind": "household",
+        "offset_m": 62.0,
+        "road": 63
+      },
+      {
+        "id": 69,
+        "kind": "household",
+        "offset_m": 112.2,
+        "road": 6
+      },
+      {
+        "id": 70,
+        "kind": "household",
+        "offset_m": 61.0,
+        "road": 65
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 43,
+    "people": {
+      "accepted": 35,
+      "at_origin": 322,
+      "boarding": 1,
+      "transferring": 17,
+      "traveling": 13,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 14
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 9,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 17,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 19,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 53,
+        "road": 23,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 27,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 43,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 59,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 61,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 83,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 97,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1290.0,
+    "tick": 1290,
+    "vehicles": [
+      {
+        "id": 58,
+        "kind": "fleet",
+        "offset_m": 95.6,
+        "road": 23
+      },
+      {
+        "id": 59,
+        "kind": "background",
+        "offset_m": 98.8,
+        "road": 0
+      },
+      {
+        "id": 61,
+        "kind": "background",
+        "offset_m": 50.0,
+        "road": 97
+      },
+      {
+        "id": 62,
+        "kind": "background",
+        "offset_m": 22.5,
+        "road": 97
+      },
+      {
+        "id": 63,
+        "kind": "household",
+        "offset_m": 150.0,
+        "road": 136
+      },
+      {
+        "id": 65,
+        "kind": "background",
+        "offset_m": 91.3,
+        "road": 61
+      },
+      {
+        "id": 66,
+        "kind": "household",
+        "offset_m": 183.0,
+        "road": 19
+      },
+      {
+        "id": 67,
+        "kind": "background",
+        "offset_m": 112.5,
+        "road": 43
+      },
+      {
+        "id": 68,
+        "kind": "household",
+        "offset_m": 194.9,
+        "road": 59
+      },
+      {
+        "id": 69,
+        "kind": "household",
+        "offset_m": 45.9,
+        "road": 17
+      },
+      {
+        "id": 70,
+        "kind": "household",
+        "offset_m": 189.3,
+        "road": 83
+      },
+      {
+        "id": 71,
+        "kind": "household",
+        "offset_m": 13.4,
+        "road": 27
+      },
+      {
+        "id": 72,
+        "kind": "background",
+        "offset_m": 22.0,
+        "road": 9
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 44,
+    "people": {
+      "accepted": 40,
+      "at_origin": 311,
+      "boarding": 13,
+      "transferring": 13,
+      "traveling": 14,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 11
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 3,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 9,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 23,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 25,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 51,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 79,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 115,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 119,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 136,
+        "vehicles": 2
+      }
+    ],
+    "t_s": 1320.0,
+    "tick": 1320,
+    "vehicles": [
+      {
+        "id": 61,
+        "kind": "background",
+        "offset_m": 185.2,
+        "road": 115
+      },
+      {
+        "id": 62,
+        "kind": "background",
+        "offset_m": 150.0,
+        "road": 115
+      },
+      {
+        "id": 65,
+        "kind": "background",
+        "offset_m": 22.5,
+        "road": 97
+      },
+      {
+        "id": 66,
+        "kind": "household",
+        "offset_m": 111.5,
+        "road": 136
+      },
+      {
+        "id": 67,
+        "kind": "background",
+        "offset_m": 46.9,
+        "road": 79
+      },
+      {
+        "id": 68,
+        "kind": "household",
+        "offset_m": 123.4,
+        "road": 51
+      },
+      {
+        "id": 69,
+        "kind": "household",
+        "offset_m": 174.0,
+        "road": 136
+      },
+      {
+        "id": 70,
+        "kind": "household",
+        "offset_m": 113.8,
+        "road": 119
+      },
+      {
+        "id": 71,
+        "kind": "household",
+        "offset_m": 150.0,
+        "road": 23
+      },
+      {
+        "id": 72,
+        "kind": "background",
+        "offset_m": 150.0,
+        "road": 25
+      },
+      {
+        "id": 73,
+        "kind": "background",
+        "offset_m": 162.0,
+        "road": 9
+      },
+      {
+        "id": 74,
+        "kind": "household",
+        "offset_m": 111.0,
+        "road": 3
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 45,
+    "people": {
+      "accepted": 47,
+      "at_origin": 311,
+      "boarding": 4,
+      "transferring": 13,
+      "traveling": 16,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 11
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 9,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 17,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 21,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 27,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 43,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 45,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 61,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1350.0,
+    "tick": 1350,
+    "vehicles": [
+      {
+        "id": 65,
+        "kind": "background",
+        "offset_m": 150.0,
+        "road": 115
+      },
+      {
+        "id": 67,
+        "kind": "background",
+        "offset_m": 174.5,
+        "road": 97
+      },
+      {
+        "id": 70,
+        "kind": "household",
+        "offset_m": 66.7,
+        "road": 0
+      },
+      {
+        "id": 71,
+        "kind": "household",
+        "offset_m": 76.2,
+        "road": 17
+      },
+      {
+        "id": 72,
+        "kind": "background",
+        "offset_m": 77.5,
+        "road": 61
+      },
+      {
+        "id": 73,
+        "kind": "background",
+        "offset_m": 94.9,
+        "road": 43
+      },
+      {
+        "id": 74,
+        "kind": "household",
+        "offset_m": 39.3,
+        "road": 136
+      },
+      {
+        "id": 75,
+        "kind": "household",
+        "offset_m": 196.8,
+        "road": 27
+      },
+      {
+        "id": 76,
+        "kind": "household",
+        "offset_m": 46.8,
+        "road": 45
+      },
+      {
+        "id": 77,
+        "kind": "household",
+        "offset_m": 185.9,
+        "road": 17
+      },
+      {
+        "id": 78,
+        "kind": "background",
+        "offset_m": 150.0,
+        "road": 9
+      },
+      {
+        "id": 79,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 21
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 46,
+    "people": {
+      "accepted": 48,
+      "at_origin": 298,
+      "boarding": 11,
+      "transferring": 23,
+      "traveling": 7,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 15
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 21,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 37,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 41,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 43,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 79,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1380.0,
+    "tick": 1380,
+    "vehicles": [
+      {
+        "id": 67,
+        "kind": "background",
+        "offset_m": 133.3,
+        "road": 0
+      },
+      {
+        "id": 72,
+        "kind": "background",
+        "offset_m": 11.2,
+        "road": 97
+      },
+      {
+        "id": 73,
+        "kind": "background",
+        "offset_m": 23.4,
+        "road": 79
+      },
+      {
+        "id": 75,
+        "kind": "household",
+        "offset_m": 124.5,
+        "road": 21
+      },
+      {
+        "id": 76,
+        "kind": "household",
+        "offset_m": 174.5,
+        "road": 41
+      },
+      {
+        "id": 78,
+        "kind": "background",
+        "offset_m": 83.7,
+        "road": 43
+      },
+      {
+        "id": 79,
+        "kind": "household",
+        "offset_m": 138.4,
+        "road": 37
+      },
+      {
+        "id": 80,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 21
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 47,
+    "people": {
+      "accepted": 52,
+      "at_origin": 293,
+      "boarding": 6,
+      "transferring": 21,
+      "traveling": 15,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 15
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 9,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 29,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 35,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 47,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 50,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 52,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 79,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 107,
+        "road": 136,
+        "vehicles": 3
+      }
+    ],
+    "t_s": 1410.0,
+    "tick": 1410,
+    "vehicles": [
+      {
+        "id": 72,
+        "kind": "background",
+        "offset_m": 140.4,
+        "road": 115
+      },
+      {
+        "id": 73,
+        "kind": "background",
+        "offset_m": 150.0,
+        "road": 97
+      },
+      {
+        "id": 75,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 136
+      },
+      {
+        "id": 76,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 136
+      },
+      {
+        "id": 78,
+        "kind": "background",
+        "offset_m": 11.7,
+        "road": 79
+      },
+      {
+        "id": 80,
+        "kind": "household",
+        "offset_m": 34.4,
+        "road": 136
+      },
+      {
+        "id": 81,
+        "kind": "household",
+        "offset_m": 126.8,
+        "road": 52
+      },
+      {
+        "id": 82,
+        "kind": "household",
+        "offset_m": 163.8,
+        "road": 47
+      },
+      {
+        "id": 83,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 29
+      },
+      {
+        "id": 84,
+        "kind": "household",
+        "offset_m": 74.4,
+        "road": 35
+      },
+      {
+        "id": 85,
+        "kind": "background",
+        "offset_m": 50.0,
+        "road": 9
+      },
+      {
+        "id": 86,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 50
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 48,
+    "people": {
+      "accepted": 53,
+      "at_origin": 293,
+      "boarding": 5,
+      "transferring": 25,
+      "traveling": 11,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 15
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 25,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 37,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 41,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 54,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 58,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 67,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1440.0,
+    "tick": 1440,
+    "vehicles": [
+      {
+        "id": 73,
+        "kind": "background",
+        "offset_m": 114.9,
+        "road": 0
+      },
+      {
+        "id": 78,
+        "kind": "background",
+        "offset_m": 144.1,
+        "road": 97
+      },
+      {
+        "id": 81,
+        "kind": "household",
+        "offset_m": 61.0,
+        "road": 37
+      },
+      {
+        "id": 82,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 58
+      },
+      {
+        "id": 83,
+        "kind": "household",
+        "offset_m": 38.4,
+        "road": 41
+      },
+      {
+        "id": 84,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 54
+      },
+      {
+        "id": 85,
+        "kind": "background",
+        "offset_m": 184.4,
+        "road": 25
+      },
+      {
+        "id": 86,
+        "kind": "household",
+        "offset_m": 126.2,
+        "road": 67
+      },
+      {
+        "id": 87,
+        "kind": "background",
+        "offset_m": 13.4,
+        "road": 25
+      },
+      {
+        "id": 88,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 41
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 49,
+    "people": {
+      "accepted": 60,
+      "at_origin": 280,
+      "boarding": 11,
+      "transferring": 18,
+      "traveling": 12,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 19,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 142,
+        "road": 37,
+        "vehicles": 4
+      },
+      {
+        "fill_permille": 17,
+        "road": 43,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 45,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 61,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1470.0,
+    "tick": 1470,
+    "vehicles": [
+      {
+        "id": 78,
+        "kind": "background",
+        "offset_m": 98.8,
+        "road": 0
+      },
+      {
+        "id": 81,
+        "kind": "household",
+        "offset_m": 189.4,
+        "road": 136
+      },
+      {
+        "id": 82,
+        "kind": "household",
+        "offset_m": 26.9,
+        "road": 37
+      },
+      {
+        "id": 83,
+        "kind": "household",
+        "offset_m": 163.4,
+        "road": 37
+      },
+      {
+        "id": 84,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 37
+      },
+      {
+        "id": 85,
+        "kind": "background",
+        "offset_m": 112.0,
+        "road": 61
+      },
+      {
+        "id": 86,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 45
+      },
+      {
+        "id": 87,
+        "kind": "background",
+        "offset_m": 150.0,
+        "road": 43
+      },
+      {
+        "id": 88,
+        "kind": "household",
+        "offset_m": 137.5,
+        "road": 37
+      },
+      {
+        "id": 89,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 19
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 50,
+    "people": {
+      "accepted": 69,
+      "at_origin": 278,
+      "boarding": 2,
+      "transferring": 12,
+      "traveling": 20,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 17,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 53,
+        "road": 21,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 29,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 41,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 53,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 79,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 107,
+        "road": 136,
+        "vehicles": 3
+      }
+    ],
+    "t_s": 1500.0,
+    "tick": 1500,
+    "vehicles": [
+      {
+        "id": 82,
+        "kind": "household",
+        "offset_m": 161.0,
+        "road": 136
+      },
+      {
+        "id": 84,
+        "kind": "household",
+        "offset_m": 200.0,
+        "road": 136
+      },
+      {
+        "id": 85,
+        "kind": "background",
+        "offset_m": 45.0,
+        "road": 97
+      },
+      {
+        "id": 86,
+        "kind": "household",
+        "offset_m": 188.5,
+        "road": 41
+      },
+      {
+        "id": 87,
+        "kind": "background",
+        "offset_m": 76.2,
+        "road": 79
+      },
+      {
+        "id": 89,
+        "kind": "household",
+        "offset_m": 37.5,
+        "road": 136
+      },
+      {
+        "id": 90,
+        "kind": "household",
+        "offset_m": 150.0,
+        "road": 29
+      },
+      {
+        "id": 91,
+        "kind": "household",
+        "offset_m": 141.3,
+        "road": 53
+      },
+      {
+        "id": 92,
+        "kind": "household",
+        "offset_m": 186.7,
+        "road": 17
+      },
+      {
+        "id": 93,
+        "kind": "fleet",
+        "offset_m": 150.0,
+        "road": 21
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 51,
+    "people": {
+      "accepted": 73,
+      "at_origin": 269,
+      "boarding": 8,
+      "transferring": 18,
+      "traveling": 13,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 25,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 41,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 53,
+        "road": 57,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 72,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 115,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1530.0,
+    "tick": 1530,
+    "vehicles": [
+      {
+        "id": 85,
+        "kind": "background",
+        "offset_m": 173.5,
+        "road": 115
+      },
+      {
+        "id": 86,
+        "kind": "household",
+        "offset_m": 113.5,
+        "road": 136
+      },
+      {
+        "id": 87,
+        "kind": "background",
+        "offset_m": 0.0,
+        "road": 115
+      },
+      {
+        "id": 90,
+        "kind": "household",
+        "offset_m": 83.0,
+        "road": 41
+      },
+      {
+        "id": 91,
+        "kind": "household",
+        "offset_m": 72.5,
+        "road": 72
+      },
+      {
+        "id": 93,
+        "kind": "fleet",
+        "offset_m": 84.4,
+        "road": 57
+      },
+      {
+        "id": 94,
+        "kind": "household",
+        "offset_m": 174.4,
+        "road": 25
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 52,
+    "people": {
+      "accepted": 78,
+      "at_origin": 264,
+      "boarding": 2,
+      "transferring": 14,
+      "traveling": 23,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 9,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 21,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 23,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 37,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 45,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 53,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 57,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 53,
+        "road": 93,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1560.0,
+    "tick": 1560,
+    "vehicles": [
+      {
+        "id": 87,
+        "kind": "background",
+        "offset_m": 189.0,
+        "road": 0
+      },
+      {
+        "id": 90,
+        "kind": "household",
+        "offset_m": 11.5,
+        "road": 136
+      },
+      {
+        "id": 91,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 37
+      },
+      {
+        "id": 93,
+        "kind": "fleet",
+        "offset_m": 12.0,
+        "road": 93
+      },
+      {
+        "id": 94,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 37
+      },
+      {
+        "id": 95,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 45
+      },
+      {
+        "id": 96,
+        "kind": "household",
+        "offset_m": 196.8,
+        "road": 23
+      },
+      {
+        "id": 97,
+        "kind": "household",
+        "offset_m": 197.8,
+        "road": 53
+      },
+      {
+        "id": 98,
+        "kind": "household",
+        "offset_m": 191.3,
+        "road": 21
+      },
+      {
+        "id": 99,
+        "kind": "background",
+        "offset_m": 50.0,
+        "road": 9
+      },
+      {
+        "id": 100,
+        "kind": "background",
+        "offset_m": 44.0,
+        "road": 9
+      },
+      {
+        "id": 101,
+        "kind": "household",
+        "offset_m": 33.0,
+        "road": 57
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 53,
+    "people": {
+      "accepted": 78,
+      "at_origin": 259,
+      "boarding": 3,
+      "transferring": 21,
+      "traveling": 20,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 17,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 25,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 41,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 59,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 72,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 73,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 101,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 53,
+        "road": 111,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 136,
+        "vehicles": 2
+      }
+    ],
+    "t_s": 1590.0,
+    "tick": 1590,
+    "vehicles": [
+      {
+        "id": 91,
+        "kind": "household",
+        "offset_m": 133.1,
+        "road": 136
+      },
+      {
+        "id": 93,
+        "kind": "fleet",
+        "offset_m": 145.0,
+        "road": 111
+      },
+      {
+        "id": 95,
+        "kind": "household",
+        "offset_m": 136.7,
+        "road": 41
+      },
+      {
+        "id": 96,
+        "kind": "household",
+        "offset_m": 124.5,
+        "road": 17
+      },
+      {
+        "id": 97,
+        "kind": "household",
+        "offset_m": 125.0,
+        "road": 72
+      },
+      {
+        "id": 98,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 136
+      },
+      {
+        "id": 99,
+        "kind": "background",
+        "offset_m": 184.4,
+        "road": 25
+      },
+      {
+        "id": 100,
+        "kind": "background",
+        "offset_m": 172.9,
+        "road": 25
+      },
+      {
+        "id": 101,
+        "kind": "household",
+        "offset_m": 161.5,
+        "road": 73
+      },
+      {
+        "id": 102,
+        "kind": "household",
+        "offset_m": 161.7,
+        "road": 59
+      },
+      {
+        "id": 103,
+        "kind": "household",
+        "offset_m": 98.9,
+        "road": 101
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 54,
+    "people": {
+      "accepted": 81,
+      "at_origin": 259,
+      "boarding": 1,
+      "transferring": 23,
+      "traveling": 17,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 26,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 31,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 37,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 51,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 59,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 61,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1620.0,
+    "tick": 1620,
+    "vehicles": [
+      {
+        "id": 93,
+        "kind": "fleet",
+        "offset_m": 99.5,
+        "road": 0
+      },
+      {
+        "id": 95,
+        "kind": "household",
+        "offset_m": 62.8,
+        "road": 136
+      },
+      {
+        "id": 97,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 37
+      },
+      {
+        "id": 99,
+        "kind": "background",
+        "offset_m": 112.0,
+        "road": 61
+      },
+      {
+        "id": 100,
+        "kind": "background",
+        "offset_m": 100.0,
+        "road": 61
+      },
+      {
+        "id": 101,
+        "kind": "household",
+        "offset_m": 91.3,
+        "road": 51
+      },
+      {
+        "id": 102,
+        "kind": "household",
+        "offset_m": 62.2,
+        "road": 51
+      },
+      {
+        "id": 103,
+        "kind": "household",
+        "offset_m": 25.6,
+        "road": 115
+      },
+      {
+        "id": 104,
+        "kind": "household",
+        "offset_m": 196.8,
+        "road": 59
+      },
+      {
+        "id": 105,
+        "kind": "household",
+        "offset_m": 111.7,
+        "road": 31
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 55,
+    "people": {
+      "accepted": 91,
+      "at_origin": 254,
+      "boarding": 1,
+      "transferring": 22,
+      "traveling": 10,
+      "unloading": 3,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 9,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 17,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 21,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 23,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 37,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 97,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 71,
+        "road": 136,
+        "vehicles": 2
+      }
+    ],
+    "t_s": 1650.0,
+    "tick": 1650,
+    "vehicles": [
+      {
+        "id": 97,
+        "kind": "household",
+        "offset_m": 186.8,
+        "road": 136
+      },
+      {
+        "id": 99,
+        "kind": "background",
+        "offset_m": 45.0,
+        "road": 97
+      },
+      {
+        "id": 100,
+        "kind": "background",
+        "offset_m": 33.7,
+        "road": 97
+      },
+      {
+        "id": 102,
+        "kind": "household",
+        "offset_m": 162.0,
+        "road": 136
+      },
+      {
+        "id": 104,
+        "kind": "household",
+        "offset_m": 124.5,
+        "road": 37
+      },
+      {
+        "id": 105,
+        "kind": "household",
+        "offset_m": 44.1,
+        "road": 23
+      },
+      {
+        "id": 106,
+        "kind": "household",
+        "offset_m": 148.9,
+        "road": 17
+      },
+      {
+        "id": 107,
+        "kind": "household",
+        "offset_m": 186.7,
+        "road": 21
+      },
+      {
+        "id": 108,
+        "kind": "background",
+        "offset_m": 33.0,
+        "road": 9
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 56,
+    "people": {
+      "accepted": 92,
+      "at_origin": 253,
+      "boarding": 1,
+      "transferring": 28,
+      "traveling": 4,
+      "unloading": 3,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 19,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 25,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 115,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1680.0,
+    "tick": 1680,
+    "vehicles": [
+      {
+        "id": 99,
+        "kind": "background",
+        "offset_m": 173.5,
+        "road": 115
+      },
+      {
+        "id": 100,
+        "kind": "background",
+        "offset_m": 161.7,
+        "road": 115
+      },
+      {
+        "id": 105,
+        "kind": "household",
+        "offset_m": 173.0,
+        "road": 19
+      },
+      {
+        "id": 107,
+        "kind": "household",
+        "offset_m": 112.8,
+        "road": 136
+      },
+      {
+        "id": 108,
+        "kind": "background",
+        "offset_m": 161.5,
+        "road": 25
+      },
+      {
+        "id": 109,
+        "kind": "household",
+        "offset_m": 198.9,
+        "road": 97
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 57,
+    "people": {
+      "accepted": 102,
+      "at_origin": 252,
+      "boarding": 2,
+      "transferring": 23,
+      "traveling": 2,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 9,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 25,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 61,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 44,
+        "road": 128,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1710.0,
+    "tick": 1710,
+    "vehicles": [
+      {
+        "id": 100,
+        "kind": "background",
+        "offset_m": 0.0,
+        "road": 128
+      },
+      {
+        "id": 105,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 136
+      },
+      {
+        "id": 108,
+        "kind": "background",
+        "offset_m": 91.3,
+        "road": 61
+      },
+      {
+        "id": 109,
+        "kind": "household",
+        "offset_m": 170.3,
+        "road": 0
+      },
+      {
+        "id": 110,
+        "kind": "background",
+        "offset_m": 85.1,
+        "road": 25
+      },
+      {
+        "id": 111,
+        "kind": "fleet",
+        "offset_m": 39.8,
+        "road": 128
+      },
+      {
+        "id": 112,
+        "kind": "background",
+        "offset_m": 185.9,
+        "road": 9
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 58,
+    "people": {
+      "accepted": 107,
+      "at_origin": 246,
+      "boarding": 4,
+      "transferring": 20,
+      "traveling": 4,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 9,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 29,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 43,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 61,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 68,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 101,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 26,
+        "road": 112,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 113,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1740.0,
+    "tick": 1740,
+    "vehicles": [
+      {
+        "id": 100,
+        "kind": "background",
+        "offset_m": 126.7,
+        "road": 113
+      },
+      {
+        "id": 108,
+        "kind": "background",
+        "offset_m": 22.5,
+        "road": 97
+      },
+      {
+        "id": 110,
+        "kind": "background",
+        "offset_m": 12.2,
+        "road": 61
+      },
+      {
+        "id": 111,
+        "kind": "fleet",
+        "offset_m": 164.0,
+        "road": 112
+      },
+      {
+        "id": 112,
+        "kind": "background",
+        "offset_m": 112.5,
+        "road": 43
+      },
+      {
+        "id": 113,
+        "kind": "background",
+        "offset_m": 173.9,
+        "road": 9
+      },
+      {
+        "id": 114,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 68
+      },
+      {
+        "id": 115,
+        "kind": "household",
+        "offset_m": 198.9,
+        "road": 29
+      },
+      {
+        "id": 116,
+        "kind": "household",
+        "offset_m": 33.0,
+        "road": 101
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 59,
+    "people": {
+      "accepted": 116,
+      "at_origin": 242,
+      "boarding": 2,
+      "transferring": 11,
+      "traveling": 10,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 9,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 23,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 41,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 43,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 26,
+        "road": 76,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 79,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 81,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 111,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 117,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 127,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1770.0,
+    "tick": 1770,
+    "vehicles": [
+      {
+        "id": 100,
+        "kind": "background",
+        "offset_m": 50.0,
+        "road": 127
+      },
+      {
+        "id": 108,
+        "kind": "background",
+        "offset_m": 150.0,
+        "road": 115
+      },
+      {
+        "id": 110,
+        "kind": "background",
+        "offset_m": 145.9,
+        "road": 79
+      },
+      {
+        "id": 111,
+        "kind": "fleet",
+        "offset_m": 100.0,
+        "road": 76
+      },
+      {
+        "id": 112,
+        "kind": "background",
+        "offset_m": 46.9,
+        "road": 79
+      },
+      {
+        "id": 113,
+        "kind": "background",
+        "offset_m": 100.0,
+        "road": 43
+      },
+      {
+        "id": 114,
+        "kind": "household",
+        "offset_m": 38.4,
+        "road": 81
+      },
+      {
+        "id": 115,
+        "kind": "household",
+        "offset_m": 125.6,
+        "road": 41
+      },
+      {
+        "id": 116,
+        "kind": "household",
+        "offset_m": 161.5,
+        "road": 117
+      },
+      {
+        "id": 117,
+        "kind": "household",
+        "offset_m": 111.7,
+        "road": 23
+      },
+      {
+        "id": 118,
+        "kind": "background",
+        "offset_m": 127.5,
+        "road": 9
+      },
+      {
+        "id": 119,
+        "kind": "background",
+        "offset_m": 44.0,
+        "road": 9
+      },
+      {
+        "id": 120,
+        "kind": "household",
+        "offset_m": 33.0,
+        "road": 111
+      }
+    ]
+  },
+  {
+    "closed_roads": [],
+    "index": 60,
+    "people": {
+      "accepted": 123,
+      "at_origin": 241,
+      "boarding": 1,
+      "transferring": 4,
+      "traveling": 12,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 17,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 25,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 26,
+        "road": 40,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 43,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 79,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 115,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 127,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1800.0,
+    "tick": 1800,
+    "vehicles": [
+      {
+        "id": 110,
+        "kind": "background",
+        "offset_m": 74.0,
+        "road": 115
+      },
+      {
+        "id": 111,
+        "kind": "fleet",
+        "offset_m": 27.3,
+        "road": 40
+      },
+      {
+        "id": 112,
+        "kind": "background",
+        "offset_m": 174.5,
+        "road": 97
+      },
+      {
+        "id": 113,
+        "kind": "background",
+        "offset_m": 35.2,
+        "road": 79
+      },
+      {
+        "id": 114,
+        "kind": "household",
+        "offset_m": 163.4,
+        "road": 79
+      },
+      {
+        "id": 115,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 136
+      },
+      {
+        "id": 116,
+        "kind": "household",
+        "offset_m": 126.9,
+        "road": 0
+      },
+      {
+        "id": 117,
+        "kind": "household",
+        "offset_m": 44.1,
+        "road": 17
+      },
+      {
+        "id": 118,
+        "kind": "background",
+        "offset_m": 61.2,
+        "road": 43
+      },
+      {
+        "id": 119,
+        "kind": "background",
+        "offset_m": 172.9,
+        "road": 25
+      },
+      {
+        "id": 120,
+        "kind": "household",
+        "offset_m": 161.5,
+        "road": 127
+      },
+      {
+        "id": 121,
+        "kind": "household",
+        "offset_m": 146.8,
+        "road": 115
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 61,
+    "people": {
+      "accepted": 125,
+      "at_origin": 231,
+      "boarding": 4,
+      "transferring": 9,
+      "traveling": 8,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 25
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 53,
+        "road": 23,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 61,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 122,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 136,
+        "vehicles": 2
+      }
+    ],
+    "t_s": 1830.0,
+    "tick": 1830,
+    "vehicles": [
+      {
+        "id": 111,
+        "kind": "fleet",
+        "offset_m": 161.2,
+        "road": 23
+      },
+      {
+        "id": 112,
+        "kind": "background",
+        "offset_m": 133.3,
+        "road": 0
+      },
+      {
+        "id": 113,
+        "kind": "background",
+        "offset_m": 162.3,
+        "road": 97
+      },
+      {
+        "id": 114,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 115
+      },
+      {
+        "id": 117,
+        "kind": "household",
+        "offset_m": 173.0,
+        "road": 136
+      },
+      {
+        "id": 118,
+        "kind": "background",
+        "offset_m": 190.3,
+        "road": 61
+      },
+      {
+        "id": 119,
+        "kind": "background",
+        "offset_m": 100.0,
+        "road": 61
+      },
+      {
+        "id": 122,
+        "kind": "household",
+        "offset_m": 97.8,
+        "road": 136
+      },
+      {
+        "id": 123,
+        "kind": "household",
+        "offset_m": 83.0,
+        "road": 122
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 62,
+    "people": {
+      "accepted": 127,
+      "at_origin": 227,
+      "boarding": 5,
+      "transferring": 13,
+      "traveling": 6,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 24
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 52,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 97,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 132,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1860.0,
+    "tick": 1860,
+    "vehicles": [
+      {
+        "id": 113,
+        "kind": "background",
+        "offset_m": 131.0,
+        "road": 0
+      },
+      {
+        "id": 118,
+        "kind": "background",
+        "offset_m": 122.1,
+        "road": 97
+      },
+      {
+        "id": 119,
+        "kind": "background",
+        "offset_m": 33.7,
+        "road": 97
+      },
+      {
+        "id": 123,
+        "kind": "household",
+        "offset_m": 11.5,
+        "road": 132
+      },
+      {
+        "id": 124,
+        "kind": "household",
+        "offset_m": 196.8,
+        "road": 52
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 63,
+    "people": {
+      "accepted": 127,
+      "at_origin": 226,
+      "boarding": 1,
+      "transferring": 13,
+      "traveling": 11,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 24
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 0,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 37,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 50,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 93,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1890.0,
+    "tick": 1890,
+    "vehicles": [
+      {
+        "id": 118,
+        "kind": "background",
+        "offset_m": 66.7,
+        "road": 0
+      },
+      {
+        "id": 119,
+        "kind": "background",
+        "offset_m": 161.7,
+        "road": 115
+      },
+      {
+        "id": 123,
+        "kind": "household",
+        "offset_m": 195.0,
+        "road": 0
+      },
+      {
+        "id": 124,
+        "kind": "household",
+        "offset_m": 124.5,
+        "road": 37
+      },
+      {
+        "id": 125,
+        "kind": "household",
+        "offset_m": 177.5,
+        "road": 50
+      },
+      {
+        "id": 126,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 93
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 64,
+    "people": {
+      "accepted": 127,
+      "at_origin": 212,
+      "boarding": 11,
+      "transferring": 19,
+      "traveling": 9,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 24
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 62,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 79,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 110,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1920.0,
+    "tick": 1920,
+    "vehicles": [
+      {
+        "id": 125,
+        "kind": "household",
+        "offset_m": 111.2,
+        "road": 62
+      },
+      {
+        "id": 126,
+        "kind": "household",
+        "offset_m": 176.2,
+        "road": 110
+      },
+      {
+        "id": 127,
+        "kind": "household",
+        "offset_m": 162.2,
+        "road": 79
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 65,
+    "people": {
+      "accepted": 134,
+      "at_origin": 212,
+      "boarding": 1,
+      "transferring": 12,
+      "traveling": 19,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 24
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 17,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 41,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 73,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 132,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1950.0,
+    "tick": 1950,
+    "vehicles": [
+      {
+        "id": 125,
+        "kind": "household",
+        "offset_m": 40.3,
+        "road": 41
+      },
+      {
+        "id": 126,
+        "kind": "household",
+        "offset_m": 148.7,
+        "road": 0
+      },
+      {
+        "id": 127,
+        "kind": "household",
+        "offset_m": 95.9,
+        "road": 115
+      },
+      {
+        "id": 128,
+        "kind": "household",
+        "offset_m": 40.3,
+        "road": 132
+      },
+      {
+        "id": 129,
+        "kind": "household",
+        "offset_m": 47.8,
+        "road": 17
+      },
+      {
+        "id": 130,
+        "kind": "household",
+        "offset_m": 41.3,
+        "road": 73
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 66,
+    "people": {
+      "accepted": 140,
+      "at_origin": 200,
+      "boarding": 5,
+      "transferring": 14,
+      "traveling": 15,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 28
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 37,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 69,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 75,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 107,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 1980.0,
+    "tick": 1980,
+    "vehicles": [
+      {
+        "id": 125,
+        "kind": "household",
+        "offset_m": 172.1,
+        "road": 37
+      },
+      {
+        "id": 129,
+        "kind": "household",
+        "offset_m": 175.0,
+        "road": 136
+      },
+      {
+        "id": 130,
+        "kind": "household",
+        "offset_m": 172.5,
+        "road": 69
+      },
+      {
+        "id": 131,
+        "kind": "household",
+        "offset_m": 62.2,
+        "road": 107
+      },
+      {
+        "id": 132,
+        "kind": "household",
+        "offset_m": 33.0,
+        "road": 75
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 67,
+    "people": {
+      "accepted": 140,
+      "at_origin": 189,
+      "boarding": 8,
+      "transferring": 21,
+      "traveling": 16,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 28
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 92,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 99,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 124,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2010.0,
+    "tick": 2010,
+    "vehicles": [
+      {
+        "id": 130,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 136
+      },
+      {
+        "id": 131,
+        "kind": "household",
+        "offset_m": 195.9,
+        "road": 124
+      },
+      {
+        "id": 132,
+        "kind": "household",
+        "offset_m": 161.5,
+        "road": 92
+      },
+      {
+        "id": 133,
+        "kind": "household",
+        "offset_m": 113.1,
+        "road": 99
+      },
+      {
+        "id": 134,
+        "kind": "household",
+        "offset_m": 186.7,
+        "road": 115
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 68,
+    "people": {
+      "accepted": 146,
+      "at_origin": 178,
+      "boarding": 6,
+      "transferring": 23,
+      "traveling": 21,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 28
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 21,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 32,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 53,
+        "road": 39,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 68,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 110,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 115,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 117,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2040.0,
+    "tick": 2040,
+    "vehicles": [
+      {
+        "id": 131,
+        "kind": "household",
+        "offset_m": 167.8,
+        "road": 0
+      },
+      {
+        "id": 132,
+        "kind": "household",
+        "offset_m": 91.3,
+        "road": 115
+      },
+      {
+        "id": 133,
+        "kind": "household",
+        "offset_m": 49.0,
+        "road": 115
+      },
+      {
+        "id": 135,
+        "kind": "household",
+        "offset_m": 23.9,
+        "road": 117
+      },
+      {
+        "id": 136,
+        "kind": "household",
+        "offset_m": 163.8,
+        "road": 32
+      },
+      {
+        "id": 137,
+        "kind": "fleet",
+        "offset_m": 13.8,
+        "road": 39
+      },
+      {
+        "id": 138,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 110
+      },
+      {
+        "id": 139,
+        "kind": "household",
+        "offset_m": 86.7,
+        "road": 21
+      },
+      {
+        "id": 140,
+        "kind": "household",
+        "offset_m": 194.0,
+        "road": 68
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 69,
+    "people": {
+      "accepted": 146,
+      "at_origin": 171,
+      "boarding": 8,
+      "transferring": 31,
+      "traveling": 18,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 28
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 45,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 49,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 53,
+        "road": 57,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 67,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 83,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 92,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 115,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2070.0,
+    "tick": 2070,
+    "vehicles": [
+      {
+        "id": 135,
+        "kind": "household",
+        "offset_m": 150.0,
+        "road": 115
+      },
+      {
+        "id": 136,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 45
+      },
+      {
+        "id": 137,
+        "kind": "fleet",
+        "offset_m": 150.0,
+        "road": 57
+      },
+      {
+        "id": 138,
+        "kind": "household",
+        "offset_m": 138.4,
+        "road": 115
+      },
+      {
+        "id": 139,
+        "kind": "household",
+        "offset_m": 12.8,
+        "road": 136
+      },
+      {
+        "id": 140,
+        "kind": "household",
+        "offset_m": 122.9,
+        "road": 83
+      },
+      {
+        "id": 141,
+        "kind": "household",
+        "offset_m": 161.7,
+        "road": 67
+      },
+      {
+        "id": 142,
+        "kind": "household",
+        "offset_m": 97.8,
+        "road": 49
+      },
+      {
+        "id": 143,
+        "kind": "household",
+        "offset_m": 41.3,
+        "road": 92
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 70,
+    "people": {
+      "accepted": 154,
+      "at_origin": 164,
+      "boarding": 1,
+      "transferring": 29,
+      "traveling": 26,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 28
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 1,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 37,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 41,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 45,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 49,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 53,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 55,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 61,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 86,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 53,
+        "road": 92,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 97,
+        "vehicles": 2
+      }
+    ],
+    "t_s": 2100.0,
+    "tick": 2100,
+    "vehicles": [
+      {
+        "id": 136,
+        "kind": "household",
+        "offset_m": 26.9,
+        "road": 37
+      },
+      {
+        "id": 137,
+        "kind": "fleet",
+        "offset_m": 76.9,
+        "road": 92
+      },
+      {
+        "id": 138,
+        "kind": "household",
+        "offset_m": 165.7,
+        "road": 1
+      },
+      {
+        "id": 140,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 97
+      },
+      {
+        "id": 141,
+        "kind": "household",
+        "offset_m": 94.1,
+        "road": 45
+      },
+      {
+        "id": 142,
+        "kind": "household",
+        "offset_m": 25.0,
+        "road": 41
+      },
+      {
+        "id": 143,
+        "kind": "household",
+        "offset_m": 172.5,
+        "road": 97
+      },
+      {
+        "id": 144,
+        "kind": "household",
+        "offset_m": 173.9,
+        "road": 61
+      },
+      {
+        "id": 145,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 49
+      },
+      {
+        "id": 146,
+        "kind": "household",
+        "offset_m": 163.8,
+        "road": 86
+      },
+      {
+        "id": 147,
+        "kind": "household",
+        "offset_m": 12.2,
+        "road": 55
+      },
+      {
+        "id": 148,
+        "kind": "household",
+        "offset_m": 194.0,
+        "road": 53
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 71,
+    "people": {
+      "accepted": 161,
+      "at_origin": 155,
+      "boarding": 1,
+      "transferring": 22,
+      "traveling": 31,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 32
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 37,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 45,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 51,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 72,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 83,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 97,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 99,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 113,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 44,
+        "road": 115,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2130.0,
+    "tick": 2130,
+    "vehicles": [
+      {
+        "id": 136,
+        "kind": "household",
+        "offset_m": 161.0,
+        "road": 136
+      },
+      {
+        "id": 137,
+        "kind": "fleet",
+        "offset_m": 11.0,
+        "road": 115
+      },
+      {
+        "id": 138,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 113
+      },
+      {
+        "id": 140,
+        "kind": "household",
+        "offset_m": 183.7,
+        "road": 115
+      },
+      {
+        "id": 141,
+        "kind": "household",
+        "offset_m": 23.0,
+        "road": 37
+      },
+      {
+        "id": 142,
+        "kind": "household",
+        "offset_m": 150.0,
+        "road": 37
+      },
+      {
+        "id": 143,
+        "kind": "household",
+        "offset_m": 133.3,
+        "road": 0
+      },
+      {
+        "id": 144,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 97
+      },
+      {
+        "id": 145,
+        "kind": "household",
+        "offset_m": 183.7,
+        "road": 45
+      },
+      {
+        "id": 146,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 99
+      },
+      {
+        "id": 147,
+        "kind": "household",
+        "offset_m": 145.9,
+        "road": 51
+      },
+      {
+        "id": 148,
+        "kind": "household",
+        "offset_m": 122.9,
+        "road": 72
+      },
+      {
+        "id": 149,
+        "kind": "household",
+        "offset_m": 198.9,
+        "road": 83
+      },
+      {
+        "id": 150,
+        "kind": "household",
+        "offset_m": 133.0,
+        "road": 97
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 72,
+    "people": {
+      "accepted": 169,
+      "at_origin": 152,
+      "boarding": 4,
+      "transferring": 23,
+      "traveling": 21,
+      "unloading": 1,
+      "unresolved": 0,
+      "waiting": 32
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 0,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 71,
+        "road": 37,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 127,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2160.0,
+    "tick": 2160,
+    "vehicles": [
+      {
+        "id": 138,
+        "kind": "household",
+        "offset_m": 35.7,
+        "road": 127
+      },
+      {
+        "id": 141,
+        "kind": "household",
+        "offset_m": 150.0,
+        "road": 136
+      },
+      {
+        "id": 144,
+        "kind": "household",
+        "offset_m": 48.0,
+        "road": 0
+      },
+      {
+        "id": 145,
+        "kind": "household",
+        "offset_m": 111.7,
+        "road": 37
+      },
+      {
+        "id": 146,
+        "kind": "household",
+        "offset_m": 26.9,
+        "road": 115
+      },
+      {
+        "id": 148,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 37
+      },
+      {
+        "id": 149,
+        "kind": "household",
+        "offset_m": 125.6,
+        "road": 97
+      },
+      {
+        "id": 150,
+        "kind": "household",
+        "offset_m": 82.7,
+        "road": 0
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 73,
+    "people": {
+      "accepted": 177,
+      "at_origin": 148,
+      "boarding": 5,
+      "transferring": 30,
+      "traveling": 8,
+      "unloading": 1,
+      "unresolved": 0,
+      "waiting": 33
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 1,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 127,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2190.0,
+    "tick": 2190,
+    "vehicles": [
+      {
+        "id": 146,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 1
+      },
+      {
+        "id": 148,
+        "kind": "household",
+        "offset_m": 183.7,
+        "road": 136
+      },
+      {
+        "id": 149,
+        "kind": "household",
+        "offset_m": 66.7,
+        "road": 0
+      },
+      {
+        "id": 151,
+        "kind": "household",
+        "offset_m": 147.8,
+        "road": 127
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 74,
+    "people": {
+      "accepted": 184,
+      "at_origin": 142,
+      "boarding": 2,
+      "transferring": 29,
+      "traveling": 12,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 33
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 71,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 83,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 106,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 128,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 132,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2220.0,
+    "tick": 2220,
+    "vehicles": [
+      {
+        "id": 146,
+        "kind": "household",
+        "offset_m": 184.1,
+        "road": 128
+      },
+      {
+        "id": 152,
+        "kind": "household",
+        "offset_m": 40.3,
+        "road": 106
+      },
+      {
+        "id": 153,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 132
+      },
+      {
+        "id": 154,
+        "kind": "household",
+        "offset_m": 198.9,
+        "road": 71
+      },
+      {
+        "id": 155,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 83
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 75,
+    "people": {
+      "accepted": 184,
+      "at_origin": 129,
+      "boarding": 8,
+      "transferring": 29,
+      "traveling": 19,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 33
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 75,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 89,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 93,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 101,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 111,
+        "vehicles": 2
+      }
+    ],
+    "t_s": 2250.0,
+    "tick": 2250,
+    "vehicles": [
+      {
+        "id": 146,
+        "kind": "household",
+        "offset_m": 111.9,
+        "road": 111
+      },
+      {
+        "id": 152,
+        "kind": "household",
+        "offset_m": 172.0,
+        "road": 111
+      },
+      {
+        "id": 153,
+        "kind": "household",
+        "offset_m": 181.6,
+        "road": 0
+      },
+      {
+        "id": 154,
+        "kind": "household",
+        "offset_m": 125.6,
+        "road": 93
+      },
+      {
+        "id": 155,
+        "kind": "household",
+        "offset_m": 176.2,
+        "road": 101
+      },
+      {
+        "id": 156,
+        "kind": "household",
+        "offset_m": 198.9,
+        "road": 75
+      },
+      {
+        "id": 157,
+        "kind": "household",
+        "offset_m": 174.4,
+        "road": 89
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 76,
+    "people": {
+      "accepted": 193,
+      "at_origin": 129,
+      "boarding": 2,
+      "transferring": 22,
+      "traveling": 23,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 33
+    },
+    "roads": [
+      {
+        "fill_permille": 53,
+        "road": 0,
+        "vehicles": 3
+      },
+      {
+        "fill_permille": 35,
+        "road": 71,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 111,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 127,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 132,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2280.0,
+    "tick": 2280,
+    "vehicles": [
+      {
+        "id": 146,
+        "kind": "household",
+        "offset_m": 60.8,
+        "road": 0
+      },
+      {
+        "id": 152,
+        "kind": "household",
+        "offset_m": 133.3,
+        "road": 0
+      },
+      {
+        "id": 154,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 127
+      },
+      {
+        "id": 155,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 132
+      },
+      {
+        "id": 156,
+        "kind": "household",
+        "offset_m": 125.6,
+        "road": 97
+      },
+      {
+        "id": 157,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 111
+      },
+      {
+        "id": 158,
+        "kind": "household",
+        "offset_m": 85.1,
+        "road": 0
+      },
+      {
+        "id": 159,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 115
+      },
+      {
+        "id": 160,
+        "kind": "household",
+        "offset_m": 173.9,
+        "road": 71
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 77,
+    "people": {
+      "accepted": 208,
+      "at_origin": 122,
+      "boarding": 9,
+      "transferring": 20,
+      "traveling": 10,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 33
+    },
+    "roads": [
+      {
+        "fill_permille": 53,
+        "road": 0,
+        "vehicles": 3
+      },
+      {
+        "fill_permille": 35,
+        "road": 93,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2310.0,
+    "tick": 2310,
+    "vehicles": [
+      {
+        "id": 156,
+        "kind": "household",
+        "offset_m": 66.7,
+        "road": 0
+      },
+      {
+        "id": 157,
+        "kind": "household",
+        "offset_m": 49.1,
+        "road": 0
+      },
+      {
+        "id": 159,
+        "kind": "household",
+        "offset_m": 186.2,
+        "road": 0
+      },
+      {
+        "id": 160,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 93
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 78,
+    "people": {
+      "accepted": 213,
+      "at_origin": 116,
+      "boarding": 6,
+      "transferring": 23,
+      "traveling": 9,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 35
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 63,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 121,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2340.0,
+    "tick": 2340,
+    "vehicles": [
+      {
+        "id": 160,
+        "kind": "household",
+        "offset_m": 35.2,
+        "road": 115
+      },
+      {
+        "id": 161,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 121
+      },
+      {
+        "id": 162,
+        "kind": "household",
+        "offset_m": 13.8,
+        "road": 63
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 79,
+    "people": {
+      "accepted": 213,
+      "at_origin": 113,
+      "boarding": 3,
+      "transferring": 25,
+      "traveling": 13,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 35
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 58,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 70,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 83,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 104,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 115,
+        "vehicles": 2
+      }
+    ],
+    "t_s": 2370.0,
+    "tick": 2370,
+    "vehicles": [
+      {
+        "id": 161,
+        "kind": "household",
+        "offset_m": 36.7,
+        "road": 115
+      },
+      {
+        "id": 162,
+        "kind": "household",
+        "offset_m": 150.0,
+        "road": 58
+      },
+      {
+        "id": 163,
+        "kind": "household",
+        "offset_m": 113.1,
+        "road": 115
+      },
+      {
+        "id": 164,
+        "kind": "household",
+        "offset_m": 185.1,
+        "road": 83
+      },
+      {
+        "id": 165,
+        "kind": "household",
+        "offset_m": 135.9,
+        "road": 70
+      },
+      {
+        "id": 166,
+        "kind": "household",
+        "offset_m": 174.4,
+        "road": 104
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 80,
+    "people": {
+      "accepted": 215,
+      "at_origin": 109,
+      "boarding": 3,
+      "transferring": 30,
+      "traveling": 8,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 37,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 55,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 101,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 117,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 122,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2400.0,
+    "tick": 2400,
+    "vehicles": [
+      {
+        "id": 162,
+        "kind": "household",
+        "offset_m": 76.9,
+        "road": 37
+      },
+      {
+        "id": 164,
+        "kind": "household",
+        "offset_m": 112.2,
+        "road": 117
+      },
+      {
+        "id": 165,
+        "kind": "household",
+        "offset_m": 62.5,
+        "road": 55
+      },
+      {
+        "id": 166,
+        "kind": "household",
+        "offset_m": 86.7,
+        "road": 117
+      },
+      {
+        "id": 167,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 101
+      },
+      {
+        "id": 168,
+        "kind": "household",
+        "offset_m": 122.0,
+        "road": 122
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 81,
+    "people": {
+      "accepted": 228,
+      "at_origin": 105,
+      "boarding": 4,
+      "transferring": 20,
+      "traveling": 8,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 0,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 51,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 117,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 121,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 132,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2430.0,
+    "tick": 2430,
+    "vehicles": [
+      {
+        "id": 164,
+        "kind": "household",
+        "offset_m": 62.7,
+        "road": 0
+      },
+      {
+        "id": 165,
+        "kind": "household",
+        "offset_m": 196.9,
+        "road": 51
+      },
+      {
+        "id": 166,
+        "kind": "household",
+        "offset_m": 17.5,
+        "road": 0
+      },
+      {
+        "id": 167,
+        "kind": "household",
+        "offset_m": 187.5,
+        "road": 117
+      },
+      {
+        "id": 168,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 132
+      },
+      {
+        "id": 169,
+        "kind": "household",
+        "offset_m": 146.8,
+        "road": 121
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 82,
+    "people": {
+      "accepted": 236,
+      "at_origin": 93,
+      "boarding": 9,
+      "transferring": 16,
+      "traveling": 11,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 79,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 122,
+        "vehicles": 2
+      }
+    ],
+    "t_s": 2460.0,
+    "tick": 2460,
+    "vehicles": [
+      {
+        "id": 167,
+        "kind": "household",
+        "offset_m": 152.3,
+        "road": 0
+      },
+      {
+        "id": 169,
+        "kind": "household",
+        "offset_m": 74.5,
+        "road": 115
+      },
+      {
+        "id": 170,
+        "kind": "household",
+        "offset_m": 185.9,
+        "road": 122
+      },
+      {
+        "id": 171,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 79
+      },
+      {
+        "id": 172,
+        "kind": "household",
+        "offset_m": 122.0,
+        "road": 122
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 83,
+    "people": {
+      "accepted": 238,
+      "at_origin": 93,
+      "boarding": 1,
+      "transferring": 18,
+      "traveling": 15,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 41,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 85,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 97,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 99,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 71,
+        "road": 132,
+        "vehicles": 2
+      }
+    ],
+    "t_s": 2490.0,
+    "tick": 2490,
+    "vehicles": [
+      {
+        "id": 170,
+        "kind": "household",
+        "offset_m": 112.5,
+        "road": 132
+      },
+      {
+        "id": 171,
+        "kind": "household",
+        "offset_m": 138.4,
+        "road": 97
+      },
+      {
+        "id": 172,
+        "kind": "household",
+        "offset_m": 50.0,
+        "road": 132
+      },
+      {
+        "id": 173,
+        "kind": "household",
+        "offset_m": 196.8,
+        "road": 99
+      },
+      {
+        "id": 174,
+        "kind": "household",
+        "offset_m": 26.8,
+        "road": 97
+      },
+      {
+        "id": 175,
+        "kind": "household",
+        "offset_m": 150.0,
+        "road": 41
+      },
+      {
+        "id": 176,
+        "kind": "household",
+        "offset_m": 73.9,
+        "road": 85
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 84,
+    "people": {
+      "accepted": 245,
+      "at_origin": 92,
+      "boarding": 0,
+      "transferring": 17,
+      "traveling": 11,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 79,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 111,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 115,
+        "vehicles": 2
+      },
+      {
+        "fill_permille": 35,
+        "road": 122,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2520.0,
+    "tick": 2520,
+    "vehicles": [
+      {
+        "id": 171,
+        "kind": "household",
+        "offset_m": 85.6,
+        "road": 0
+      },
+      {
+        "id": 173,
+        "kind": "household",
+        "offset_m": 124.5,
+        "road": 115
+      },
+      {
+        "id": 174,
+        "kind": "household",
+        "offset_m": 161.0,
+        "road": 115
+      },
+      {
+        "id": 175,
+        "kind": "household",
+        "offset_m": 87.5,
+        "road": 136
+      },
+      {
+        "id": 176,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 79
+      },
+      {
+        "id": 177,
+        "kind": "household",
+        "offset_m": 173.9,
+        "road": 122
+      },
+      {
+        "id": 178,
+        "kind": "household",
+        "offset_m": 112.2,
+        "road": 111
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 85,
+    "people": {
+      "accepted": 248,
+      "at_origin": 92,
+      "boarding": 0,
+      "transferring": 21,
+      "traveling": 4,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 132,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2550.0,
+    "tick": 2550,
+    "vehicles": [
+      {
+        "id": 176,
+        "kind": "household",
+        "offset_m": 135.2,
+        "road": 97
+      },
+      {
+        "id": 177,
+        "kind": "household",
+        "offset_m": 100.0,
+        "road": 132
+      },
+      {
+        "id": 178,
+        "kind": "household",
+        "offset_m": 62.6,
+        "road": 0
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 86,
+    "people": {
+      "accepted": 252,
+      "at_origin": 86,
+      "boarding": 5,
+      "transferring": 19,
+      "traveling": 3,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 71,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2580.0,
+    "tick": 2580,
+    "vehicles": [
+      {
+        "id": 176,
+        "kind": "household",
+        "offset_m": 83.9,
+        "road": 0
+      },
+      {
+        "id": 179,
+        "kind": "household",
+        "offset_m": 61.0,
+        "road": 71
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 87,
+    "people": {
+      "accepted": 256,
+      "at_origin": 82,
+      "boarding": 0,
+      "transferring": 17,
+      "traveling": 10,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 63,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 73,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 79,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 88,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 107,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2610.0,
+    "tick": 2610,
+    "vehicles": [
+      {
+        "id": 179,
+        "kind": "household",
+        "offset_m": 189.3,
+        "road": 88
+      },
+      {
+        "id": 180,
+        "kind": "household",
+        "offset_m": 113.1,
+        "road": 63
+      },
+      {
+        "id": 181,
+        "kind": "household",
+        "offset_m": 73.9,
+        "road": 79
+      },
+      {
+        "id": 182,
+        "kind": "household",
+        "offset_m": 23.9,
+        "road": 73
+      },
+      {
+        "id": 183,
+        "kind": "household",
+        "offset_m": 83.0,
+        "road": 107
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 88,
+    "people": {
+      "accepted": 262,
+      "at_origin": 82,
+      "boarding": 0,
+      "transferring": 11,
+      "traveling": 10,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 35,
+        "road": 41,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 69,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 127,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2640.0,
+    "tick": 2640,
+    "vehicles": [
+      {
+        "id": 179,
+        "kind": "household",
+        "offset_m": 113.8,
+        "road": 97
+      },
+      {
+        "id": 180,
+        "kind": "household",
+        "offset_m": 49.0,
+        "road": 41
+      },
+      {
+        "id": 181,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 115
+      },
+      {
+        "id": 182,
+        "kind": "household",
+        "offset_m": 150.0,
+        "road": 69
+      },
+      {
+        "id": 183,
+        "kind": "household",
+        "offset_m": 11.5,
+        "road": 127
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 89,
+    "people": {
+      "accepted": 269,
+      "at_origin": 71,
+      "boarding": 1,
+      "transferring": 4,
+      "traveling": 20,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 53,
+        "road": 0,
+        "vehicles": 3
+      },
+      {
+        "fill_permille": 35,
+        "road": 37,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 89,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 119,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 136,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2670.0,
+    "tick": 2670,
+    "vehicles": [
+      {
+        "id": 179,
+        "kind": "household",
+        "offset_m": 66.7,
+        "road": 0
+      },
+      {
+        "id": 180,
+        "kind": "household",
+        "offset_m": 175.6,
+        "road": 37
+      },
+      {
+        "id": 181,
+        "kind": "household",
+        "offset_m": 183.8,
+        "road": 0
+      },
+      {
+        "id": 182,
+        "kind": "household",
+        "offset_m": 85.2,
+        "road": 136
+      },
+      {
+        "id": 183,
+        "kind": "household",
+        "offset_m": 195.0,
+        "road": 0
+      },
+      {
+        "id": 184,
+        "kind": "household",
+        "offset_m": 174.4,
+        "road": 115
+      },
+      {
+        "id": 185,
+        "kind": "household",
+        "offset_m": 150.0,
+        "road": 89
+      },
+      {
+        "id": 186,
+        "kind": "household",
+        "offset_m": 122.0,
+        "road": 119
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 90,
+    "people": {
+      "accepted": 271,
+      "at_origin": 71,
+      "boarding": 1,
+      "transferring": 12,
+      "traveling": 10,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 111,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 17,
+        "road": 128,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2700.0,
+    "tick": 2700,
+    "vehicles": [
+      {
+        "id": 181,
+        "kind": "household",
+        "offset_m": 161.1,
+        "road": 128
+      },
+      {
+        "id": 185,
+        "kind": "household",
+        "offset_m": 84.4,
+        "road": 111
+      },
+      {
+        "id": 186,
+        "kind": "household",
+        "offset_m": 66.7,
+        "road": 0
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 91,
+    "people": {
+      "accepted": 273,
+      "at_origin": 67,
+      "boarding": 1,
+      "transferring": 14,
+      "traveling": 10,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 86,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 111,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2730.0,
+    "tick": 2730,
+    "vehicles": [
+      {
+        "id": 181,
+        "kind": "household",
+        "offset_m": 89.7,
+        "road": 111
+      },
+      {
+        "id": 185,
+        "kind": "household",
+        "offset_m": 16.4,
+        "road": 0
+      },
+      {
+        "id": 187,
+        "kind": "household",
+        "offset_m": 74.4,
+        "road": 86
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 92,
+    "people": {
+      "accepted": 273,
+      "at_origin": 67,
+      "boarding": 1,
+      "transferring": 18,
+      "traveling": 6,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      },
+      {
+        "fill_permille": 35,
+        "road": 99,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2760.0,
+    "tick": 2760,
+    "vehicles": [
+      {
+        "id": 181,
+        "kind": "household",
+        "offset_m": 19.1,
+        "road": 0
+      },
+      {
+        "id": 187,
+        "kind": "household",
+        "offset_m": 0.0,
+        "road": 99
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 93,
+    "people": {
+      "accepted": 273,
+      "at_origin": 67,
+      "boarding": 1,
+      "transferring": 20,
+      "traveling": 4,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 97,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2790.0,
+    "tick": 2790,
+    "vehicles": [
+      {
+        "id": 187,
+        "kind": "household",
+        "offset_m": 135.9,
+        "road": 97
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 94,
+    "people": {
+      "accepted": 283,
+      "at_origin": 67,
+      "boarding": 1,
+      "transferring": 10,
+      "traveling": 4,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 0,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2820.0,
+    "tick": 2820,
+    "vehicles": [
+      {
+        "id": 187,
+        "kind": "household",
+        "offset_m": 84.3,
+        "road": 0
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 95,
+    "people": {
+      "accepted": 287,
+      "at_origin": 67,
+      "boarding": 0,
+      "transferring": 10,
+      "traveling": 1,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [
+      {
+        "fill_permille": 17,
+        "road": 115,
+        "vehicles": 1
+      }
+    ],
+    "t_s": 2850.0,
+    "tick": 2850,
+    "vehicles": [
+      {
+        "id": 188,
+        "kind": "household",
+        "offset_m": 162.2,
+        "road": 115
+      }
+    ]
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 96,
+    "people": {
+      "accepted": 291,
+      "at_origin": 67,
+      "boarding": 0,
+      "transferring": 7,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [],
+    "t_s": 2880.0,
+    "tick": 2880,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 97,
+    "people": {
+      "accepted": 293,
+      "at_origin": 67,
+      "boarding": 0,
+      "transferring": 5,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 37
+    },
+    "roads": [],
+    "t_s": 2910.0,
+    "tick": 2910,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 98,
+    "people": {
+      "accepted": 293,
+      "at_origin": 66,
+      "boarding": 0,
+      "transferring": 5,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 38
+    },
+    "roads": [],
+    "t_s": 2940.0,
+    "tick": 2940,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 99,
+    "people": {
+      "accepted": 297,
+      "at_origin": 66,
+      "boarding": 0,
+      "transferring": 1,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 38
+    },
+    "roads": [],
+    "t_s": 2970.0,
+    "tick": 2970,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 100,
+    "people": {
+      "accepted": 298,
+      "at_origin": 66,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 38
+    },
+    "roads": [],
+    "t_s": 3000.0,
+    "tick": 3000,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 101,
+    "people": {
+      "accepted": 298,
+      "at_origin": 62,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 42
+    },
+    "roads": [],
+    "t_s": 3030.0,
+    "tick": 3030,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 102,
+    "people": {
+      "accepted": 298,
+      "at_origin": 62,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 42
+    },
+    "roads": [],
+    "t_s": 3060.0,
+    "tick": 3060,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 103,
+    "people": {
+      "accepted": 298,
+      "at_origin": 62,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 42
+    },
+    "roads": [],
+    "t_s": 3090.0,
+    "tick": 3090,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 104,
+    "people": {
+      "accepted": 298,
+      "at_origin": 58,
+      "boarding": 4,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 42
+    },
+    "roads": [],
+    "t_s": 3120.0,
+    "tick": 3120,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 105,
+    "people": {
+      "accepted": 298,
+      "at_origin": 58,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 46
+    },
+    "roads": [],
+    "t_s": 3150.0,
+    "tick": 3150,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 106,
+    "people": {
+      "accepted": 298,
+      "at_origin": 58,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 46
+    },
+    "roads": [],
+    "t_s": 3180.0,
+    "tick": 3180,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 107,
+    "people": {
+      "accepted": 298,
+      "at_origin": 58,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 46
+    },
+    "roads": [],
+    "t_s": 3210.0,
+    "tick": 3210,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 108,
+    "people": {
+      "accepted": 298,
+      "at_origin": 58,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 46
+    },
+    "roads": [],
+    "t_s": 3240.0,
+    "tick": 3240,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 109,
+    "people": {
+      "accepted": 298,
+      "at_origin": 58,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 46
+    },
+    "roads": [],
+    "t_s": 3270.0,
+    "tick": 3270,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 110,
+    "people": {
+      "accepted": 298,
+      "at_origin": 56,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 48
+    },
+    "roads": [],
+    "t_s": 3300.0,
+    "tick": 3300,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 111,
+    "people": {
+      "accepted": 298,
+      "at_origin": 56,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 48
+    },
+    "roads": [],
+    "t_s": 3330.0,
+    "tick": 3330,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 112,
+    "people": {
+      "accepted": 298,
+      "at_origin": 56,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 48
+    },
+    "roads": [],
+    "t_s": 3360.0,
+    "tick": 3360,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 113,
+    "people": {
+      "accepted": 298,
+      "at_origin": 56,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 48
+    },
+    "roads": [],
+    "t_s": 3390.0,
+    "tick": 3390,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 114,
+    "people": {
+      "accepted": 298,
+      "at_origin": 56,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 48
+    },
+    "roads": [],
+    "t_s": 3420.0,
+    "tick": 3420,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 115,
+    "people": {
+      "accepted": 298,
+      "at_origin": 56,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 48
+    },
+    "roads": [],
+    "t_s": 3450.0,
+    "tick": 3450,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 116,
+    "people": {
+      "accepted": 298,
+      "at_origin": 56,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 48
+    },
+    "roads": [],
+    "t_s": 3480.0,
+    "tick": 3480,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 117,
+    "people": {
+      "accepted": 298,
+      "at_origin": 56,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 48
+    },
+    "roads": [],
+    "t_s": 3510.0,
+    "tick": 3510,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 118,
+    "people": {
+      "accepted": 298,
+      "at_origin": 56,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 48
+    },
+    "roads": [],
+    "t_s": 3540.0,
+    "tick": 3540,
+    "vehicles": []
+  },
+  {
+    "closed_roads": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    "index": 119,
+    "people": {
+      "accepted": 298,
+      "at_origin": 56,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 48
+    },
+    "roads": [],
+    "t_s": 3570.0,
+    "tick": 3570,
+    "vehicles": []
+  }
+]

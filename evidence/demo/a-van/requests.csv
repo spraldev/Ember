@@ -1,0 +1,5 @@
+request,pickup,people,wheelchairs,on_ready,status,search,searched_s,possible_at_first,considered,deferred,opened_s,assigned_s,boarded_s,delivered_s,vehicle
+ride-1,care-home,1,0,false,done,planned,300.0,true,1,0,0.0,300.0,352.0,641.0,rescue-van
+ride-2,care-home,1,0,false,done,planned,300.0,true,1,0,0.0,300.0,352.0,641.0,rescue-van
+ride-3,care-home,1,0,false,done,planned,300.0,true,1,0,0.0,300.0,352.0,641.0,rescue-van
+ride-4,care-home,1,0,false,done,planned,300.0,true,1,0,0.0,300.0,352.0,641.0,rescue-van

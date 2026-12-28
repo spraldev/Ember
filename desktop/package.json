@@ -1,0 +1,7 @@
+{
+  "name": "ember-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": { "dev": "tauri dev", "build": "RUSTFLAGS=\"--remap-path-prefix=$HOME=~ --remap-path-prefix=$(cd .. && pwd)=ember\" tauri build" },
+  "devDependencies": { "@tauri-apps/cli": "^2.13.1" }
+}

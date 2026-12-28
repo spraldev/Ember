@@ -1,0 +1,19 @@
+# Graph fixture for the feasibility bound. Twelve cars must leave A at tick 0; the only road
+# takes two ticks and admits two cars per tick. No cell storage is modelled here.
+schema_version = 1
+
+[run]
+id = "cut"
+title = "Twelve cars, one road, five ticks"
+epoch = "2025-01-07T09:00:00-08:00"
+tick_ms = 1000
+horizon_s = 60
+seed = 1
+crs = "local"
+mode = "synthetic"
+
+[cut]
+deadline_tick = 5
+sources = [{ node = "A", release_tick = 0, vehicles = 12 }]
+arcs = [{ id = "A-B", from = "A", to = "B", transit_ticks = 2, capacity_per_tick = 2 }]
+sinks = [{ node = "B" }]

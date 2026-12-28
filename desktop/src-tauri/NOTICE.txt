@@ -1,0 +1,15 @@
+Ember
+
+Research simulation. Synthetic population. Unsuitable for live evacuation decisions.
+
+Map data in places/*.json.gz and in every place you add:
+(c) OpenStreetMap contributors, Open Database License 1.0 (https://www.openstreetmap.org/copyright).
+Publish an extract only with this credit and under the same licence.
+
+Terrain: Terrain Tiles by Mapzen on AWS Open Data, from USGS 3DEP, SRTM, GMTED2010, ETOPO1 and other
+public sources (https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+
+People, vehicles, care-home numbers, costs and fires in this app are invented.
+
+Software: THIRD-PARTY-LICENSES.txt next to this file. The licence of Ember itself awaits its
+owner's decision; "MIT OR Apache-2.0" in the source is a proposal.

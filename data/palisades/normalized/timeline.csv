@@ -1,0 +1,31 @@
+id,time,category,event,source_ref,precision_s
+E01,2025-01-07T10:23:00-08:00,ignition,"LAPD log: first fire-related radio call, Palisades Highlands. Conflicts with LAFD's 10:29 first 911 call",lapd_aar p.50,60
+E02,2025-01-07T10:29:00-08:00,ignition,"First 911 call, received at approximately 10:29",lafd_aarr p.17,60
+E03,2025-01-07T10:30:00-08:00,ignition,Fire first reported; ALERTCalifornia camera records the smoke plume at 10:30,"fsri_phase1 p.97, p.103; auditor_2025_114",60
+E04,2025-01-07T10:40:00-08:00,door_to_door,LAPD officer at The Summit; door-to-door notification begins,fsri_phase2 p.309,300
+E05,2025-01-07T10:43:00-08:00,door_to_door,LF69 asked to conduct door-to-door evacuation near Charmel Ln,lafd_aarr p.21,60
+E06,2025-01-07T10:59:00-08:00,advisory,County Local Area Emergency 'be aware' WEA for a Topanga area; neither a warning nor an order,lac_ipaws_jan2025 alert 100,1
+E07,2025-01-07T11:05:00-08:00,door_to_door,LAPD supervisor asks for units for evacuations at Via Floresta and Floresta Pl,lapd_aar p.50,60
+E08,2025-01-07T11:17:00-08:00,congestion,Video shows standstill southbound traffic on Bienveneda Ave,fsri_phase2 p.310,60
+E09,2025-01-07T11:19:00-08:00,traffic_control,"Units requested at PCH/Sunset to block north/south traffic, and at Palisades/Sunset",lapd_aar p.50,60
+E10,2025-01-07T11:21:00-08:00,congestion,Resident calls 911: traffic stopped at Bienveneda and Sunset,fsri_phase2 p.309,60
+E11,2025-01-07T11:22:00-08:00,fire,Vegetation burning on the hillside behind Lachman Ln (photograph),fsri_phase1 p.106,60
+E12,2025-01-07T11:25:00-08:00,fire,Fire has jumped to the west side of Palisades Dr (LAFD: 11:24 at the staging area),fsri_phase1 p.106; lafd_aarr p.28,120
+E13,2025-01-07T11:27:00-08:00,fire,"First structures reported burning, Lachman Ln",fsri_phase1 p.106,60
+E14,2025-01-07T11:29:00-08:00,decision,LAFD asks for an evacuation order down to PCH; the WEA follows at 12:07,fsri_phase2 p.305; lafd_aarr p.29 (11:32),180
+E15,2025-01-07T11:30:00-08:00,congestion,Queue on Bienveneda reported almost a mile long (logged at 11:40),"lapd_aar p.15, p.51",600
+E16,2025-01-07T11:30:00-08:00,traffic_control,"LAPD units assigned 11:30-11:38 to Sunset at Palisades Dr, PCH, Castellammare and Bienveneda; LADOT officers, asked for at 11:25, arrived after 13:00",fsri_phase2 p.309,480
+E17,2025-01-07T11:42:00-08:00,congestion,Officers sent to gridlock at Marquez and Sunset,fsri_phase2 p.309,60
+E18,2025-01-07T11:48:00-08:00,school,Marquez Charter Elementary and Paul Revere students bussed out (log entry time),lapd_aar p.51,600
+E19,2025-01-07T11:59:00-08:00,congestion,"Gridlock on Palisades Dr near Calvary Christian School, fire on both sides",lapd_aar p.52,60
+E20,2025-01-07T12:08:00-08:00,fire,Video: fire established west of Palisades Dr while cars leave southbound,fsri_phase1 p.108,60
+E21,2025-01-07T12:10:00-08:00,traffic_control,LAPD asks for PCH and Sunset to be open to all exit traffic,lapd_aar p.52,60
+E22,2025-01-07T12:23:00-08:00,order,Order boundaries posted on the LAFD website,fsri_phase2 p.306,60
+E23,2025-01-07T12:43:00-08:00,congestion,Photograph from a car stuck on Temescal Canyon Rd,fsri_phase2 p.307,60
+E24,2025-01-07T12:45:00-08:00,fire,911 caller: queued vehicles burning on Palisades Dr,fsri_phase2 p.317,60
+E25,2025-01-07T12:55:00-08:00,traffic_control,Officers told to push traffic downhill towards PCH; a unit replies LAFD is not allowing it,lapd_aar p.52,60
+E26,2025-01-07T13:03:00-08:00,traffic_control,Santa Monica PD to send two units to PCH and the California Incline,lapd_aar p.53,60
+E27,2025-01-07T13:42:00-08:00,congestion,Gridlock reported at Sunset and Chautauqua with no officers present,lapd_aar p.54,60
+E28,2025-01-07T14:15:00-08:00,clearance,Decision to clear cars with a County bulldozer,lafd_aarr p.34,300
+E29,2025-01-07T15:00:00-08:00,clearance,Bulldozer arrives at Palisades Dr and Sunset,lapd_aar p.55,60
+E30,2025-01-07T15:44:00-08:00,fire,Fire near Temescal and Sunset,lapd_aar p.56,60

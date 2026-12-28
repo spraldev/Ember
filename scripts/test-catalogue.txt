@@ -1,0 +1,331 @@
+### Units and schema
+- T01.01  1 mile=1609.344 m
+- T01.02  1 mph=0.44704 m/s
+- T01.03  3600 veh/h=1 veh/s
+- T01.04  11:45 PST maps to 19:45Z Jan 7
+- T01.05  offset-free incident time rejected
+- T01.06  ambiguous autumn local time requires fold
+- T01.07  nonexistent spring time rejected
+- T01.08  negative duration rejected
+- T01.09  overflow in horizon×ticks rejected
+- T01.10  NaN rejected
+- T01.11  infinity rejected
+- T01.12  duplicate ID rejected
+- T01.13  dangling foreign key rejected
+- T01.14  unknown schema rejected
+- T01.15  unknown config field rejected
+- T01.16  literal TMC plus sign preserved
+- T01.17  leading-zero GEOID preserved
+- T01.18  empty demand yields null rates
+
+### GIS and topology
+- T02.01  lon/lat round-trip within 1 m
+- T02.02  swapped LA axes rejected
+- T02.03  100 m metric segment measures 100
+- T02.04  polyline bend length exceeds chord
+- T02.05  zero length rejected
+- T02.06  oneway=-1 reverses geometry
+- T02.07  roundabout default follows legal direction
+- T02.08  divided carriageways stay separate
+- T02.09  bridge crossing creates no junction
+- T02.10  shared intersection node connects
+- T02.11  no-left prohibition enforced
+- T02.12  only-right removes alternatives
+- T02.13  via-way restriction retains history
+- T02.14  private edge denied by default
+- T02.15  bus width limit excludes bus
+- T02.16  unmapped lane default flagged
+- T02.17  parallel edges retained
+- T02.18  degree-two collapse preserves length
+- T02.19  signal node never collapsed
+- T02.20  snap across barrier denied
+- T02.21  beyond-radius entrance unresolved
+- T02.22  duplicate page IDs deduplicated
+- T02.23  truncated pagination detected
+- T02.24  clipped local street is no exit
+
+### Population
+- T03.01  IPF known independent 2×2 margins [20,20]×[10,30] give rows [5,15]
+- T03.02  already fitted table unchanged
+- T03.03  structural zero stays zero
+- T03.04  positive margin without support fails
+- T03.05  contradictory totals reported
+- T03.06  iteration cap reports residual
+- T03.07  integer rounding preserves feasible margins
+- T03.08  equal rounding tie stable
+- T03.09  ACS negative sentinel never treated as count
+- T03.10  MOE not added to estimates
+- T03.11  open-ended bin minimum enforced
+- T03.12  nonresidential footprint excluded
+- T03.13  multiunit building accepts several homes
+- T03.14  unplaced demand remains visible
+- T03.15  institutional resident counted once
+- T03.16  absent worker removed from home
+- T03.17  visitor counted once
+- T03.18  night school occupancy follows schedule
+- T03.19  zero vehicles prevents self-drive
+- T03.20  vehicle without driver insufficient
+- T03.21  one driver cannot take two cars
+- T03.22  ambulatory difficulty alone does not assign wheelchair
+- T03.23  census tract boundary ties deterministic
+- T03.24  zero household tract fits
+
+### Cues and people
+- T04.01  warning and order stored separately
+- T04.02  missed warning later order succeeds
+- T04.03  outage blocks channel only
+- T04.04  shared outage affects all in zone
+- T04.05  door knock bypasses cellular loss
+- T04.06  failed comprehension does not trigger preparation
+- T04.07  positive preparation prevents immediate departure
+- T04.08  zero delays terminate same tick
+- T04.09  earliest completed cue wins
+- T04.10  duplicate cue creates one departure
+- T04.11  preorder departure allowed in C
+- T04.12  preorder evacuation absent in B
+- T04.13  never informed remains accounted
+- T04.14  ready without ride stays waiting
+- T04.15  boarding rider removed from waiting
+- T04.16  transfer retains identity
+- T04.17  arrival needs unloading
+- T04.18  full destination denies acceptance
+- T04.19  boundary crossing distinct from arrival
+- T04.20  missed deadline still tracked
+- T04.21  parent and school cannot both take child
+- T04.22  carer remains with dependent
+- T04.23  background driver excluded from resident totals
+- T04.24  all civilian cars out with four waiting
+
+### CTM arithmetic
+- T05.01  n=0 gives S=0
+- T05.02  K=n gives R=0
+- T05.03  L=100 v=20 w=5 dt=5 K=20 Q=3 n=2 gives S=2 R=3
+- T05.04  same n=16 gives S=3 R=1
+- T05.05  same n=19 gives R=0.25
+- T05.06  n>K temporary receiving zero
+- T05.07  CFL equality accepted
+- T05.08  v dt>L rejected
+- T05.09  w dt>L rejected
+- T05.10  triangular capacity violation rejected
+- T05.11  zero green zero flow
+- T05.12  1800/h sustained for 60 eligible seconds serves 30 cars at dt=1
+- T05.13  idle red never accumulates burst
+- T05.14  two-PCU bus served after four eligible 0.5 credits
+- T05.15  one PCU gap rejects bus
+- T05.16  service residual survives checkpoint
+- T05.17  head wait never negative
+- T05.18  outflow never exceeds snapshot occupancy
+- T05.19  sum inflows bounded by receiving
+- T05.20  full cell cannot use same-tick outflow
+- T05.21  min travel clock enforced
+- T05.22  no identity moves twice per tick
+- T05.23  fractional reference conserves mass
+- T05.24  fixed-point long run no systematic loss
+
+### Junctions and spillback
+- T06.01  single free cell reaches next at expected tick
+- T06.02  three cells need at least three steps
+- T06.03  empty road stays empty
+- T06.04  queue fills downstream before upstream
+- T06.05  upstream source backlog conserved
+- T06.06  unblocked queue drains
+- T06.07  red blocks turn
+- T06.08  green offset wraps cycle
+- T06.09  lost time blocks discharge
+- T06.10  protected conflicts rejected
+- T06.11  symmetric saturated merge splits 100 slots 50/50
+- T06.12  2:1 merge splits 90 slots 60/30
+- T06.13  empty priority arm cedes unused share
+- T06.14  shared FIFO blocked turn stops follower
+- T06.15  dedicated through lane passes
+- T06.16  inbound ambulance consumes capacity
+- T06.17  origin competes with mainline
+- T06.18  sink bottleneck queues upstream
+- T06.19  one-way reversal waits until clear
+- T06.20  lane loss preserves occupants
+- T06.21  gridlock emits diagnostic
+- T06.22  reopening permits recovery
+- T06.23  road iteration permutation invariant
+- T06.24  two sources cannot claim final slot
+
+### Routing and disruptions
+- T07.01  equal-cost route deterministic
+- T07.02  disconnected target unreachable
+- T07.03  source equals target zero cost
+- T07.04  negative cost rejected
+- T07.05  forbidden turn takes detour
+- T07.06  parallel edge fastest selected
+- T07.07  waiting at closed arc only if legal
+- T07.08  known future opening permits wait
+- T07.09  unobserved closure cannot change prior path
+- T07.10  non-FIFO arrival rejected by FIFO solver
+- T07.11  time-expanded oracle chooses later faster departure
+- T07.12  closure invalidates cached path
+- T07.13  class-specific trees isolated
+- T07.14  stale costs expire
+- T07.15  cooldown stops oscillation
+- T07.16  mandatory detour overrides cooldown
+- T07.17  no reroute mid-cell
+- T07.18  entry just before ban allowed
+- T07.19  entry at ban forbidden
+- T07.20  entry at reopen allowed
+- T07.21  entry ban lets incumbents exit
+- T07.22  hard blockage retains occupant
+- T07.23  overlapping bans union correctly
+- T07.24  out-of-order events sorted stably
+
+### Hazard
+- T08.01  line crossing polygon with both endpoints outside detected
+- T08.02  hole interior clear
+- T08.03  tangent policy explicit
+- T08.04  multipolygon second component detected
+- T08.05  invalid self-intersection rejected
+- T08.06  buffer in meters
+- T08.07  unobserved area unknown
+- T08.08  clear through horizon right censored
+- T08.09  first observation affected left censored
+- T08.10  publication lag blocks early knowledge
+- T08.11  final scar supplies no early closure
+- T08.12  hotspot alone does not close road
+- T08.13  official closure works without fire
+- T08.14  smoke slowdown distinct from ban
+- T08.15  no ignition leaves raster untouched
+- T08.16  constant 2 m/s reaches 100 m axial in 50 s
+- T08.17  unit diagonal costs sqrt(2) at 1 m/s
+- T08.18  diagonal blocked corners impassable
+- T08.19  two ignitions earliest wins
+- T08.20  zero rate impassable
+- T08.21  wind from north favors south
+- T08.22  weather change integrates remaining distance
+- T08.23  disabled spotting creates no ignitions
+- T08.24  spot ignition strictly later than launch
+
+### Fleet
+- T09.01  zero fleet yields zero served
+- T09.02  absent driver immobilizes van
+- T09.03  wrong qualification rejected
+- T09.04  shift ends before unloading rejected
+- T09.05  ordinary seat cannot take wheelchair
+- T09.06  convertible layout loses seats
+- T09.07  caregiver consumes capacity
+- T09.08  inseparable oversized party rejected
+- T09.09  partial load legal
+- T09.10  vehicle cannot depart before availability
+- T09.11  simultaneous reservations forbidden
+- T09.12  touching half-open reservations allowed
+- T09.13  staff double-book rejected
+- T09.14  one loading bay serializes visits
+- T09.15  depot closure blocks departure
+- T09.16  return deadhead included
+- T09.17  second trip at exact deadline accepted
+- T09.18  one tick late fails
+- T09.19  destination type incompatible rejected
+- T09.20  last bed reserved once
+- T09.21  failed booking rolls back all resources
+- T09.22  cancellation releases future slots
+- T09.23  reroute starts at true location
+- T09.24  congestion invalidates nominal schedule
+
+### Conflicts and exact search
+- T10.01  provider aliases share one fleet
+- T10.02  different providers with similar names stay separate
+- T10.03  A alone serves 4
+- T10.04  B alone serves 4
+- T10.05  C alone serves 4
+- T10.06  AB serves 8
+- T10.07  AC serves 8
+- T10.08  BC serves 8
+- T10.09  ABC serves 8
+- T10.10  first unloading at 12
+- T10.11  second unloading at 24
+- T10.12  15 min excludes second trip
+- T10.13  extra staffed van serves 10
+- T10.14  two extra staffed serve 12
+- T10.15  two extra unstaffed serve 8
+- T10.16  deadline 24 serves 12
+- T10.17  removing any site clears conflict
+- T10.18  shared destination conflict identified
+- T10.19  shared driver conflict identified
+- T10.20  fixed route conflict distinguished from fleet
+- T10.21  timeout returns unknown
+- T10.22  heuristic miss never proves infeasibility
+- T10.23  tampered overlapping witness rejected
+- T10.24  exact objective dominates heuristic
+
+### Bounds
+- T11.01  empty supply flow zero
+- T11.02  no path all deficient
+- T11.03  exact arc fixture deadline 5 gives 8
+- T11.04  deadline 7 gives 12
+- T11.05  release 1 deadline 7 gives 10
+- T11.06  deadline before first transit gives 0
+- T11.07  holdover enables later departure
+- T11.08  source supply never repeated
+- T11.09  cumulative sink cap counted once
+- T11.10  parallel arcs capacities add
+- T11.11  zero capacity arc no flow
+- T11.12  residual reverse path fixes greedy choice
+- T11.13  cut value equals flow
+- T11.14  altered cut rejected
+- T11.15  nonconserving witness rejected
+- T11.16  source-limited cut labeled supply
+- T11.17  sink-limited cut labeled destination
+- T11.18  flow decomposition recovers total
+- T11.19  unsafe coarsening disables proof
+- T11.20  overflow aborts before allocation
+- T11.21  relaxed pass labeled inconclusive
+- T11.22  vehicle deficit never labeled people
+- T11.23  extra route cannot lower exact max flow
+- T11.24  later fixed release cannot raise relaxed flow
+
+### Experiments
+- T12.01  noop branch same suffix
+- T12.02  prebranch patch rejected
+- T12.03  pending message restored
+- T12.04  fleet reservation restored
+- T12.05  common unaffected household draws identical
+- T12.06  new entity does not perturb old draws
+- T12.07  plan order invariant
+- T12.08  thread counts 1 and 8 match
+- T12.09  seed range excludes end
+- T12.10  search and test overlap rejected
+- T12.11  baseline always a candidate
+- T12.12  zero budget excludes paid changes
+- T12.13  exact cost accepted
+- T12.14  overbudget rejected
+- T12.15  incompatible projects excluded
+- T12.16  missing prerequisite excluded
+- T12.17  compound intact serves 3
+- T12.18  one two-unit link loss still serves 3
+- T12.19  both lost serve 1
+- T12.20  truncated search never says global minimum
+- T12.21  nonmonotone delay uses sweep
+- T12.22  paired identical plans delta zero
+- T12.23  all censored gives null clearance
+- T12.24  Wilson interval finite for zero successes
+
+### Evaluation and integrity
+- T13.01  empty detector null
+- T13.02  occupied stationary zero
+- T13.03  100 m in 10 s plus 10 stopped vehicle-seconds gives 5 m/s
+- T13.04  partial window clips distance
+- T13.05  stopped queue included
+- T13.06  opposite direction excluded
+- T13.07  same name wrong junction rejected
+- T13.08  ambiguous segment unmatched
+- T13.09  149 m proxy rejected
+- T13.10  250 m proxy flagged approximate
+- T13.11  timestamp on right boundary next bin
+- T13.12  missing 15:15 never zero-filled
+- T13.13  one missing point blocks full pass
+- T13.14  94 valid of 100 insufficient
+- T13.15  95 valid of 100 sufficient
+- T13.16  errors -3 and 4 give MAE 3.5
+- T13.17  same errors give RMSE sqrt(12.5)
+- T13.18  median even sample midpoint
+- T13.19  target edits leave forecasts unchanged
+- T13.20  source hash mismatch rejected
+- T13.21  config drift invalidates lock
+- T13.22  synthetic data cannot be called historical
+- T13.23  duplicate score row rejected
+- T13.24  baseline tie fails strict improvement

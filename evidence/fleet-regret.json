@@ -1,0 +1,14 @@
+{
+ "cases": 1000,
+ "persons_served_by_optimum": 4847,
+ "heuristics": [
+  {"name": "earliest deadline first", "compared": 1000, "optimal": 897, "persons_lost": 136, "worst_case_lost": 3},
+  {"name": "regret insertion", "compared": 1000, "optimal": 952, "persons_lost": 65, "worst_case_lost": 3},
+  {"name": "local search", "compared": 1000, "optimal": 983, "persons_lost": 18, "worst_case_lost": 2}
+ ],
+ "exact_search_gave_up": [
+  {"node_limit": 1000, "unknown": 254},
+  {"node_limit": 100000, "unknown": 0},
+  {"node_limit": 5000000, "unknown": 0}
+ ]
+}

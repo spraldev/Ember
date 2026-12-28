@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+  "scenario_id": "no-ride",
+  "scenario_sha256": "1c10d7657c72c9667ef09cac1a37a519e7ddac98af2840dfc180c1fea7f52a66",
+  "mode": "synthetic",
+  "seed": 7,
+  "t_s": 1800,
+  "finished": true,
+  "persons": {
+    "total": 24,
+    "accepted": 20,
+    "accepted_by_deadline": 20
+  },
+  "by_assistance": {
+    "none": {
+      "total": 20,
+      "accepted": 20,
+      "accepted_by_deadline": 20
+    },
+    "ride": {
+      "total": 4,
+      "accepted": 0,
+      "accepted_by_deadline": 0
+    }
+  },
+  "states": {
+    "at_origin": 0,
+    "waiting": 0,
+    "boarding": 0,
+    "traveling": 0,
+    "transferring": 0,
+    "unloading": 0,
+    "accepted": 20,
+    "unresolved": 4
+  },
+  "unresolved": {
+    "no_ride_available": 4
+  },
+  "persons_absent": 0,
+  "persons_crossed": 20,
+  "persons_late": 0,
+  "persons_possibly_exposed": 0,
+  "civilian_cars": 10,
+  "civilian_cars_crossed": 10,
+  "background_vehicles": 0,
+  "background_vehicles_crossed": 0,
+  "civilian_clearance_s": 809.0,
+  "full_acceptance_s": null,
+  "p50_accept_s": 577.0,
+  "p95_accept_s": null,
+  "requests_total": 4,
+  "requests_done": 0,
+  "standing": {
+    "at_deadline": {
+      "accepted": 20,
+      "ride_incompatible": 4
+    },
+    "at_horizon": {
+      "accepted": 20,
+      "ride_incompatible": 4
+    }
+  },
+  "persons_in_requests": 4,
+  "trips": 0,
+  "reroutes": 0,
+  "vehicle_moves": 551,
+  "gridlock_s": null
+}

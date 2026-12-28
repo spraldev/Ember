@@ -1,0 +1,140 @@
+# Hindcast of five public speed callouts, Palisades, 7 January 2025.
+# Written before any prediction or score existed. The callouts themselves are printed in the
+# project brief and were known to the author, so this is a retrospective comparison, never a
+# blind test. Any change after the first freeze must raise `revision`, which marks the new lock
+# as exploratory.
+schema_version = 1
+name = "palisades"
+dataset = "../compiled/palisades"
+sources = [
+  "../data/palisades/manifest.toml",
+  "../data/palisades/compile.toml",
+  "../data/palisades/observation_registry.csv",
+  "crosswalk/palisades.csv",
+]
+revision = 1
+primary_window = "following"        # [t, t + 900 s); the slides do not state their convention
+primary_extent_m = 250
+exclusions = [
+  "The 15:15 gap on west Sunset is missing data and is not scored.",
+  "Requested, declined or merely started closures are not applied.",
+  "Abandoned cars and observed gridlock (D10, D15) are partly outcomes and are not inputs.",
+  "Incident-day volumes and exit shares are not inputs.",
+]
+
+[seeds]                             # half-open
+primary = [2000, 2100]
+extended = [2000, 2500]
+max_error_mph = 0.5
+sensitivity = [2000, 2020]
+
+[[arm]]
+id = "A"
+title = "ordinary traffic only"
+cues = []
+disruptions = true
+[[arm]]
+id = "B"
+title = "evacuation triggered by orders only"
+cues = ["order"]
+disruptions = true
+[[arm]]
+id = "C"
+title = "all cues"
+cues = ["warning", "order", "door_knock", "observed_sign", "social_contact"]
+disruptions = true
+[[arm]]
+id = "N"
+title = "normal day, no fire and no closures"
+cues = []
+disruptions = false
+
+[[case]]
+id = "ordinary_low"
+title = "ordinary traffic x 0.75"
+arm = "C"
+background_scale = 0.75
+[[case]]
+id = "ordinary_high"
+title = "ordinary traffic x 1.25"
+arm = "C"
+background_scale = 1.25
+[[case]]
+id = "capacity_low"
+title = "road capacity x 0.8"
+arm = "C"
+capacity_scale = 0.8
+[[case]]
+id = "capacity_high"
+title = "road capacity x 1.2 (bounded by the flow relation)"
+arm = "C"
+capacity_scale = 1.2
+[[case]]
+id = "reach_low"
+title = "cue reach x 0.5"
+arm = "C"
+reach_scale = 0.5
+[[case]]
+id = "slower"
+title = "decision and preparation x 2"
+arm = "C"
+delay_scale = 2.0
+[[case]]
+id = "faster"
+title = "decision and preparation x 0.5"
+arm = "C"
+delay_scale = 0.5
+[[case]]
+id = "recorded_cues"
+title = "without the assumed smoke, door and social cues"
+arm = "C"
+drop_cues = ["X-"]
+[[case]]
+id = "no_factor_closures"
+title = "without the two partial closures of assumed strength"
+arm = "C"
+drop_disruptions = ["D03", "D12"]
+[[case]]
+id = "even_signals"
+title = "equal green for both phases"
+arm = "C"
+even_signals = true
+[[case]]
+id = "all_exits"
+title = "evacuees may leave on every side of the map"
+arm = "C"
+all_exits = true
+
+[completion]
+arm = "C"
+horizon_s = 54000                   # until 24:00 PST
+seeds = [2000, 2020]
+
+[[parameter]]
+name = "signal timing"
+value = "two phases, 90 or 120 s, green in proportion to ordinary flow"
+evidence = "ASSUMPTION A-NET. No timing plans available. Chosen so that the normal day (arm N) does not gridlock; no checkpoint speed was looked at."
+[[parameter]]
+name = "ordinary traffic"
+value = "trip table fitted to LADOT and Caltrans counts, at most 85% of any capacity"
+evidence = "ESTIMATE A-BG-COUNTS. Counts mostly from 2013 to 2015; no hourly profile for these roads."
+[[parameter]]
+name = "people at home"
+value = 0.45
+evidence = "ASSUMPTION A-POP-MIDDAY. Visitors, workers and schools are not represented."
+[[parameter]]
+name = "extent and end of closures"
+value = "one road segment per record; no end unless stated in compile.toml"
+evidence = "HYPOTHETICAL A-DIS-EXTENT. The logs give neither."
+[[parameter]]
+name = "smoke, door-to-door and social cues"
+value = "10:30, 10:43 and 11:00 PST within assumed radii"
+evidence = "ASSUMPTION A-CUE-DIFFUSION. Times from the public timeline; reach not recorded anywhere."
+[[parameter]]
+name = "merging traffic"
+value = "no loss of capacity where two streams join"
+evidence = "MODEL LIMIT. SUMO's zipper merge discharged about 13% less in evidence/sumo; the case capacity_low spans that difference."
+[[parameter]]
+name = "edge of the map"
+value = "one extent"
+evidence = "NOT TESTED. No smaller or larger extract was compiled; only the set of permitted exits is varied (case all_exits)."

@@ -1,0 +1,30 @@
+[package]
+name = "lco-sim"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+lco-core.workspace = true
+lco-export.workspace = true
+lco-traffic.workspace = true
+lco-people.workspace = true
+lco-hazard.workspace = true
+lco-fleet.workspace = true
+lco-bounds.workspace = true
+serde.workspace = true
+ts-rs.workspace = true
+serde_json.workspace = true
+postcard.workspace = true
+zstd.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+tempfile.workspace = true
+toml.workspace = true

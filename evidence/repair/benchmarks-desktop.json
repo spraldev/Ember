@@ -1,0 +1,95 @@
+{
+ "what": "The desktop app's real window, three starts each, seconds on the page's own clock. Default Altadena exercise, seed 1842.",
+ "hardware": "Apple M4 Max, 14 cores, 36 GB, macOS 15.6",
+ "build": "release without link-time optimization for both, same driver, new empty profile",
+ "notes": [
+  "Launch includes connecting the test driver.",
+  "Stopping: a run is replaced 0.3 s after its start; the time includes the complete second run.",
+  "Vans: the old app gave its only answer after this time, and it was wrong for 10 and 12 vans. The new one is complete and proven on this fleet.",
+  "Peak memory is the app process; the web view's own processes are not included."
+ ],
+ "before": {
+  "launch to usable page": [
+   0.58,
+   0.52,
+   0.54
+  ],
+  "town simulation": [
+   3.44,
+   3.44,
+   3.41
+  ],
+  "stop a simulation": [
+   3.74,
+   3.73,
+   3.73
+  ],
+  "household, two plans": [
+   3.65,
+   3.62,
+   3.65
+  ],
+  "vans, first checked schedule": [
+   2.89,
+   2.63,
+   2.63
+  ],
+  "bound at 17 delays and smallest failures": [
+   3.23,
+   3.14,
+   3.04
+  ],
+  "all projects, 4 seeds each": [
+   17.01,
+   17.02,
+   17.0
+  ],
+  "peak memory MB": [
+   973.17,
+   1049.86,
+   1053.17
+  ]
+ },
+ "after": {
+  "launch to usable page": [
+   1.03,
+   0.74,
+   0.76
+  ],
+  "town simulation": [
+   3.32,
+   3.37,
+   3.48
+  ],
+  "stop a simulation": [
+   3.66,
+   3.67,
+   3.81
+  ],
+  "household, two plans": [
+   3.53,
+   3.54,
+   3.62
+  ],
+  "vans, first checked schedule": [
+   0.42,
+   0.42,
+   0.42
+  ],
+  "bound at 17 delays and smallest failures": [
+   3.13,
+   3.17,
+   3.43
+  ],
+  "all projects, 4 seeds each": [
+   6.24,
+   6.76,
+   6.25
+  ],
+  "peak memory MB": [
+   1219.38,
+   1213.89,
+   1127.97
+  ]
+ }
+}

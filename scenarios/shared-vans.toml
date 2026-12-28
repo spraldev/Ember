@@ -1,0 +1,519 @@
+# Fictional. Three facilities each have a workable plan on paper and share four vans.
+# Depot to site 4 min, boarding 2 min, site to refuge 4 min, unloading 2 min, back 4 min.
+schema_version = 1
+
+[run]
+id = "shared-vans"
+title = "Three facilities, one small fleet"
+epoch = "2025-01-07T09:00:00-08:00"
+tick_ms = 1000
+horizon_s = 1800
+seed = 1
+crs = "local"
+mode = "synthetic"
+deadline_s = 900
+
+[dispatch]
+replan_s = 60
+single_pickup = true
+local_search_moves = 200
+[[dispatch.travel]]
+from = "depot"
+to = "site-A"
+seconds = 240
+[[dispatch.travel]]
+from = "depot"
+to = "site-B"
+seconds = 240
+[[dispatch.travel]]
+from = "depot"
+to = "site-C"
+seconds = 240
+[[dispatch.travel]]
+from = "depot"
+to = "refuge"
+seconds = 240
+[[dispatch.travel]]
+from = "site-A"
+to = "depot"
+seconds = 240
+[[dispatch.travel]]
+from = "site-A"
+to = "site-B"
+seconds = 240
+[[dispatch.travel]]
+from = "site-A"
+to = "site-C"
+seconds = 240
+[[dispatch.travel]]
+from = "site-A"
+to = "refuge"
+seconds = 240
+[[dispatch.travel]]
+from = "site-B"
+to = "depot"
+seconds = 240
+[[dispatch.travel]]
+from = "site-B"
+to = "site-A"
+seconds = 240
+[[dispatch.travel]]
+from = "site-B"
+to = "site-C"
+seconds = 240
+[[dispatch.travel]]
+from = "site-B"
+to = "refuge"
+seconds = 240
+[[dispatch.travel]]
+from = "site-C"
+to = "depot"
+seconds = 240
+[[dispatch.travel]]
+from = "site-C"
+to = "site-A"
+seconds = 240
+[[dispatch.travel]]
+from = "site-C"
+to = "site-B"
+seconds = 240
+[[dispatch.travel]]
+from = "site-C"
+to = "refuge"
+seconds = 240
+[[dispatch.travel]]
+from = "refuge"
+to = "depot"
+seconds = 240
+[[dispatch.travel]]
+from = "refuge"
+to = "site-A"
+seconds = 240
+[[dispatch.travel]]
+from = "refuge"
+to = "site-B"
+seconds = 240
+[[dispatch.travel]]
+from = "refuge"
+to = "site-C"
+seconds = 240
+
+[[node]]
+id = "n0"
+x_m = 0
+y_m = 0
+[[node]]
+id = "n1"
+x_m = 1000
+y_m = 0
+[[edge]]
+id = "yard"
+from = "n0"
+to = "n1"
+length_m = 1000
+lanes = 1
+v_mps = 13.0
+
+[[zone]]
+id = "Z"
+name = "Fictional valley"
+[[building]]
+id = "depot"
+zone = "Z"
+entrance = "yard"
+offset_m = 100
+x_m = 100
+y_m = 0
+[[building]]
+id = "site-A"
+zone = "Z"
+entrance = "yard"
+offset_m = 300
+x_m = 300
+y_m = 0
+[[building]]
+id = "site-B"
+zone = "Z"
+entrance = "yard"
+offset_m = 500
+x_m = 500
+y_m = 0
+[[building]]
+id = "site-C"
+zone = "Z"
+entrance = "yard"
+offset_m = 700
+x_m = 700
+y_m = 0
+[[building]]
+id = "refuge"
+zone = "Z"
+entrance = "yard"
+offset_m = 900
+x_m = 900
+y_m = 0
+
+# The three facility plans name the same company differently. Only this table links them.
+[[provider]]
+id = "valley-access"
+name = "Valley Access Transport (fictional)"
+aliases = ["VAT", "Valley Access Transport LLC"]
+[[contract]]
+facility = "site-A"
+provider = "valley-access"
+[[contract]]
+facility = "site-B"
+provider = "VAT"
+[[contract]]
+facility = "site-C"
+provider = "Valley Access Transport LLC"
+
+[[destination]]
+id = "refuge"
+name = "Fictional refuge"
+site = "refuge"
+[destination.capacity_by_type]
+wheelchair = 12
+
+[[vehicle]]
+id = "van-1"
+provider = "valley-access"
+depot = "depot"
+class = "van"
+pcu = 1.5
+seat_layouts = [{ seats = 0, wheelchairs = 2 }]
+shift_start_s = 0
+shift_end_s = 7200
+required_qualification = "wheelchair-lift"
+fictional = true
+[[crew]]
+id = "driver-1"
+qualifications = ["wheelchair-lift"]
+shift_start_s = 0
+shift_end_s = 7200
+fictional = true
+
+[[vehicle]]
+id = "van-2"
+provider = "valley-access"
+depot = "depot"
+class = "van"
+pcu = 1.5
+seat_layouts = [{ seats = 0, wheelchairs = 2 }]
+shift_start_s = 0
+shift_end_s = 7200
+required_qualification = "wheelchair-lift"
+fictional = true
+[[crew]]
+id = "driver-2"
+qualifications = ["wheelchair-lift"]
+shift_start_s = 0
+shift_end_s = 7200
+fictional = true
+
+[[vehicle]]
+id = "van-3"
+provider = "valley-access"
+depot = "depot"
+class = "van"
+pcu = 1.5
+seat_layouts = [{ seats = 0, wheelchairs = 2 }]
+shift_start_s = 0
+shift_end_s = 7200
+required_qualification = "wheelchair-lift"
+fictional = true
+[[crew]]
+id = "driver-3"
+qualifications = ["wheelchair-lift"]
+shift_start_s = 0
+shift_end_s = 7200
+fictional = true
+
+[[vehicle]]
+id = "van-4"
+provider = "valley-access"
+depot = "depot"
+class = "van"
+pcu = 1.5
+seat_layouts = [{ seats = 0, wheelchairs = 2 }]
+shift_start_s = 0
+shift_end_s = 7200
+required_qualification = "wheelchair-lift"
+fictional = true
+[[crew]]
+id = "driver-4"
+qualifications = ["wheelchair-lift"]
+shift_start_s = 0
+shift_end_s = 7200
+fictional = true
+
+[[household]]
+id = "home-A"
+building = "site-A"
+vehicles = 0
+drivers = 0
+policy = "await_ride"
+ready_s = 0
+[[person]]
+id = "A1"
+household = "home-A"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-A1"
+party = ["A1"]
+pickup = "site-A"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+[[person]]
+id = "A2"
+household = "home-A"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-A2"
+party = ["A2"]
+pickup = "site-A"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+[[person]]
+id = "A3"
+household = "home-A"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-A3"
+party = ["A3"]
+pickup = "site-A"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+[[person]]
+id = "A4"
+household = "home-A"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-A4"
+party = ["A4"]
+pickup = "site-A"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+
+[[household]]
+id = "home-B"
+building = "site-B"
+vehicles = 0
+drivers = 0
+policy = "await_ride"
+ready_s = 0
+[[person]]
+id = "B1"
+household = "home-B"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-B1"
+party = ["B1"]
+pickup = "site-B"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+[[person]]
+id = "B2"
+household = "home-B"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-B2"
+party = ["B2"]
+pickup = "site-B"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+[[person]]
+id = "B3"
+household = "home-B"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-B3"
+party = ["B3"]
+pickup = "site-B"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+[[person]]
+id = "B4"
+household = "home-B"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-B4"
+party = ["B4"]
+pickup = "site-B"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+
+[[household]]
+id = "home-C"
+building = "site-C"
+vehicles = 0
+drivers = 0
+policy = "await_ride"
+ready_s = 0
+[[person]]
+id = "C1"
+household = "home-C"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-C1"
+party = ["C1"]
+pickup = "site-C"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+[[person]]
+id = "C2"
+household = "home-C"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-C2"
+party = ["C2"]
+pickup = "site-C"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+[[person]]
+id = "C3"
+household = "home-C"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-C3"
+party = ["C3"]
+pickup = "site-C"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+[[person]]
+id = "C4"
+household = "home-C"
+assistance = "wheelchair"
+kind = "institutional"
+[[request]]
+id = "req-C4"
+party = ["C4"]
+pickup = "site-C"
+eligible_destinations = ["refuge"]
+earliest_s = 0
+latest_arrival_s = 900
+board_s = 120
+unload_s = 120
+
+[[intervention]]
+id = "staffed-van-5"
+title = "One extra van with a driver"
+cost = 1
+[[intervention.patch]]
+op = "add_vehicle"
+[intervention.patch.vehicle]
+id = "van-5"
+provider = "valley-access"
+depot = "depot"
+class = "van"
+pcu = 1.5
+seat_layouts = [{ seats = 0, wheelchairs = 2 }]
+shift_start_s = 0
+shift_end_s = 7200
+required_qualification = "wheelchair-lift"
+fictional = true
+[[intervention.patch]]
+op = "add_crew"
+[intervention.patch.crew]
+id = "driver-5"
+qualifications = ["wheelchair-lift"]
+shift_start_s = 0
+shift_end_s = 7200
+fictional = true
+
+[[intervention]]
+id = "staffed-van-6"
+title = "A second extra van with a driver"
+cost = 1
+[[intervention.patch]]
+op = "add_vehicle"
+[intervention.patch.vehicle]
+id = "van-6"
+provider = "valley-access"
+depot = "depot"
+class = "van"
+pcu = 1.5
+seat_layouts = [{ seats = 0, wheelchairs = 2 }]
+shift_start_s = 0
+shift_end_s = 7200
+required_qualification = "wheelchair-lift"
+fictional = true
+[[intervention.patch]]
+op = "add_crew"
+[intervention.patch.crew]
+id = "driver-6"
+qualifications = ["wheelchair-lift"]
+shift_start_s = 0
+shift_end_s = 7200
+fictional = true
+
+[[intervention]]
+id = "empty-van-7"
+title = "An extra van without a driver"
+cost = 1
+[[intervention.patch]]
+op = "add_vehicle"
+[intervention.patch.vehicle]
+id = "van-7"
+provider = "valley-access"
+depot = "depot"
+class = "van"
+pcu = 1.5
+seat_layouts = [{ seats = 0, wheelchairs = 2 }]
+shift_start_s = 0
+shift_end_s = 7200
+required_qualification = "wheelchair-lift"
+fictional = true
+
+[[plan]]
+name = "base"
+[[plan]]
+name = "repair"
+interventions = ["staffed-van-5", "staffed-van-6"]
+[[plan]]
+name = "unstaffed"
+interventions = ["empty-van-7"]

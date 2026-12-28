@@ -1,0 +1,149 @@
+[
+  {
+    "id": "altadena",
+    "name": "Altadena",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-27"
+  },
+  {
+    "id": "pacific-palisades",
+    "name": "Pacific Palisades",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "malibu",
+    "name": "Malibu",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "topanga",
+    "name": "Topanga",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "calabasas",
+    "name": "Calabasas",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "hollywood-hills",
+    "name": "Hollywood Hills",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 5.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "sunland-tujunga",
+    "name": "Sunland-Tujunga",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "la-canada-flintridge",
+    "name": "La Cañada Flintridge",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "sierra-madre",
+    "name": "Sierra Madre and Monrovia",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "santa-clarita",
+    "name": "Santa Clarita",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 11.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "rancho-palos-verdes",
+    "name": "Rancho Palos Verdes",
+    "detail": "Los Angeles County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "big-bear-lake",
+    "name": "Big Bear Lake",
+    "detail": "San Bernardino County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "laguna-beach",
+    "name": "Laguna Beach",
+    "detail": "Orange County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "mill-valley",
+    "name": "Mill Valley",
+    "detail": "Marin County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "montecito",
+    "name": "Montecito",
+    "detail": "Santa Barbara County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "oakland-hills",
+    "name": "Oakland Hills",
+    "detail": "Alameda County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "ojai",
+    "name": "Ojai",
+    "detail": "Ventura County, California, United States",
+    "widthKm": 8.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "paradise",
+    "name": "Paradise",
+    "detail": "Butte County, California, United States",
+    "widthKm": 11.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "ramona",
+    "name": "Ramona",
+    "detail": "San Diego County, California, United States",
+    "widthKm": 11.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "santa-rosa",
+    "name": "Santa Rosa",
+    "detail": "Sonoma County, California, United States",
+    "widthKm": 11.0,
+    "fetched": "2026-12-28"
+  },
+  {
+    "id": "south-lake-tahoe",
+    "name": "South Lake Tahoe",
+    "detail": "El Dorado County, California, United States",
+    "widthKm": 11.0,
+    "fetched": "2026-12-28"
+  }
+]

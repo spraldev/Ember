@@ -1,0 +1,25 @@
+# Three people, three independent links before one shared deadline.
+schema_version = 1
+
+[run]
+id = "compound"
+title = "Any one loss is survivable"
+epoch = "2025-01-07T09:00:00-08:00"
+tick_ms = 1000
+horizon_s = 60
+seed = 1
+crs = "local"
+mode = "synthetic"
+
+[stress]
+demand = 3
+links = [
+  { id = "north", capacity = 2 },
+  { id = "south", capacity = 2 },
+  { id = "trail", capacity = 1 },
+]
+failures = [
+  { id = "lose-north", removes = ["north"] },
+  { id = "lose-south", removes = ["south"] },
+  { id = "lose-trail", removes = ["trail"] },
+]

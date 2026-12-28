@@ -1,0 +1,16 @@
+{
+  "request": {
+    "run": "run-mock-4"
+  },
+  "response": {
+    "bytes": 9314,
+    "first_s": 0.0,
+    "frame_interval_s": 30.0,
+    "frames": 181,
+    "geometry_id": "985e4cda03cb94d9",
+    "keyframe_every": 30,
+    "replay_version": 1,
+    "run": "run-mock-4",
+    "truncated": false
+  }
+}

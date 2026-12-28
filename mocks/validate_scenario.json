@@ -1,0 +1,19 @@
+{
+  "request": {
+    "kind": "toml",
+    "text": "schema_version = 1\n[run]\nid = \"x\"\nepoch = \"yesterday\"\ntick_ms = 0\nhorizon_s = 10\nseed = 1\ncrs = \"local\"\nmode = \"synthetic\"\n"
+  },
+  "response": {
+    "issues": [
+      {
+        "code": "invalid_input",
+        "message": "run.epoch: time \"yesterday\" needs an explicit UTC offset (RFC 3339): premature end of input"
+      },
+      {
+        "code": "invalid_input",
+        "message": "run: tick_ms must be > 0, got 0"
+      }
+    ],
+    "valid": false
+  }
+}

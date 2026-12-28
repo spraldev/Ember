@@ -1,0 +1,30 @@
+{
+  "request": null,
+  "response": [
+    {
+      "description": "Three care facilities share four vans; each plan works alone, together they fail.",
+      "name": "shared-vans",
+      "title": "Three facilities, one small fleet"
+    },
+    {
+      "description": "Ten cars get out while four residents without a ride stay behind.",
+      "name": "no-ride",
+      "title": "Every car gets out; four people do not"
+    },
+    {
+      "description": "Twelve cars, one narrow road and a deadline; for feasibility certificates.",
+      "name": "cut",
+      "title": "Twelve cars, one road, five ticks"
+    },
+    {
+      "description": "Small resource losses that are harmless alone and serious together; for stress tests.",
+      "name": "compound",
+      "title": "Any one loss is survivable"
+    },
+    {
+      "description": "About 150 households on a street grid with fire, a closure, warnings, vans and through traffic. For map and replay work.",
+      "name": "mock-town",
+      "title": "Mock town (fictional)"
+    }
+  ]
+}

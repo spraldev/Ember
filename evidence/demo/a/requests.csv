@@ -1,0 +1,5 @@
+request,pickup,people,wheelchairs,on_ready,status,search,searched_s,possible_at_first,considered,deferred,opened_s,assigned_s,boarded_s,delivered_s,vehicle
+ride-1,care-home,1,0,false,open,not_searched,,,0,0,0.0,,,,
+ride-2,care-home,1,0,false,open,not_searched,,,0,0,0.0,,,,
+ride-3,care-home,1,0,false,open,not_searched,,,0,0,0.0,,,,
+ride-4,care-home,1,0,false,open,not_searched,,,0,0,0.0,,,,

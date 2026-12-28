@@ -1,0 +1,91 @@
+{
+  "request": {
+    "run": "run-mock-4"
+  },
+  "response": {
+    "background_vehicles": 55,
+    "background_vehicles_crossed": 55,
+    "by_assistance": {
+      "none": {
+        "accepted": 290,
+        "accepted_by_deadline": 290,
+        "total": 394
+      },
+      "ride": {
+        "accepted": 5,
+        "accepted_by_deadline": 5,
+        "total": 5
+      },
+      "wheelchair": {
+        "accepted": 3,
+        "accepted_by_deadline": 3,
+        "total": 3
+      }
+    },
+    "civilian_cars": 132,
+    "civilian_cars_crossed": 128,
+    "civilian_clearance_s": null,
+    "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+    "finished": true,
+    "full_acceptance_s": null,
+    "gridlock_s": null,
+    "mode": "synthetic",
+    "p50_accept_s": 2291.0,
+    "p95_accept_s": null,
+    "persons": {
+      "accepted": 298,
+      "accepted_by_deadline": 298,
+      "total": 402
+    },
+    "persons_absent": 0,
+    "persons_crossed": 290,
+    "persons_in_requests": 8,
+    "persons_late": 0,
+    "persons_possibly_exposed": 13,
+    "requests_done": 8,
+    "requests_total": 8,
+    "reroutes": 0,
+    "scenario_id": "mock-town",
+    "scenario_sha256": "1a5e2b1cdef9d4655b7adf9cbd7b508daaef7384d80b9a4ca221a32a11bb68df",
+    "schema_version": 1,
+    "seed": 11,
+    "standing": {
+      "at_deadline": {
+        "accepted": 298,
+        "declined": 16,
+        "no_request": 40,
+        "no_route": 8,
+        "not_informed": 38,
+        "not_understood": 2
+      },
+      "at_horizon": {
+        "accepted": 298,
+        "declined": 16,
+        "no_request": 40,
+        "no_route": 8,
+        "not_informed": 38,
+        "not_understood": 2
+      }
+    },
+    "states": {
+      "accepted": 298,
+      "at_origin": 0,
+      "boarding": 0,
+      "transferring": 0,
+      "traveling": 0,
+      "unloading": 0,
+      "unresolved": 104,
+      "waiting": 0
+    },
+    "t_s": 5400,
+    "trips": 3,
+    "unresolved": {
+      "cue_not_understood": 2,
+      "decided_to_stay": 16,
+      "never_informed": 38,
+      "no_ride_available": 40,
+      "no_route": 8
+    },
+    "vehicle_moves": 4385
+  }
+}

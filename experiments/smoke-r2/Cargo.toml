@@ -1,0 +1,20 @@
+# Exploratory comparison of inputs and detectors; see src/main.rs. Outside the workspace, so that it
+# adds nothing to the application or to its locked source tree.
+[package]
+name = "smoke-r2"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+lco-core = { path = "../../crates/core" }
+lco-sim = { path = "../../crates/sim" }
+serde_json = "1"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.release]
+overflow-checks = true

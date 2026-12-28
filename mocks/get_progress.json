@@ -1,0 +1,30 @@
+{
+  "request": {
+    "run": "run-mock-4"
+  },
+  "response": {
+    "dropped_updates": 0,
+    "elapsed_ms": 0,
+    "fraction": 0.2777777777777778,
+    "frames": 51,
+    "horizon_s": 5400.0,
+    "next_seq": 1189,
+    "people": {
+      "accepted": 69,
+      "at_origin": 278,
+      "boarding": 2,
+      "transferring": 12,
+      "traveling": 20,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "run": "run-mock-4",
+    "simulated_seconds_per_second": 0.0,
+    "state": "paused",
+    "t_s": 1500.0,
+    "tick": 1500,
+    "ticks": 5400,
+    "vehicles_on_road": 10
+  }
+}

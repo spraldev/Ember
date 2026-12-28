@@ -1,0 +1,406 @@
+{
+ "note": "Unit tests inside a file count towards that file.",
+ "total": {
+  "lines": 15343,
+  "line_pct": 94.0,
+  "region_pct": 92.8
+ },
+ "modules": [
+  {
+   "file": "crates/bounds/src/flow.rs",
+   "lines": 93,
+   "line_pct": 96.8,
+   "region_pct": 97.0
+  },
+  {
+   "file": "crates/bounds/src/relax.rs",
+   "lines": 364,
+   "line_pct": 94.0,
+   "region_pct": 94.8
+  },
+  {
+   "file": "crates/cli/src/main.rs",
+   "lines": 253,
+   "line_pct": 64.4,
+   "region_pct": 65.1
+  },
+  {
+   "file": "crates/core/src/error.rs",
+   "lines": 31,
+   "line_pct": 93.5,
+   "region_pct": 95.9
+  },
+  {
+   "file": "crates/core/src/geo.rs",
+   "lines": 83,
+   "line_pct": 100,
+   "region_pct": 99.1
+  },
+  {
+   "file": "crates/core/src/hash.rs",
+   "lines": 23,
+   "line_pct": 95.7,
+   "region_pct": 84.8
+  },
+  {
+   "file": "crates/core/src/ids.rs",
+   "lines": 8,
+   "line_pct": 87.5,
+   "region_pct": 86.4
+  },
+  {
+   "file": "crates/core/src/io.rs",
+   "lines": 85,
+   "line_pct": 91.8,
+   "region_pct": 82.6
+  },
+  {
+   "file": "crates/core/src/rng.rs",
+   "lines": 30,
+   "line_pct": 100,
+   "region_pct": 100
+  },
+  {
+   "file": "crates/core/src/scenario.rs",
+   "lines": 444,
+   "line_pct": 87.4,
+   "region_pct": 80.3
+  },
+  {
+   "file": "crates/core/src/stats.rs",
+   "lines": 68,
+   "line_pct": 100,
+   "region_pct": 98.3
+  },
+  {
+   "file": "crates/core/src/time.rs",
+   "lines": 82,
+   "line_pct": 95.1,
+   "region_pct": 95.1
+  },
+  {
+   "file": "crates/core/src/units.rs",
+   "lines": 91,
+   "line_pct": 84.6,
+   "region_pct": 87.9
+  },
+  {
+   "file": "crates/core/src/validate.rs",
+   "lines": 452,
+   "line_pct": 91.8,
+   "region_pct": 95.8
+  },
+  {
+   "file": "crates/engine/src/api.rs",
+   "lines": 28,
+   "line_pct": 96.4,
+   "region_pct": 96.6
+  },
+  {
+   "file": "crates/engine/src/artifacts.rs",
+   "lines": 220,
+   "line_pct": 93.2,
+   "region_pct": 85.5
+  },
+  {
+   "file": "crates/engine/src/bindings.rs",
+   "lines": 39,
+   "line_pct": 97.4,
+   "region_pct": 98.6
+  },
+  {
+   "file": "crates/engine/src/engine.rs",
+   "lines": 880,
+   "line_pct": 95.9,
+   "region_pct": 93.2
+  },
+  {
+   "file": "crates/engine/src/error.rs",
+   "lines": 23,
+   "line_pct": 78.3,
+   "region_pct": 81.6
+  },
+  {
+   "file": "crates/engine/src/evidence.rs",
+   "lines": 194,
+   "line_pct": 57.7,
+   "region_pct": 60.3
+  },
+  {
+   "file": "crates/engine/src/historical.rs",
+   "lines": 712,
+   "line_pct": 88.3,
+   "region_pct": 86.3
+  },
+  {
+   "file": "crates/engine/src/jobs.rs",
+   "lines": 227,
+   "line_pct": 88.1,
+   "region_pct": 82.7
+  },
+  {
+   "file": "crates/engine/src/mock.rs",
+   "lines": 279,
+   "line_pct": 100,
+   "region_pct": 99.1
+  },
+  {
+   "file": "crates/engine/src/ops.rs",
+   "lines": 22,
+   "line_pct": 95.5,
+   "region_pct": 92.7
+  },
+  {
+   "file": "crates/engine/src/replay.rs",
+   "lines": 285,
+   "line_pct": 98.6,
+   "region_pct": 97.6
+  },
+  {
+   "file": "crates/engine/src/report.rs",
+   "lines": 281,
+   "line_pct": 87.2,
+   "region_pct": 84.0
+  },
+  {
+   "file": "crates/engine/src/statics.rs",
+   "lines": 111,
+   "line_pct": 100,
+   "region_pct": 99.5
+  },
+  {
+   "file": "crates/engine/src/stream.rs",
+   "lines": 54,
+   "line_pct": 90.7,
+   "region_pct": 93.5
+  },
+  {
+   "file": "crates/evaluator/src/lib.rs",
+   "lines": 406,
+   "line_pct": 97.5,
+   "region_pct": 96.6
+  },
+  {
+   "file": "crates/export/src/lib.rs",
+   "lines": 10,
+   "line_pct": 100,
+   "region_pct": 100
+  },
+  {
+   "file": "crates/fleet/src/calendar.rs",
+   "lines": 49,
+   "line_pct": 91.8,
+   "region_pct": 93
+  },
+  {
+   "file": "crates/fleet/src/conflict.rs",
+   "lines": 338,
+   "line_pct": 95.6,
+   "region_pct": 94.3
+  },
+  {
+   "file": "crates/fleet/src/exact.rs",
+   "lines": 587,
+   "line_pct": 99.3,
+   "region_pct": 98.8
+  },
+  {
+   "file": "crates/fleet/src/heuristic.rs",
+   "lines": 288,
+   "line_pct": 98.3,
+   "region_pct": 97.6
+  },
+  {
+   "file": "crates/fleet/src/model.rs",
+   "lines": 183,
+   "line_pct": 99.5,
+   "region_pct": 96.5
+  },
+  {
+   "file": "crates/fleet/src/verify.rs",
+   "lines": 148,
+   "line_pct": 99.3,
+   "region_pct": 98.3
+  },
+  {
+   "file": "crates/hazard/src/exposure.rs",
+   "lines": 83,
+   "line_pct": 97.6,
+   "region_pct": 97.7
+  },
+  {
+   "file": "crates/hazard/src/geometry.rs",
+   "lines": 107,
+   "line_pct": 88.8,
+   "region_pct": 91.3
+  },
+  {
+   "file": "crates/hazard/src/raster.rs",
+   "lines": 135,
+   "line_pct": 97.0,
+   "region_pct": 97.6
+  },
+  {
+   "file": "crates/ingest/src/area.rs",
+   "lines": 82,
+   "line_pct": 100,
+   "region_pct": 100
+  },
+  {
+   "file": "crates/ingest/src/checkpoint.rs",
+   "lines": 168,
+   "line_pct": 97.0,
+   "region_pct": 95.4
+  },
+  {
+   "file": "crates/ingest/src/demand.rs",
+   "lines": 111,
+   "line_pct": 98.2,
+   "region_pct": 98.5
+  },
+  {
+   "file": "crates/ingest/src/manifest.rs",
+   "lines": 76,
+   "line_pct": 90.8,
+   "region_pct": 82.9
+  },
+  {
+   "file": "crates/ingest/src/network.rs",
+   "lines": 677,
+   "line_pct": 94.2,
+   "region_pct": 94.9
+  },
+  {
+   "file": "crates/ingest/src/osm.rs",
+   "lines": 37,
+   "line_pct": 86.5,
+   "region_pct": 84.9
+  },
+  {
+   "file": "crates/ingest/src/pages.rs",
+   "lines": 46,
+   "line_pct": 91.3,
+   "region_pct": 91.7
+  },
+  {
+   "file": "crates/ingest/src/palisades.rs",
+   "lines": 917,
+   "line_pct": 94.3,
+   "region_pct": 90.9
+  },
+  {
+   "file": "crates/ingest/src/snap.rs",
+   "lines": 80,
+   "line_pct": 100,
+   "region_pct": 99.5
+  },
+  {
+   "file": "crates/ingest/src/units.rs",
+   "lines": 144,
+   "line_pct": 100,
+   "region_pct": 99.5
+  },
+  {
+   "file": "crates/people/src/cues.rs",
+   "lines": 195,
+   "line_pct": 100,
+   "region_pct": 100
+  },
+  {
+   "file": "crates/people/src/custody.rs",
+   "lines": 94,
+   "line_pct": 96.8,
+   "region_pct": 95.9
+  },
+  {
+   "file": "crates/people/src/ipf.rs",
+   "lines": 187,
+   "line_pct": 89.3,
+   "region_pct": 92.5
+  },
+  {
+   "file": "crates/people/src/synth.rs",
+   "lines": 273,
+   "line_pct": 98.5,
+   "region_pct": 98.7
+  },
+  {
+   "file": "crates/sim/src/cohort.rs",
+   "lines": 80,
+   "line_pct": 92.5,
+   "region_pct": 95
+  },
+  {
+   "file": "crates/sim/src/dispatch.rs",
+   "lines": 503,
+   "line_pct": 97.2,
+   "region_pct": 96.7
+  },
+  {
+   "file": "crates/sim/src/experiments.rs",
+   "lines": 493,
+   "line_pct": 93.3,
+   "region_pct": 90.6
+  },
+  {
+   "file": "crates/sim/src/model.rs",
+   "lines": 261,
+   "line_pct": 96.2,
+   "region_pct": 92.0
+  },
+  {
+   "file": "crates/sim/src/outcome.rs",
+   "lines": 157,
+   "line_pct": 96.8,
+   "region_pct": 97.1
+  },
+  {
+   "file": "crates/sim/src/sim.rs",
+   "lines": 1348,
+   "line_pct": 94.7,
+   "region_pct": 93.9
+  },
+  {
+   "file": "crates/traffic/src/ctm.rs",
+   "lines": 70,
+   "line_pct": 98.6,
+   "region_pct": 99.2
+  },
+  {
+   "file": "crates/traffic/src/detector.rs",
+   "lines": 172,
+   "line_pct": 99.4,
+   "region_pct": 99.7
+  },
+  {
+   "file": "crates/traffic/src/fractional.rs",
+   "lines": 35,
+   "line_pct": 100,
+   "region_pct": 100
+  },
+  {
+   "file": "crates/traffic/src/kernel.rs",
+   "lines": 906,
+   "line_pct": 96.4,
+   "region_pct": 96.5
+  },
+  {
+   "file": "crates/traffic/src/net.rs",
+   "lines": 259,
+   "line_pct": 97.7,
+   "region_pct": 96.0
+  },
+  {
+   "file": "crates/traffic/src/routing.rs",
+   "lines": 54,
+   "line_pct": 96.3,
+   "region_pct": 97.8
+  },
+  {
+   "file": "crates/traffic/src/td.rs",
+   "lines": 122,
+   "line_pct": 94.3,
+   "region_pct": 95.7
+  }
+ ]
+}

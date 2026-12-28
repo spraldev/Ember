@@ -1,0 +1,1318 @@
+{
+ "P1": {
+  "junction_node": 6944511691,
+  "final_bearing_deg": 116.0,
+  "windows": {
+   "150": {
+    "length_m": 150,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 14.0,
+    "ways": [
+     {
+      "way": 741827697,
+      "along_way_order": true,
+      "length_used_before_clip_m": 113.1,
+      "name": "West Sunset Boulevard",
+      "lanes": "2",
+      "oneway": "yes"
+     },
+     {
+      "way": 1235344436,
+      "along_way_order": true,
+      "length_used_before_clip_m": 50.8,
+      "name": "West Sunset Boulevard",
+      "lanes": "4",
+      "oneway": "yes"
+     }
+    ],
+    "node_path": [
+     6944432228,
+     6944432227,
+     6944432226,
+     6944432225,
+     6944432224,
+     11467694478,
+     6944511693,
+     6944511692,
+     6944511691
+    ],
+    "lonlat": [
+     [
+      -118.5310388,
+      34.0495773
+     ],
+     [
+      -118.5308021,
+      34.0496978
+     ],
+     [
+      -118.53055,
+      34.0497793
+     ],
+     [
+      -118.5302161,
+      34.049836
+     ],
+     [
+      -118.5299733,
+      34.0498404
+     ],
+     [
+      -118.529878,
+      34.0498331
+     ],
+     [
+      -118.5297835,
+      34.0498193
+     ],
+     [
+      -118.5294939,
+      34.0497499
+     ],
+     [
+      -118.5293551,
+      34.0496939
+     ]
+    ],
+    "signal_nodes_inside": []
+   },
+   "250": {
+    "length_m": 250,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 6.7,
+    "ways": [
+     {
+      "way": 741827697,
+      "along_way_order": true,
+      "length_used_before_clip_m": 205.9,
+      "name": "West Sunset Boulevard",
+      "lanes": "2",
+      "oneway": "yes"
+     },
+     {
+      "way": 1235344436,
+      "along_way_order": true,
+      "length_used_before_clip_m": 50.8,
+      "name": "West Sunset Boulevard",
+      "lanes": "4",
+      "oneway": "yes"
+     }
+    ],
+    "node_path": [
+     6944432231,
+     6944432230,
+     6944432229,
+     6944432228,
+     6944432227,
+     6944432226,
+     6944432225,
+     6944432224,
+     11467694478,
+     6944511693,
+     6944511692,
+     6944511691
+    ],
+    "lonlat": [
+     [
+      -118.5317449,
+      34.0489848
+     ],
+     [
+      -118.5315799,
+      34.049116
+     ],
+     [
+      -118.5312037,
+      34.0494664
+     ],
+     [
+      -118.5310388,
+      34.0495773
+     ],
+     [
+      -118.5308021,
+      34.0496978
+     ],
+     [
+      -118.53055,
+      34.0497793
+     ],
+     [
+      -118.5302161,
+      34.049836
+     ],
+     [
+      -118.5299733,
+      34.0498404
+     ],
+     [
+      -118.529878,
+      34.0498331
+     ],
+     [
+      -118.5297835,
+      34.0498193
+     ],
+     [
+      -118.5294939,
+      34.0497499
+     ],
+     [
+      -118.5293551,
+      34.0496939
+     ]
+    ],
+    "signal_nodes_inside": []
+   },
+   "400": {
+    "length_m": 400,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 1.0,
+    "ways": [
+     {
+      "way": 741827697,
+      "along_way_order": true,
+      "length_used_before_clip_m": 350.1,
+      "name": "West Sunset Boulevard",
+      "lanes": "2",
+      "oneway": "yes"
+     },
+     {
+      "way": 1235344436,
+      "along_way_order": true,
+      "length_used_before_clip_m": 50.8,
+      "name": "West Sunset Boulevard",
+      "lanes": "4",
+      "oneway": "yes"
+     }
+    ],
+    "node_path": [
+     6944432236,
+     6944432235,
+     6944432234,
+     6944432233,
+     6944432232,
+     6944432231,
+     6944432230,
+     6944432229,
+     6944432228,
+     6944432227,
+     6944432226,
+     6944432225,
+     6944432224,
+     11467694478,
+     6944511693,
+     6944511692,
+     6944511691
+    ],
+    "lonlat": [
+     [
+      -118.5332322,
+      34.0487303
+     ],
+     [
+      -118.5328004,
+      34.0486926
+     ],
+     [
+      -118.5325187,
+      34.0487092
+     ],
+     [
+      -118.5322773,
+      34.0487592
+     ],
+     [
+      -118.5320265,
+      34.0488426
+     ],
+     [
+      -118.5317449,
+      34.0489848
+     ],
+     [
+      -118.5315799,
+      34.049116
+     ],
+     [
+      -118.5312037,
+      34.0494664
+     ],
+     [
+      -118.5310388,
+      34.0495773
+     ],
+     [
+      -118.5308021,
+      34.0496978
+     ],
+     [
+      -118.53055,
+      34.0497793
+     ],
+     [
+      -118.5302161,
+      34.049836
+     ],
+     [
+      -118.5299733,
+      34.0498404
+     ],
+     [
+      -118.529878,
+      34.0498331
+     ],
+     [
+      -118.5297835,
+      34.0498193
+     ],
+     [
+      -118.5294939,
+      34.0497499
+     ],
+     [
+      -118.5293551,
+      34.0496939
+     ]
+    ],
+    "signal_nodes_inside": []
+   }
+  }
+ },
+ "P2": {
+  "junction_node": 6585208323,
+  "final_bearing_deg": 215.0,
+  "windows": {
+   "150": {
+    "length_m": 150,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 27.2,
+    "ways": [
+     {
+      "way": 42766630,
+      "along_way_order": true,
+      "length_used_before_clip_m": 45.5,
+      "name": "Temescal Canyon Road",
+      "lanes": "4",
+      "oneway": null
+     },
+     {
+      "way": 397521409,
+      "along_way_order": true,
+      "length_used_before_clip_m": 41.2,
+      "name": "Temescal Canyon Road",
+      "lanes": "5",
+      "oneway": null
+     },
+     {
+      "way": 397521414,
+      "along_way_order": true,
+      "length_used_before_clip_m": 90.6,
+      "name": "Temescal Canyon Road",
+      "lanes": "6",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     247815126,
+     2371239196,
+     540018196,
+     658962807,
+     6585185858,
+     6585208323
+    ],
+    "lonlat": [
+     [
+      -118.5345129,
+      34.0370292
+     ],
+     [
+      -118.5348455,
+      34.0367269
+     ],
+     [
+      -118.5351536,
+      34.0364589
+     ],
+     [
+      -118.5354282,
+      34.0361975
+     ],
+     [
+      -118.535658,
+      34.0359296
+     ],
+     [
+      -118.5357544,
+      34.0358157
+     ]
+    ],
+    "signal_nodes_inside": []
+   },
+   "250": {
+    "length_m": 250,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 1.8,
+    "ways": [
+     {
+      "way": 42766630,
+      "along_way_order": true,
+      "length_used_before_clip_m": 120.1,
+      "name": "Temescal Canyon Road",
+      "lanes": "4",
+      "oneway": null
+     },
+     {
+      "way": 397521409,
+      "along_way_order": true,
+      "length_used_before_clip_m": 41.2,
+      "name": "Temescal Canyon Road",
+      "lanes": "5",
+      "oneway": null
+     },
+     {
+      "way": 397521414,
+      "along_way_order": true,
+      "length_used_before_clip_m": 90.6,
+      "name": "Temescal Canyon Road",
+      "lanes": "6",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     865900035,
+     865899871,
+     247815126,
+     2371239196,
+     540018196,
+     658962807,
+     6585185858,
+     6585208323
+    ],
+    "lonlat": [
+     [
+      -118.534055,
+      34.0375811
+     ],
+     [
+      -118.534246,
+      34.0373181
+     ],
+     [
+      -118.5345129,
+      34.0370292
+     ],
+     [
+      -118.5348455,
+      34.0367269
+     ],
+     [
+      -118.5351536,
+      34.0364589
+     ],
+     [
+      -118.5354282,
+      34.0361975
+     ],
+     [
+      -118.535658,
+      34.0359296
+     ],
+     [
+      -118.5357544,
+      34.0358157
+     ]
+    ],
+    "signal_nodes_inside": []
+   },
+   "400": {
+    "length_m": 400,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 33.3,
+    "ways": [
+     {
+      "way": 42766630,
+      "along_way_order": true,
+      "length_used_before_clip_m": 301.6,
+      "name": "Temescal Canyon Road",
+      "lanes": "4",
+      "oneway": null
+     },
+     {
+      "way": 397521409,
+      "along_way_order": true,
+      "length_used_before_clip_m": 41.2,
+      "name": "Temescal Canyon Road",
+      "lanes": "5",
+      "oneway": null
+     },
+     {
+      "way": 397521414,
+      "along_way_order": true,
+      "length_used_before_clip_m": 90.6,
+      "name": "Temescal Canyon Road",
+      "lanes": "6",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     540018200,
+     540018199,
+     540018198,
+     123044813,
+     6023348966,
+     865900035,
+     865899871,
+     247815126,
+     2371239196,
+     540018196,
+     658962807,
+     6585185858,
+     6585208323
+    ],
+    "lonlat": [
+     [
+      -118.5334947,
+      34.039137
+     ],
+     [
+      -118.5336611,
+      34.0384436
+     ],
+     [
+      -118.5337549,
+      34.0381514
+     ],
+     [
+      -118.5338611,
+      34.0379128
+     ],
+     [
+      -118.5339467,
+      34.0377533
+     ],
+     [
+      -118.534055,
+      34.0375811
+     ],
+     [
+      -118.534246,
+      34.0373181
+     ],
+     [
+      -118.5345129,
+      34.0370292
+     ],
+     [
+      -118.5348455,
+      34.0367269
+     ],
+     [
+      -118.5351536,
+      34.0364589
+     ],
+     [
+      -118.5354282,
+      34.0361975
+     ],
+     [
+      -118.535658,
+      34.0359296
+     ],
+     [
+      -118.5357544,
+      34.0358157
+     ]
+    ],
+    "signal_nodes_inside": []
+   }
+  }
+ },
+ "P3": {
+  "junction_node": 122923364,
+  "final_bearing_deg": 55.6,
+  "windows": {
+   "150": {
+    "length_m": 150,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 20.0,
+    "ways": [
+     {
+      "way": 121304176,
+      "along_way_order": false,
+      "length_used_before_clip_m": 170.0,
+      "name": "West Sunset Boulevard",
+      "lanes": "4",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     123082482,
+     7144891972,
+     123082478,
+     122923364
+    ],
+    "lonlat": [
+     [
+      -118.4988327,
+      34.0545359
+     ],
+     [
+      -118.4985686,
+      34.0547611
+     ],
+     [
+      -118.4982881,
+      34.0549405
+     ],
+     [
+      -118.4973701,
+      34.0554608
+     ]
+    ],
+    "signal_nodes_inside": []
+   },
+   "250": {
+    "length_m": 250,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 28.0,
+    "ways": [
+     {
+      "way": 121304176,
+      "along_way_order": false,
+      "length_used_before_clip_m": 278.0,
+      "name": "West Sunset Boulevard",
+      "lanes": "4",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     123082485,
+     635559137,
+     7144891971,
+     123082483,
+     123082482,
+     7144891972,
+     123082478,
+     122923364
+    ],
+    "lonlat": [
+     [
+      -118.4992788,
+      34.0536483
+     ],
+     [
+      -118.4992067,
+      34.0539018
+     ],
+     [
+      -118.4991033,
+      34.0541546
+     ],
+     [
+      -118.4989943,
+      34.0543464
+     ],
+     [
+      -118.4988327,
+      34.0545359
+     ],
+     [
+      -118.4985686,
+      34.0547611
+     ],
+     [
+      -118.4982881,
+      34.0549405
+     ],
+     [
+      -118.4973701,
+      34.0554608
+     ]
+    ],
+    "signal_nodes_inside": []
+   },
+   "400": {
+    "length_m": 400,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 5.7,
+    "ways": [
+     {
+      "way": 121304176,
+      "along_way_order": false,
+      "length_used_before_clip_m": 405.7,
+      "name": "West Sunset Boulevard",
+      "lanes": "4",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     123063209,
+     2467943690,
+     271821685,
+     2467943689,
+     123082489,
+     123082487,
+     9188657189,
+     123082485,
+     635559137,
+     7144891971,
+     123082483,
+     123082482,
+     7144891972,
+     123082478,
+     122923364
+    ],
+    "lonlat": [
+     [
+      -118.50024,
+      34.0528753
+     ],
+     [
+      -118.5000612,
+      34.0529309
+     ],
+     [
+      -118.4999147,
+      34.0529995
+     ],
+     [
+      -118.4997557,
+      34.0530932
+     ],
+     [
+      -118.499607,
+      34.0532126
+     ],
+     [
+      -118.499436,
+      34.0533965
+     ],
+     [
+      -118.4993496,
+      34.053506
+     ],
+     [
+      -118.4992788,
+      34.0536483
+     ],
+     [
+      -118.4992067,
+      34.0539018
+     ],
+     [
+      -118.4991033,
+      34.0541546
+     ],
+     [
+      -118.4989943,
+      34.0543464
+     ],
+     [
+      -118.4988327,
+      34.0545359
+     ],
+     [
+      -118.4985686,
+      34.0547611
+     ],
+     [
+      -118.4982881,
+      34.0549405
+     ],
+     [
+      -118.4973701,
+      34.0554608
+     ]
+    ],
+    "signal_nodes_inside": []
+   }
+  }
+ },
+ "P4": {
+  "junction_node": 6585208323,
+  "final_bearing_deg": 124.1,
+  "windows": {
+   "150": {
+    "length_m": 150,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 55.5,
+    "ways": [
+     {
+      "way": 397516876,
+      "along_way_order": false,
+      "length_used_before_clip_m": 122.0,
+      "name": "Pacific Coast Highway",
+      "lanes": "6",
+      "oneway": null
+     },
+     {
+      "way": 133349524,
+      "along_way_order": false,
+      "length_used_before_clip_m": 63.9,
+      "name": "Pacific Coast Highway",
+      "lanes": "7",
+      "oneway": null
+     },
+     {
+      "way": 34546690,
+      "along_way_order": false,
+      "length_used_before_clip_m": 19.6,
+      "name": "Pacific Coast Highway",
+      "lanes": "7",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     6585177065,
+     6585177063,
+     6585177061,
+     6585208324,
+     6585208323
+    ],
+    "lonlat": [
+     [
+      -118.5376687,
+      34.0367635
+     ],
+     [
+      -118.5365301,
+      34.0362032
+     ],
+     [
+      -118.5361276,
+      34.0360153
+     ],
+     [
+      -118.535931,
+      34.0359147
+     ],
+     [
+      -118.5357544,
+      34.0358157
+     ]
+    ],
+    "signal_nodes_inside": []
+   },
+   "250": {
+    "length_m": 250,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 21.8,
+    "ways": [
+     {
+      "way": 397516873,
+      "along_way_order": false,
+      "length_used_before_clip_m": 66.3,
+      "name": "Pacific Coast Highway",
+      "lanes": "6",
+      "oneway": null
+     },
+     {
+      "way": 397516876,
+      "along_way_order": false,
+      "length_used_before_clip_m": 122.0,
+      "name": "Pacific Coast Highway",
+      "lanes": "6",
+      "oneway": null
+     },
+     {
+      "way": 133349524,
+      "along_way_order": false,
+      "length_used_before_clip_m": 63.9,
+      "name": "Pacific Coast Highway",
+      "lanes": "7",
+      "oneway": null
+     },
+     {
+      "way": 34546690,
+      "along_way_order": false,
+      "length_used_before_clip_m": 19.6,
+      "name": "Pacific Coast Highway",
+      "lanes": "7",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     123307826,
+     6585177065,
+     6585177063,
+     6585177061,
+     6585208324,
+     6585208323
+    ],
+    "lonlat": [
+     [
+      -118.5382885,
+      34.0370662
+     ],
+     [
+      -118.5376687,
+      34.0367635
+     ],
+     [
+      -118.5365301,
+      34.0362032
+     ],
+     [
+      -118.5361276,
+      34.0360153
+     ],
+     [
+      -118.535931,
+      34.0359147
+     ],
+     [
+      -118.5357544,
+      34.0358157
+     ]
+    ],
+    "signal_nodes_inside": []
+   },
+   "400": {
+    "length_m": 400,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 86.2,
+    "ways": [
+     {
+      "way": 73142618,
+      "along_way_order": false,
+      "length_used_before_clip_m": 214.4,
+      "name": "Pacific Coast Highway",
+      "lanes": "5",
+      "oneway": null
+     },
+     {
+      "way": 397516873,
+      "along_way_order": false,
+      "length_used_before_clip_m": 66.3,
+      "name": "Pacific Coast Highway",
+      "lanes": "6",
+      "oneway": null
+     },
+     {
+      "way": 397516876,
+      "along_way_order": false,
+      "length_used_before_clip_m": 122.0,
+      "name": "Pacific Coast Highway",
+      "lanes": "6",
+      "oneway": null
+     },
+     {
+      "way": 133349524,
+      "along_way_order": false,
+      "length_used_before_clip_m": 63.9,
+      "name": "Pacific Coast Highway",
+      "lanes": "7",
+      "oneway": null
+     },
+     {
+      "way": 34546690,
+      "along_way_order": false,
+      "length_used_before_clip_m": 19.6,
+      "name": "Pacific Coast Highway",
+      "lanes": "7",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     442650979,
+     534756111,
+     534756109,
+     123307826,
+     6585177065,
+     6585177063,
+     6585177061,
+     6585208324,
+     6585208323
+    ],
+    "lonlat": [
+     [
+      -118.5402611,
+      34.0380878
+     ],
+     [
+      -118.5394562,
+      34.0376546
+     ],
+     [
+      -118.538661,
+      34.0372348
+     ],
+     [
+      -118.5382885,
+      34.0370662
+     ],
+     [
+      -118.5376687,
+      34.0367635
+     ],
+     [
+      -118.5365301,
+      34.0362032
+     ],
+     [
+      -118.5361276,
+      34.0360153
+     ],
+     [
+      -118.535931,
+      34.0359147
+     ],
+     [
+      -118.5357544,
+      34.0358157
+     ]
+    ],
+    "signal_nodes_inside": []
+   }
+  }
+ },
+ "P5": {
+  "junction_node": 123635092,
+  "final_bearing_deg": 145.2,
+  "windows": {
+   "150": {
+    "length_m": 150,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 4.7,
+    "ways": [
+     {
+      "way": 13343294,
+      "along_way_order": true,
+      "length_used_before_clip_m": 34.4,
+      "name": "Entrada Drive",
+      "lanes": "2",
+      "oneway": null
+     },
+     {
+      "way": 13465276,
+      "along_way_order": true,
+      "length_used_before_clip_m": 120.3,
+      "name": "7th Street",
+      "lanes": "2",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     4890937353,
+     122948690,
+     539523372,
+     7165283041,
+     536316138,
+     123635092
+    ],
+    "lonlat": [
+     [
+      -118.5088594,
+      34.0332647
+     ],
+     [
+      -118.5086953,
+      34.0329868
+     ],
+     [
+      -118.5084817,
+      34.0326864
+     ],
+     [
+      -118.5082856,
+      34.032454
+     ],
+     [
+      -118.5080463,
+      34.0321648
+     ],
+     [
+      -118.5079784,
+      34.0320838
+     ]
+    ],
+    "signal_nodes_inside": []
+   },
+   "250": {
+    "length_m": 250,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 6.6,
+    "ways": [
+     {
+      "way": 13343294,
+      "along_way_order": true,
+      "length_used_before_clip_m": 136.4,
+      "name": "Entrada Drive",
+      "lanes": "2",
+      "oneway": null
+     },
+     {
+      "way": 13465276,
+      "along_way_order": true,
+      "length_used_before_clip_m": 120.3,
+      "name": "7th Street",
+      "lanes": "2",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     122948685,
+     527711150,
+     527711151,
+     527734468,
+     4890937351,
+     122948688,
+     4890937352,
+     527734469,
+     536316135,
+     4890937353,
+     122948690,
+     539523372,
+     7165283041,
+     536316138,
+     123635092
+    ],
+    "lonlat": [
+     [
+      -118.5088009,
+      34.0341672
+     ],
+     [
+      -118.5087968,
+      34.0341023
+     ],
+     [
+      -118.5088409,
+      34.0339352
+     ],
+     [
+      -118.5088856,
+      34.0337433
+     ],
+     [
+      -118.508904,
+      34.0336522
+     ],
+     [
+      -118.5089167,
+      34.0335611
+     ],
+     [
+      -118.5089158,
+      34.0334987
+     ],
+     [
+      -118.5089029,
+      34.0334199
+     ],
+     [
+      -118.508883,
+      34.0333275
+     ],
+     [
+      -118.5088594,
+      34.0332647
+     ],
+     [
+      -118.5086953,
+      34.0329868
+     ],
+     [
+      -118.5084817,
+      34.0326864
+     ],
+     [
+      -118.5082856,
+      34.032454
+     ],
+     [
+      -118.5080463,
+      34.0321648
+     ],
+     [
+      -118.5079784,
+      34.0320838
+     ]
+    ],
+    "signal_nodes_inside": []
+   },
+   "400": {
+    "length_m": 400,
+    "stop": "target length reached",
+    "start_offset_into_first_polyline_m": 22.8,
+    "ways": [
+     {
+      "way": 42293047,
+      "along_way_order": true,
+      "length_used_before_clip_m": 136.2,
+      "name": "Entrada Drive",
+      "lanes": "2",
+      "oneway": null
+     },
+     {
+      "way": 13343294,
+      "along_way_order": true,
+      "length_used_before_clip_m": 166.3,
+      "name": "Entrada Drive",
+      "lanes": "2",
+      "oneway": null
+     },
+     {
+      "way": 13465276,
+      "along_way_order": true,
+      "length_used_before_clip_m": 120.3,
+      "name": "7th Street",
+      "lanes": "2",
+      "oneway": null
+     }
+    ],
+    "node_path": [
+     122948705,
+     2327478001,
+     527676067,
+     527676068,
+     122948706,
+     527674858,
+     4890937350,
+     527674861,
+     4890937349,
+     527674863,
+     4890937348,
+     122948682,
+     527674837,
+     4890937347,
+     122948685,
+     527711150,
+     527711151,
+     527734468,
+     4890937351,
+     122948688,
+     4890937352,
+     527734469,
+     536316135,
+     4890937353,
+     122948690,
+     539523372,
+     7165283041,
+     536316138,
+     123635092
+    ],
+    "lonlat": [
+     [
+      -118.5101787,
+      34.0338512
+     ],
+     [
+      -118.5100129,
+      34.0340117
+     ],
+     [
+      -118.5097853,
+      34.0341807
+     ],
+     [
+      -118.5095667,
+      34.0342985
+     ],
+     [
+      -118.5093867,
+      34.0343768
+     ],
+     [
+      -118.5092607,
+      34.0344167
+     ],
+     [
+      -118.5092054,
+      34.0344304
+     ],
+     [
+      -118.5091502,
+      34.0344383
+     ],
+     [
+      -118.509102,
+      34.0344351
+     ],
+     [
+      -118.5090444,
+      34.0344275
+     ],
+     [
+      -118.508992,
+      34.0344174
+     ],
+     [
+      -118.5089537,
+      34.0343989
+     ],
+     [
+      -118.5088754,
+      34.0343235
+     ],
+     [
+      -118.5088222,
+      34.034242
+     ],
+     [
+      -118.5088009,
+      34.0341672
+     ],
+     [
+      -118.5087968,
+      34.0341023
+     ],
+     [
+      -118.5088409,
+      34.0339352
+     ],
+     [
+      -118.5088856,
+      34.0337433
+     ],
+     [
+      -118.508904,
+      34.0336522
+     ],
+     [
+      -118.5089167,
+      34.0335611
+     ],
+     [
+      -118.5089158,
+      34.0334987
+     ],
+     [
+      -118.5089029,
+      34.0334199
+     ],
+     [
+      -118.508883,
+      34.0333275
+     ],
+     [
+      -118.5088594,
+      34.0332647
+     ],
+     [
+      -118.5086953,
+      34.0329868
+     ],
+     [
+      -118.5084817,
+      34.0326864
+     ],
+     [
+      -118.5082856,
+      34.032454
+     ],
+     [
+      -118.5080463,
+      34.0321648
+     ],
+     [
+      -118.5079784,
+      34.0320838
+     ]
+    ],
+    "signal_nodes_inside": []
+   }
+  }
+ }
+}

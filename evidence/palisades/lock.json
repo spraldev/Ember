@@ -1,0 +1,511 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-27T21:33:46Z",
+  "commit": "none: the project is not under version control; see source_tree_sha256",
+  "dirty_diff_sha256": "not computed; source_tree_sha256 covers every first-party source file",
+  "source_tree_sha256": "de24e7552005124f96146a6a27cd3bcaebc7f4e72815c9e7c6691532c2819440",
+  "engine_version": "0.1.0",
+  "inputs": {
+    "experiment.toml": "3ab70fd2b8cfe40d80df3cd3a67d65acb4f901ca8ccc5b17d0439668f401d6f7",
+    "inputs/checkpoints.json": "b6ae9a3e0000a160dc5206a21b592a91943d7c0834c91211cb679aee448dd2fc",
+    "inputs/compile_report.json": "b5e98c8f24854a07eb35ca6ee11182d19ddbeca2ece4af9d07757c034e865db6",
+    "inputs/scenario.toml": "62a37fcab5f4341cc971de5f0f23021cc4cb6142ffd0d2dc3894612a87b38297",
+    "inputs/tables/background.csv": "6e708add88c7fdc2e7fdb2f6db67ff0c7b140621f88473c16e8b1b8b0d64e6fb",
+    "inputs/tables/building.csv": "61028024a2fbc3560efe4d6ee16e617e52a79343abb48cf7445f94b03ef6ab24",
+    "inputs/tables/cue.csv": "999b7bbde808d3b5d769c9fe287ec60aa36da52502d81b3236633959470986d4",
+    "inputs/tables/edge.csv": "f3074f9de2c78973dee94c8eb36dbda50b54ffa133517975c40a1f93b610b5e2",
+    "inputs/tables/household.csv": "7e703bbf51940ec6a02b5af48c126b8b8f50f34c5a3173906086410fadc37c45",
+    "inputs/tables/movement.csv": "138bd87b996e4b7b4fc62b10203a1fd84c8e961bbeab3e75eecbd8b7813848fb",
+    "inputs/tables/node.csv": "ef65a43183f47518990e98a8a75371184774517e7519d053109f27a3371307bc",
+    "inputs/tables/person.csv": "6865f77ccd07246590d74ce7dfbcd757a7bf44cf7ad4fe00b3e7f15e4d9b7035",
+    "source:../data/palisades/compile.toml": "9b0ccfe1955605a03fe69f3eaeef97657ab4ff6bfd9bcff542a74f20e15103dd",
+    "source:../data/palisades/manifest.toml": "8f3c142bdc86640c72b47c36977e7b7cd1b00a7d663938ca471dc8e0de9e3103",
+    "source:../data/palisades/observation_registry.csv": "c6cbd1f54f50a557bcad6b988d0266dec6eeda56143da528b208c34ab1f43e09",
+    "source:crosswalk/palisades.csv": "ae34344cfdda9a3cd4c3410f1f01140ee7b2509e1dae5a02ee0b551b4478b4fe"
+  },
+  "config": {
+    "arm": [
+      {
+        "cues": [],
+        "disruptions": true,
+        "id": "A",
+        "title": "ordinary traffic only"
+      },
+      {
+        "cues": [
+          "order"
+        ],
+        "disruptions": true,
+        "id": "B",
+        "title": "evacuation triggered by orders only"
+      },
+      {
+        "cues": [
+          "warning",
+          "order",
+          "door_knock",
+          "observed_sign",
+          "social_contact"
+        ],
+        "disruptions": true,
+        "id": "C",
+        "title": "all cues"
+      },
+      {
+        "cues": [],
+        "disruptions": false,
+        "id": "N",
+        "title": "normal day, no fire and no closures"
+      }
+    ],
+    "case": [
+      {
+        "all_exits": false,
+        "arm": "C",
+        "background_scale": 0.75,
+        "capacity_scale": null,
+        "delay_scale": null,
+        "drop_cues": [],
+        "drop_disruptions": [],
+        "even_signals": false,
+        "id": "ordinary_low",
+        "reach_scale": null,
+        "title": "ordinary traffic x 0.75"
+      },
+      {
+        "all_exits": false,
+        "arm": "C",
+        "background_scale": 1.25,
+        "capacity_scale": null,
+        "delay_scale": null,
+        "drop_cues": [],
+        "drop_disruptions": [],
+        "even_signals": false,
+        "id": "ordinary_high",
+        "reach_scale": null,
+        "title": "ordinary traffic x 1.25"
+      },
+      {
+        "all_exits": false,
+        "arm": "C",
+        "background_scale": null,
+        "capacity_scale": 0.8,
+        "delay_scale": null,
+        "drop_cues": [],
+        "drop_disruptions": [],
+        "even_signals": false,
+        "id": "capacity_low",
+        "reach_scale": null,
+        "title": "road capacity x 0.8"
+      },
+      {
+        "all_exits": false,
+        "arm": "C",
+        "background_scale": null,
+        "capacity_scale": 1.2,
+        "delay_scale": null,
+        "drop_cues": [],
+        "drop_disruptions": [],
+        "even_signals": false,
+        "id": "capacity_high",
+        "reach_scale": null,
+        "title": "road capacity x 1.2 (bounded by the flow relation)"
+      },
+      {
+        "all_exits": false,
+        "arm": "C",
+        "background_scale": null,
+        "capacity_scale": null,
+        "delay_scale": null,
+        "drop_cues": [],
+        "drop_disruptions": [],
+        "even_signals": false,
+        "id": "reach_low",
+        "reach_scale": 0.5,
+        "title": "cue reach x 0.5"
+      },
+      {
+        "all_exits": false,
+        "arm": "C",
+        "background_scale": null,
+        "capacity_scale": null,
+        "delay_scale": 2.0,
+        "drop_cues": [],
+        "drop_disruptions": [],
+        "even_signals": false,
+        "id": "slower",
+        "reach_scale": null,
+        "title": "decision and preparation x 2"
+      },
+      {
+        "all_exits": false,
+        "arm": "C",
+        "background_scale": null,
+        "capacity_scale": null,
+        "delay_scale": 0.5,
+        "drop_cues": [],
+        "drop_disruptions": [],
+        "even_signals": false,
+        "id": "faster",
+        "reach_scale": null,
+        "title": "decision and preparation x 0.5"
+      },
+      {
+        "all_exits": false,
+        "arm": "C",
+        "background_scale": null,
+        "capacity_scale": null,
+        "delay_scale": null,
+        "drop_cues": [
+          "X-"
+        ],
+        "drop_disruptions": [],
+        "even_signals": false,
+        "id": "recorded_cues",
+        "reach_scale": null,
+        "title": "without the assumed smoke, door and social cues"
+      },
+      {
+        "all_exits": false,
+        "arm": "C",
+        "background_scale": null,
+        "capacity_scale": null,
+        "delay_scale": null,
+        "drop_cues": [],
+        "drop_disruptions": [
+          "D03",
+          "D12"
+        ],
+        "even_signals": false,
+        "id": "no_factor_closures",
+        "reach_scale": null,
+        "title": "without the two partial closures of assumed strength"
+      },
+      {
+        "all_exits": false,
+        "arm": "C",
+        "background_scale": null,
+        "capacity_scale": null,
+        "delay_scale": null,
+        "drop_cues": [],
+        "drop_disruptions": [],
+        "even_signals": true,
+        "id": "even_signals",
+        "reach_scale": null,
+        "title": "equal green for both phases"
+      },
+      {
+        "all_exits": true,
+        "arm": "C",
+        "background_scale": null,
+        "capacity_scale": null,
+        "delay_scale": null,
+        "drop_cues": [],
+        "drop_disruptions": [],
+        "even_signals": false,
+        "id": "all_exits",
+        "reach_scale": null,
+        "title": "evacuees may leave on every side of the map"
+      }
+    ],
+    "completion": {
+      "arm": "C",
+      "horizon_s": 54000,
+      "seeds": [
+        2000,
+        2020
+      ]
+    },
+    "dataset": "../compiled/palisades",
+    "exclusions": [
+      "The 15:15 gap on west Sunset is missing data and is not scored.",
+      "Requested, declined or merely started closures are not applied.",
+      "Abandoned cars and observed gridlock (D10, D15) are partly outcomes and are not inputs.",
+      "Incident-day volumes and exit shares are not inputs."
+    ],
+    "name": "palisades",
+    "parameter": [
+      {
+        "evidence": "ASSUMPTION A-NET. No timing plans available. Chosen so that the normal day (arm N) does not gridlock; no checkpoint speed was looked at.",
+        "name": "signal timing",
+        "value": "two phases, 90 or 120 s, green in proportion to ordinary flow"
+      },
+      {
+        "evidence": "ESTIMATE A-BG-COUNTS. Counts mostly from 2013 to 2015; no hourly profile for these roads.",
+        "name": "ordinary traffic",
+        "value": "trip table fitted to LADOT and Caltrans counts, at most 85% of any capacity"
+      },
+      {
+        "evidence": "ASSUMPTION A-POP-MIDDAY. Visitors, workers and schools are not represented.",
+        "name": "people at home",
+        "value": 0.45
+      },
+      {
+        "evidence": "HYPOTHETICAL A-DIS-EXTENT. The logs give neither.",
+        "name": "extent and end of closures",
+        "value": "one road segment per record; no end unless stated in compile.toml"
+      },
+      {
+        "evidence": "ASSUMPTION A-CUE-DIFFUSION. Times from the public timeline; reach not recorded anywhere.",
+        "name": "smoke, door-to-door and social cues",
+        "value": "10:30, 10:43 and 11:00 PST within assumed radii"
+      },
+      {
+        "evidence": "MODEL LIMIT. SUMO's zipper merge discharged about 13% less in evidence/sumo; the case capacity_low spans that difference.",
+        "name": "merging traffic",
+        "value": "no loss of capacity where two streams join"
+      },
+      {
+        "evidence": "NOT TESTED. No smaller or larger extract was compiled; only the set of permitted exits is varied (case all_exits).",
+        "name": "edge of the map",
+        "value": "one extent"
+      }
+    ],
+    "primary_extent_m": 250,
+    "primary_window": "following",
+    "revision": 1,
+    "schema_version": 1,
+    "seeds": {
+      "extended": [
+        2000,
+        2500
+      ],
+      "max_error_mph": 0.5,
+      "primary": [
+        2000,
+        2100
+      ],
+      "sensitivity": [
+        2000,
+        2020
+      ]
+    },
+    "sources": [
+      "../data/palisades/manifest.toml",
+      "../data/palisades/compile.toml",
+      "../data/palisades/observation_registry.csv",
+      "crosswalk/palisades.csv"
+    ]
+  },
+  "config_sha256": "769816950685450abad3755b57590d3426b9bf8be5565f3c18468907c39cbf2d",
+  "seeds": [
+    2000,
+    2100
+  ],
+  "extended_seeds": [
+    2000,
+    2500
+  ],
+  "extension_rule": "Use the extended seeds for every arm if the standard error of any checkpoint mean exceeds 0.5 mph in any arm at the primary window and extent.",
+  "arms": [
+    "A: ordinary traffic only",
+    "B: evacuation triggered by orders only",
+    "C: all cues",
+    "N: normal day, no fire and no closures",
+    "C:ordinary_low: ordinary traffic x 0.75",
+    "C:ordinary_high: ordinary traffic x 1.25",
+    "C:capacity_low: road capacity x 0.8",
+    "C:capacity_high: road capacity x 1.2 (bounded by the flow relation)",
+    "C:reach_low: cue reach x 0.5",
+    "C:slower: decision and preparation x 2",
+    "C:faster: decision and preparation x 0.5",
+    "C:recorded_cues: without the assumed smoke, door and social cues",
+    "C:no_factor_closures: without the two partial closures of assumed strength",
+    "C:even_signals: equal green for both phases",
+    "C:all_exits: evacuees may leave on every side of the map"
+  ],
+  "checkpoints": [
+    {
+      "id": "P1",
+      "local_time": "2025-01-07T11:45:00-08:00",
+      "t_s": 9900,
+      "road": "Sunset Blvd",
+      "cross_street": "Temescal Canyon Rd",
+      "direction": "EB",
+      "designation": "proxy",
+      "confidence": "medium",
+      "extent_m": 250,
+      "reason": "Eastbound carriageway of Sunset reaches its own signal node at Temescal Canyon Rd. [target length reached] stated node chain (an independent walk agrees)"
+    },
+    {
+      "id": "P2",
+      "local_time": "2025-01-07T12:00:00-08:00",
+      "t_s": 10800,
+      "road": "Temescal Canyon Rd",
+      "cross_street": "CA-1",
+      "direction": "SB",
+      "designation": "proxy",
+      "confidence": "medium",
+      "extent_m": 250,
+      "reason": "Temescal Canyon Rd southbound ends at its signal on CA-1; undivided OSM way driven forward. [target length reached] stated node chain (an independent walk agrees)"
+    },
+    {
+      "id": "P3",
+      "local_time": "2025-01-07T12:15:00-08:00",
+      "t_s": 11700,
+      "road": "Sunset Blvd",
+      "cross_street": "Allenford Ave",
+      "direction": "EB",
+      "designation": "proxy",
+      "confidence": "medium",
+      "extent_m": 250,
+      "reason": "Undivided Sunset Blvd approached from the west, ending at the Allenford Ave signal. [target length reached] stated node chain (an independent walk agrees)"
+    },
+    {
+      "id": "P4",
+      "local_time": "2025-01-07T13:00:00-08:00",
+      "t_s": 14400,
+      "road": "CA-1",
+      "cross_street": "Temescal Canyon Rd",
+      "direction": "SB",
+      "designation": "proxy",
+      "confidence": "medium",
+      "extent_m": 250,
+      "reason": "CA-1 approached from the north-west (Castellammare side), towards Santa Monica, ending at the Temescal signal. [target length reached] stated node chain (an independent walk agrees)"
+    },
+    {
+      "id": "P5",
+      "local_time": "2025-01-07T13:00:00-08:00",
+      "t_s": 14400,
+      "road": "Entrada Dr",
+      "cross_street": "San Vicente Blvd",
+      "direction": "NB",
+      "designation": "proxy",
+      "confidence": "low",
+      "extent_m": 250,
+      "reason": "In OSM Entrada Dr becomes 7th Street at Adelaide Dr, about 120 m before San Vicente Blvd; no node joins the two names. The proxy crosses that name change on one continuous carriageway. Signed NB, but the last stretch after the hairpin runs roughly south-east. [target length reached] stated node chain (NOT confirmed by the independent walk)"
+    }
+  ],
+  "exclusions": [
+    "The 15:15 gap on west Sunset is missing data and is not scored.",
+    "Requested, declined or merely started closures are not applied.",
+    "Abandoned cars and observed gridlock (D10, D15) are partly outcomes and are not inputs.",
+    "Incident-day volumes and exit shares are not inputs."
+  ],
+  "aggregation": "Edie speed per seed (total distance over total time inside the window, stopped vehicles included), then the median over seeds. A window without vehicles is missing, not zero.",
+  "baselines": [
+    "A: ordinary traffic with the same disruptions",
+    "B: order-triggered evacuation only",
+    "constant 10 mph"
+  ],
+  "metrics": [
+    "MAE of per-point medians, mph",
+    "RMSE of per-point medians, mph",
+    "bias of per-point medians, mph",
+    "worst absolute error of per-point medians, mph"
+  ],
+  "targets": {
+    "mae_mph": 5.0,
+    "worst_mph": 10.0,
+    "min_valid_share": 0.95,
+    "required_points": 5
+  },
+  "parameters": [
+    {
+      "name": "signal timing",
+      "value": "two phases, 90 or 120 s, green in proportion to ordinary flow",
+      "evidence": "ASSUMPTION A-NET. No timing plans available. Chosen so that the normal day (arm N) does not gridlock; no checkpoint speed was looked at."
+    },
+    {
+      "name": "ordinary traffic",
+      "value": "trip table fitted to LADOT and Caltrans counts, at most 85% of any capacity",
+      "evidence": "ESTIMATE A-BG-COUNTS. Counts mostly from 2013 to 2015; no hourly profile for these roads."
+    },
+    {
+      "name": "people at home",
+      "value": 0.45,
+      "evidence": "ASSUMPTION A-POP-MIDDAY. Visitors, workers and schools are not represented."
+    },
+    {
+      "name": "extent and end of closures",
+      "value": "one road segment per record; no end unless stated in compile.toml",
+      "evidence": "HYPOTHETICAL A-DIS-EXTENT. The logs give neither."
+    },
+    {
+      "name": "smoke, door-to-door and social cues",
+      "value": "10:30, 10:43 and 11:00 PST within assumed radii",
+      "evidence": "ASSUMPTION A-CUE-DIFFUSION. Times from the public timeline; reach not recorded anywhere."
+    },
+    {
+      "name": "merging traffic",
+      "value": "no loss of capacity where two streams join",
+      "evidence": "MODEL LIMIT. SUMO's zipper merge discharged about 13% less in evidence/sumo; the case capacity_low spans that difference."
+    },
+    {
+      "name": "edge of the map",
+      "value": "one extent",
+      "evidence": "NOT TESTED. No smaller or larger extract was compiled; only the set of permitted exits is varied (case all_exits)."
+    },
+    {
+      "name": "GAP-01",
+      "value": null,
+      "evidence": "MISSING: Geometry and length of TMCs 106+12327, 106-31229, 106+12329, 106-06057, 106+16338. 250 m proxy, with 150 m and 400 m reported separately"
+    },
+    {
+      "name": "GAP-02",
+      "value": null,
+      "evidence": "MISSING: Whether 11:45 etc. mark bin start, end or a snapshot, and how probes were aggregated. Primary [t, t+900 s); preceding and centred bins as secondary"
+    },
+    {
+      "name": "GAP-03",
+      "value": null,
+      "evidence": "MISSING: Hourly counts on Sunset, Temescal, Entrada and Palisades Dr. Low/base/high demand assumptions; result exploratory"
+    },
+    {
+      "name": "GAP-04",
+      "value": null,
+      "evidence": "MISSING: Detector hourly data; also any 2024-12-03 comparison day. Low/base/high demand assumptions; result exploratory"
+    },
+    {
+      "name": "GAP-05",
+      "value": null,
+      "evidence": "MISSING: Any fire perimeter observed before 14:11 PST. Real warnings plus labelled hypothetical disruptions, and a no-disruption control"
+    },
+    {
+      "name": "GAP-06",
+      "value": null,
+      "evidence": "MISSING: End time of every disruption; completion of requested closures; lane layout and capacity effect. Scenario assumptions with IDs, run as sensitivity"
+    },
+    {
+      "name": "GAP-07",
+      "value": null,
+      "evidence": "MISSING: Signal timing plans, and when signals lost power or were overridden by officers. Assumed effective green with bounds"
+    },
+    {
+      "name": "GAP-08",
+      "value": null,
+      "evidence": "MISSING: Who received or read each alert, and NotifyLA and Nixle subscriber numbers. Cue diffusion assumption"
+    },
+    {
+      "name": "GAP-09",
+      "value": null,
+      "evidence": "MISSING: Place and time of door knocks, observed smoke and social contact, except for a few log entries. Arm C cue assumptions, clearly labelled"
+    },
+    {
+      "name": "GAP-10",
+      "value": null,
+      "evidence": "MISSING: Named City evacuation zones in use on the morning of 2025-01-07. Alert overlay cells"
+    },
+    {
+      "name": "GAP-11",
+      "value": null,
+      "evidence": "MISSING: UCLA evacuation survey brief. Leave out, or sensitivity only"
+    },
+    {
+      "name": "GAP-12",
+      "value": null,
+      "evidence": "MISSING: Care-home residents, pupils, workers and visitors in the area at 10:30 on a Tuesday. Explicit scenario assumption"
+    },
+    {
+      "name": "GAP-13",
+      "value": null,
+      "evidence": "MISSING: Pre-fire parcel polygons; units on 1209 residential lots with no recorded count. Scale to ACS household totals per tract"
+    },
+    {
+      "name": "GAP-14",
+      "value": null,
+      "evidence": "MISSING: counts.csv (hourly counts) was not created. counts_aadt.csv and baseline_trip_starts.csv"
+    }
+  ],
+  "status": "primary"
+}

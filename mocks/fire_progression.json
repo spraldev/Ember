@@ -1,0 +1,289 @@
+{
+  "request": {
+    "coordinates": "lon_lat",
+    "scenario": "scenario-mock-2"
+  },
+  "response": {
+    "closes_roads": true,
+    "observations": [
+      {
+        "available_s": 300,
+        "confidence": "medium",
+        "id": "fire-0",
+        "kind": "fire_perimeter",
+        "observed_s": 0,
+        "polygons": [
+          [
+            [
+              [
+                -119.14757755191349,
+                32.972175931756766
+              ],
+              [
+                -119.14403547835958,
+                32.9716957455478
+              ],
+              [
+                -119.14284694343536,
+                32.97563890630087
+              ],
+              [
+                -119.14506757867358,
+                32.97898244855275
+              ],
+              [
+                -119.14772380070649,
+                32.97821534986294
+              ],
+              [
+                -119.14757755191349,
+                32.972175931756766
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "available_s": 1200,
+        "confidence": "high",
+        "id": "fire-1",
+        "kind": "fire_perimeter",
+        "observed_s": 900,
+        "polygons": [
+          [
+            [
+              [
+                -119.14757755191349,
+                32.972175931756766
+              ],
+              [
+                -119.14178975908516,
+                32.97173429392127
+              ],
+              [
+                -119.14060112261573,
+                32.975677437365825
+              ],
+              [
+                -119.14282167648467,
+                32.979021022997735
+              ],
+              [
+                -119.14772380070649,
+                32.97821534986294
+              ],
+              [
+                -119.14757755191349,
+                32.972175931756766
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "available_s": 2100,
+        "confidence": "high",
+        "id": "fire-2",
+        "kind": "fire_perimeter",
+        "observed_s": 1800,
+        "polygons": [
+          [
+            [
+              [
+                -119.14757755191349,
+                32.972175931756766
+              ],
+              [
+                -119.1400787320045,
+                32.97176363703464
+              ],
+              [
+                -119.1388900181685,
+                32.97570676728763
+              ],
+              [
+                -119.1411105100385,
+                32.979050385967696
+              ],
+              [
+                -119.14772380070649,
+                32.97821534986294
+              ],
+              [
+                -119.14757755191349,
+                32.972175931756766
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "available_s": 3900,
+        "confidence": "low",
+        "id": "fire-3",
+        "kind": "fire_perimeter",
+        "observed_s": 3600,
+        "polygons": [
+          [
+            [
+              [
+                -119.14757755191349,
+                32.972175931756766
+              ],
+              [
+                -119.1378330051958,
+                32.971802114333585
+              ],
+              [
+                -119.13664418981776,
+                32.97574522726725
+              ],
+              [
+                -119.13886460030983,
+                32.97908888931864
+              ],
+              [
+                -119.14772380070649,
+                32.97821534986294
+              ],
+              [
+                -119.14757755191349,
+                32.972175931756766
+              ]
+            ]
+          ]
+        ]
+      }
+    ],
+    "roads": [
+      {
+        "first_observed_s": 1800,
+        "road": 2
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 4
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 5
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 6
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 7
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 8
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 9
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 10
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 11
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 12
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 13
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 14
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 16
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 18
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 19
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 20
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 21
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 22
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 23
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 24
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 25
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 26
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 27
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 28
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 29
+      },
+      {
+        "first_observed_s": 1800,
+        "road": 30
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 31
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 32
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 36
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 40
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 44
+      },
+      {
+        "first_observed_s": 3600,
+        "road": 48
+      }
+    ]
+  }
+}

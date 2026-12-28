@@ -1,0 +1,664 @@
+# Written by scripts/normalize/build_manifest.py. Do not edit by hand.
+schema_version = 1
+dataset = "palisades"
+bbox = [-118.64, 33.99, -118.43, 34.13]  # west, south, east, north
+snapshot_time = "2025-01-07T17:00:00Z"
+timezone = "America/Los_Angeles"
+notice = "Research simulation • Synthetic population • Unsuitable for live evacuation decisions."
+
+[[source]]
+id = "osm_20250107"
+url = "https://overpass-api.de/api/interpreter"
+publisher = "OpenStreetMap contributors"
+vintage = "attic state at 2025-01-07T17:00:00Z"
+retrieved_at = "2026-12-27T19:47:50Z"
+license = "ODbL 1.0; attribution: (c) OpenStreetMap contributors"
+local_path = "data/palisades/raw/osm/network.json"
+sha256 = "5c7bbdd23f1a54211dce01cb7989f438b833140edd005d67364db6b171a3d184"
+bytes = 21154665
+crs = "EPSG:4326"
+timezone = "UTC"
+coverage = "all highway ways touching the bbox, all their nodes, restriction relations"
+processing_command = "scripts/fetch/osm.sh"
+gaps = "Highway ways only. 15 of 1042 restriction relations have a member outside the extract. Lanes, speeds and signal timing are incomplete or absent in OSM."
+status = "ok"
+critical = true
+
+[[source]]
+id = "ritis_2025_02_06"
+url = "https://tetcoalition.org/wp-content/uploads/2015/03/RITIS-UG-Web-Mtg-02-06-25-Slides.pdf"
+publisher = "RITIS User Group / The Eastern Transportation Coalition"
+vintage = "2025-02-06"
+retrieved_at = "2026-12-27T19:47:37Z"
+license = "Copyright of the publisher; read and cited, not redistributed"
+local_path = "data/palisades/raw/ritis/slides.pdf"
+sha256 = "84768ec2c5899c27363a810e1fbd018c5a266e572feb97ef22cddea52407cd5a"
+bytes = 19782547
+crs = "not applicable"
+timezone = "America/Los_Angeles"
+coverage = "136 pages; printed slides 49-54 hold the five callouts"
+processing_command = "scripts/fetch/documents.sh"
+gaps = "No statement on whether times mark bin start or end, on aggregation, or on probe coverage. No TMC geometry."
+status = "partial"
+critical = false
+
+[[source]]
+id = "inrix_blog"
+url = "https://inrix.com/blog/learning-from-the-palisades-fire-how-data-can-save-lives-in-the-next-evacuation/"
+publisher = "INRIX"
+vintage = "2025"
+retrieved_at = "2026-12-27T19:47:39Z"
+license = "Copyright of the publisher; read and cited, not redistributed"
+local_path = "data/palisades/raw/ritis/inrix_blog.html"
+sha256 = "56a832c96f506b3c5cc5c688ebcc2a45677ed715c16cc367fe81a0954f98b7ae"
+bytes = 112361
+crs = "not applicable"
+timezone = "America/Los_Angeles"
+coverage = "narrative of the same analysis as ritis_2025_02_06; not an independent source"
+processing_command = "scripts/fetch/documents.sh"
+gaps = "Contains incident-day volumes and exit shares, which must never become model inputs."
+status = "ok"
+critical = false
+
+[[source]]
+id = "auditor_2025_114"
+url = "https://www.auditor.ca.gov/reports/2025-114/"
+publisher = "California State Auditor"
+vintage = "report 2025-114"
+retrieved_at = "2026-12-27T19:47:41Z"
+license = "California state publication; cited, not redistributed"
+local_path = "data/palisades/raw/auditor/2025-114.html"
+sha256 = "db8f20232ac81e36fcf0a5469cec39cfbdd2002c21a00f3003837fd1ca13407f"
+bytes = 766607
+crs = "not applicable"
+timezone = "America/Los_Angeles"
+coverage = "alert chronology for the Palisades and Eaton fires"
+processing_command = "scripts/fetch/documents.sh"
+gaps = "Figure 17 was read from its text description in the page, not from the image. Boundaries not digitised from it; alert polygons come from lac_ipaws_jan2025."
+status = "ok"
+critical = true
+
+[[source]]
+id = "lafd_aarr"
+url = "https://lafd.org/sites/default/files/pdf_files/Palisades_AARR_10_08_2025_final.pdf"
+publisher = "Los Angeles Fire Department"
+vintage = "2025-10-08"
+retrieved_at = "2026-12-27T19:54:06Z"
+license = "City publication, footer says 'For Internal Department Use Only' although it is openly posted; cited only"
+local_path = "data/palisades/raw/timelines/lafd_aarr.pdf"
+sha256 = "3828d795078d2ce87c9b5d5e23152838cac5e3c7550c7381bf150b6a65f2b129"
+bytes = 4311854
+crs = "not applicable"
+timezone = "America/Los_Angeles"
+coverage = "first 36 hours of the incident"
+processing_command = "scripts/fetch/documents.sh"
+gaps = "Approximate times. Places vehicle abandonment earlier than the LAPD log."
+status = "ok"
+critical = false
+
+[[source]]
+id = "lapd_aar"
+url = "https://www.lapdpolicecom.lacity.org/110425/BPC_25-305x.pdf"
+publisher = "Los Angeles Police Department"
+vintage = "2025-11"
+retrieved_at = "2026-12-27T19:54:12Z"
+license = "City publication; cited only"
+local_path = "data/palisades/raw/timelines/lapd_aar.pdf"
+sha256 = "63b09b10b5fa5be66e92a939405c6992c232e04bc7302ffd9476c092c2cbea2e"
+bytes = 5888842
+crs = "not applicable"
+timezone = "America/Los_Angeles"
+coverage = "chronological log, PDF pages 50-56"
+processing_command = "scripts/fetch/documents.sh"
+gaps = "Mostly requests; completion and release times are rarely logged."
+status = "ok"
+critical = false
+
+[[source]]
+id = "fsri_phase1"
+url = "https://doi.org/10.60752/102376.29905157.v1"
+publisher = "Fire Safety Research Institute, UL Research Institutes"
+vintage = "2025-11-20"
+retrieved_at = "2026-12-27T19:57:02Z"
+license = "CC BY-SA 4.0"
+local_path = "data/palisades/raw/timelines/fsri_phase1.pdf"
+sha256 = "e049e126b563ecefcd97fb6ac80755143d52bc409630b08a8a2c8b3003133b15"
+bytes = 33971039
+crs = "not applicable"
+timezone = "America/Los_Angeles"
+coverage = "timeline of both fires"
+processing_command = "scripts/fetch/documents.sh"
+gaps = "No downloadable geometry."
+status = "ok"
+critical = false
+
+[[source]]
+id = "fsri_phase2"
+url = "https://ndownloader.figshare.com/files/71156919"
+publisher = "Fire Safety Research Institute, UL Research Institutes"
+vintage = "2026-11-06"
+retrieved_at = "2026-12-27T19:58:34Z"
+license = "CC BY-SA 4.0"
+local_path = "data/palisades/raw/timelines/fsri_phase2.pdf"
+sha256 = "8443a8815149f3646b61c71ded7f4894244a0a8461a1bd3306508dfb909f61a1"
+bytes = 83219536
+crs = "not applicable"
+timezone = "America/Los_Angeles"
+coverage = "analysis, evacuation section 3.11"
+processing_command = "scripts/fetch/documents.sh"
+gaps = "Table 3.11.1 also has an incident-day column, withheld from the normalised files. FireGuard polygons are described, not released."
+status = "ok"
+critical = false
+
+[[source]]
+id = "fsri_timeline_page"
+url = "https://fsri.org/research-update/southern-california-fires-timeline-report"
+publisher = "Fire Safety Research Institute"
+vintage = "retrieved copy"
+retrieved_at = "2026-12-27T19:54:14Z"
+license = "Copyright of the publisher; read and cited, not redistributed"
+local_path = "data/palisades/raw/timelines/fsri_timeline_page.html"
+sha256 = "297c704e0ec94b598b89275c70009e55686a3dd8d3bb57118d4e2399d10677a8"
+bytes = 44444
+crs = "not applicable"
+timezone = "America/Los_Angeles"
+coverage = "landing page"
+processing_command = "scripts/fetch/documents.sh"
+gaps = "Used only to locate the report."
+status = "ok"
+critical = false
+
+[[source]]
+id = "lacounty_aar_page"
+url = "https://lacounty.gov/aar/"
+publisher = "County of Los Angeles"
+vintage = "retrieved copy"
+retrieved_at = "2026-12-27T19:54:16Z"
+license = "Copyright of the publisher; read and cited, not redistributed"
+local_path = "data/palisades/raw/timelines/lacounty_aar_page.html"
+sha256 = "7371d9bef341314de8d4316d284e4fb34d08e404c0bce483263c20ac1855768e"
+bytes = 296663
+crs = "not applicable"
+timezone = "America/Los_Angeles"
+coverage = "landing page"
+processing_command = "scripts/fetch/documents.sh"
+gaps = "Links only; the linked report was not normalised."
+status = "partial"
+critical = false
+
+[[source]]
+id = "lac_ipaws_jan2025"
+url = "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/IPAWS_Jan_2025_Fire_Alerts/FeatureServer/2"
+publisher = "County of Los Angeles eGIS"
+vintage = "alerts sent January 2025"
+retrieved_at = "2026-12-27T19:54:57Z"
+license = "LA County eGIS terms of use (informational purposes, no warranty): https://egis-lacounty.hub.arcgis.com/pages/terms-of-use"
+local_path = "data/palisades/raw/zones/ipaws_jan2025.geojson"
+sha256 = "651b5cd16e54dbde2509ddc29cb7a3dd65eef85c795622f1191a98e285fd7dce"
+bytes = 483945
+crs = "EPSG:4326"
+timezone = "field 'Sent' is the PST wall clock stored as if UTC; corrected"
+coverage = "107 alert polygons with message text"
+processing_command = "scripts/fetch/layers.sh"
+gaps = "Target polygons, not proof of delivery. City rows are minute-rounded."
+status = "ok"
+critical = true
+
+[[source]]
+id = "lac_max_extent_zones"
+url = "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Maximum_Extent_Evacuation_Zones/FeatureServer/0"
+publisher = "County of Los Angeles eGIS"
+vintage = "January 2025 incidents, maximum extent"
+retrieved_at = "2026-12-27T19:59:59Z"
+license = "LA County eGIS terms of use (informational purposes, no warranty): https://egis-lacounty.hub.arcgis.com/pages/terms-of-use"
+local_path = "data/palisades/raw/zones/max_extent_zones.geojson"
+sha256 = "066f69ef44588c5384785c3469139c9c485ec7884d32c5bd7f68d28bdeb9c2c6"
+bytes = 5693832
+crs = "EPSG:4326"
+timezone = "not applicable"
+coverage = "368 zones"
+processing_command = "scripts/fetch/layers.sh"
+gaps = "Final maximum extent, so not normalised: it would leak later orders into early hours."
+status = "partial"
+critical = false
+
+[[source]]
+id = "lafd_progression"
+url = "https://services.arcgis.com/xsiPoFK0f7RrxF0D/arcgis/rest/services/Palisades_Fire_Progression/FeatureServer/0"
+publisher = "Los Angeles Fire Department"
+vintage = "layer created 2025-01-22"
+retrieved_at = "2026-12-27T19:55:00Z"
+license = "none stated"
+local_path = "data/palisades/raw/perimeters/lafd_progression.geojson"
+sha256 = "8ca03605057b3188460e0259d660708ec5d3d6978aa424309adc0a4e5b7173f4"
+bytes = 1483790
+crs = "EPSG:4326"
+timezone = "America/Los_Angeles"
+coverage = "11 growth increments; first three used"
+processing_command = "scripts/fetch/layers.sh"
+gaps = "Nothing before 14:11 PST. Layer time labels conflict with the reports; report times used."
+status = "partial"
+critical = false
+
+[[source]]
+id = "acs2023_b08201"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b08201.dat"
+publisher = "US Census Bureau"
+vintage = "ACS 2019-2023 5-year"
+retrieved_at = "2026-12-27T20:00:02Z"
+license = "US Government work, public domain"
+local_path = "data/palisades/raw/census/acsdt5y2023-b08201.dat"
+sha256 = "71e502d0d2b456cb49af97cf9ff2d43fcbd9a7f9c2ee737fdb41721f9ad87a8b"
+bytes = 64905879
+crs = "not applicable"
+timezone = "not applicable"
+coverage = "all US geographies; LA County tracts used"
+processing_command = "scripts/fetch/census.sh"
+gaps = "Sampling error is large at tract level."
+status = "ok"
+critical = true
+
+[[source]]
+id = "acs2023_b18105"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b18105.dat"
+publisher = "US Census Bureau"
+vintage = "ACS 2019-2023 5-year"
+retrieved_at = "2026-12-27T20:00:07Z"
+license = "US Government work, public domain"
+local_path = "data/palisades/raw/census/acsdt5y2023-b18105.dat"
+sha256 = "d3cd756c0d9d2e7a82574fc586d2404d6634b4121729f7a4cac3f4f1b53c9eb2"
+bytes = 74029111
+crs = "not applicable"
+timezone = "not applicable"
+coverage = "civilian noninstitutional population aged 5 and over"
+processing_command = "scripts/fetch/census.sh"
+gaps = "Excludes care-home residents. Difficulty is neither wheelchair use nor transport need."
+status = "ok"
+critical = true
+
+[[source]]
+id = "acs2023_shells"
+url = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/documentation/ACS20235YR_Table_Shells.txt"
+publisher = "US Census Bureau"
+vintage = "ACS 2019-2023 5-year"
+retrieved_at = "2026-12-27T20:00:08Z"
+license = "US Government work, public domain"
+local_path = "data/palisades/raw/census/ACS20235YR_Table_Shells.txt"
+sha256 = "186e1df24bfcb5b015af1df011f4f4b68e77f02057312d701a50b2e19d00d253"
+bytes = 5596450
+crs = "not applicable"
+timezone = "not applicable"
+coverage = "column labels"
+processing_command = "scripts/fetch/census.sh"
+gaps = ""
+status = "ok"
+critical = false
+
+[[source]]
+id = "tiger2023"
+url = "https://www2.census.gov/geo/tiger/TIGER2023/TRACT/tl_2023_06_tract.zip"
+publisher = "US Census Bureau"
+vintage = "TIGER/Line 2023"
+retrieved_at = "2026-12-27T20:00:12Z"
+license = "US Government work, public domain"
+local_path = "data/palisades/raw/census/tl_2023_06_tract.zip"
+sha256 = "ca4612dcf887229515f1996aa77c38ec81d296e3bc59d514bfd9463606dcd96f"
+bytes = 32523329
+crs = "EPSG:4269 (treated as WGS84; difference about 1 m)"
+timezone = "not applicable"
+coverage = "California tracts"
+processing_command = "scripts/fetch/census.sh"
+gaps = ""
+status = "ok"
+critical = true
+
+[[source]]
+id = "lac_outlines_2020"
+url = "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Countywide_Building_Outlines_(2020)/FeatureServer/0"
+publisher = "County of Los Angeles eGIS / LARIAC6"
+vintage = "2020 imagery"
+retrieved_at = "2026-12-27T20:01:41Z"
+license = "LA County eGIS terms of use (informational purposes, no warranty): https://egis-lacounty.hub.arcgis.com/pages/terms-of-use"
+local_path = "data/palisades/raw/buildings/outlines_2020.geojson"
+sha256 = "ce5f6c55a1a5fb70eed8cc167b6f362732f8b393f6b5994a030a1eb5f5df0da5"
+bytes = 86283628
+crs = "EPSG:4326"
+timezone = "not applicable"
+coverage = "96184 outlines touching the bbox"
+processing_command = "scripts/fetch/layers.sh"
+gaps = "Misses 2020-2025 construction. A footprint is not a dwelling."
+status = "ok"
+critical = true
+
+[[source]]
+id = "assessor_roll_2024"
+url = "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Parcel_Data_2021_Table/FeatureServer/0"
+publisher = "Los Angeles County Assessor"
+vintage = "roll year 2024 (before the fire)"
+retrieved_at = "2026-12-27T20:02:33Z"
+license = "LA County eGIS terms of use (informational purposes, no warranty): https://egis-lacounty.hub.arcgis.com/pages/terms-of-use"
+local_path = "data/palisades/raw/buildings/assessor_roll_2024.geojson"
+sha256 = "a5b5154ad28b4940ae6125193adbb42d2b7983c93ba7bf41c1beb296d7f3e804"
+bytes = 36820103
+crs = "EPSG:4326"
+timezone = "not applicable"
+coverage = "105301 records; address and owner fields not requested"
+processing_command = "scripts/fetch/layers.sh"
+gaps = "11438 parcel numbers found no polygon."
+status = "ok"
+critical = true
+
+[[source]]
+id = "lac_parcels_current"
+url = "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0"
+publisher = "County of Los Angeles eGIS"
+vintage = "current at retrieval (after the fire)"
+retrieved_at = "2026-12-27T20:04:15Z"
+license = "LA County eGIS terms of use (informational purposes, no warranty): https://egis-lacounty.hub.arcgis.com/pages/terms-of-use"
+local_path = "data/palisades/raw/buildings/parcel_polygons.geojson"
+sha256 = "6e60e0221ba93be83ee311a30429e355c4fa58851bdaa5f6ba36f1a70f8a88ed"
+bytes = 59431104
+crs = "EPSG:4326"
+timezone = "not applicable"
+coverage = "93998 parcels, number and geometry only"
+processing_command = "scripts/fetch/layers.sh"
+gaps = "Post-fire parcel geometry joined to the 2024 roll; lots split or merged since then do not match."
+status = "partial"
+critical = false
+
+[[source]]
+id = "caltrans_2022"
+url = "https://dot.ca.gov/-/media/dot-media/programs/traffic-operations/documents/census/2022/2022-traffic-volumes-ca-v2.xlsx"
+publisher = "Caltrans Traffic Census Program"
+vintage = "2022"
+retrieved_at = "2026-12-27T20:00:14Z"
+license = "California state publication"
+local_path = "data/palisades/raw/counts/caltrans_2022_aadt.xlsx"
+sha256 = "4bedd95ad2358e72fcc03e9446b5600df31f027526df4833a870c5123c93f4e4"
+bytes = 726645
+crs = "not applicable"
+timezone = "not applicable"
+coverage = "state highways; AADT and peak hour"
+processing_command = "scripts/fetch/counts.sh"
+gaps = "Two-way totals only; no hourly profile."
+status = "partial"
+critical = false
+
+[[source]]
+id = "caltrans_2022_peak"
+url = "https://dot.ca.gov/-/media/dot-media/programs/traffic-operations/documents/census/2022/2022-peak-hours-ca.xlsx"
+publisher = "Caltrans Traffic Census Program"
+vintage = "2022"
+retrieved_at = "2026-12-27T20:00:16Z"
+license = "California state publication"
+local_path = "data/palisades/raw/counts/caltrans_2022_peak.xlsx"
+sha256 = "2ae4dc13c8b3ba4b3476508f2f3371268a6483bdb65b64ed754571de07725975"
+bytes = 318130
+crs = "not applicable"
+timezone = "not applicable"
+coverage = "directional peak hours"
+processing_command = "scripts/fetch/counts.sh"
+gaps = "No CA-1 row inside the bbox, so not normalised."
+status = "partial"
+critical = false
+
+[[source]]
+id = "caltrans_points"
+url = "https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHhighway/Traffic_AADT/FeatureServer/0"
+publisher = "Caltrans"
+vintage = "year not stated"
+retrieved_at = "2026-12-27T20:04:22Z"
+license = "California state publication"
+local_path = "data/palisades/raw/counts/caltrans_aadt_points.geojson"
+sha256 = "550b2429006e2c460c667c673d8f79d74c5f279a43d38af1e7e816f2c924ee4f"
+bytes = 25846
+crs = "EPSG:4326"
+timezone = "not applicable"
+coverage = "56 count points"
+processing_command = "scripts/fetch/layers.sh"
+gaps = "Values differ from the 2022 workbook, so only the coordinates are used."
+status = "partial"
+critical = false
+
+[[source]]
+id = "ladot_summary_2020"
+url = "https://data.lacity.org/resource/94wu-3ps3.csv"
+publisher = "LADOT via data.lacity.org"
+vintage = "counts dated 2010-2016 (dataset title says 2020); nearest useful ones 2014-2015"
+retrieved_at = "2026-12-27T20:03:23Z"
+license = "City of Los Angeles open data"
+local_path = "data/palisades/raw/counts/ladot_summary_2020.csv"
+sha256 = "f6ea3226c2d32bf9a72026b7e6a589e1b94e42aaa9284a00638d9366c2cd3389"
+bytes = 620537
+crs = "not applicable"
+timezone = "not applicable"
+coverage = "5953 rows citywide"
+processing_command = "scripts/fetch/counts.sh"
+gaps = "At least nine years old near the checkpoints. Count duration not stated. No hourly values. Some 2011 rows look implausible."
+status = "partial"
+critical = false
+
+[[source]]
+id = "ladot_geocoded"
+url = "https://services9.arcgis.com/tuaF829zGxPzrij9/arcgis/rest/services/LADOT_Traffic_Counts_Summary_20240204/FeatureServer/0"
+publisher = "third-party ArcGIS Online user"
+vintage = "2024-02-04"
+retrieved_at = "2026-12-27T20:04:21Z"
+license = "none stated"
+local_path = "data/palisades/raw/counts/ladot_summary_geocoded.geojson"
+sha256 = "95d4964d81c77dd335ebf315a84933d601bc981bec303bfa9713c5056ba2be9b"
+bytes = 1088307
+crs = "EPSG:4326"
+timezone = "not applicable"
+coverage = "2998 geocoded rows"
+processing_command = "scripts/fetch/layers.sh"
+gaps = "Not used; unofficial geocoding."
+status = "partial"
+critical = false
+
+[[source]]
+id = "ritis_tmc_shapes"
+url = "https://ritis.org/"
+publisher = "RITIS / INRIX"
+vintage = ""
+retrieved_at = ""
+license = ""
+local_path = ""
+sha256 = ""
+bytes = 0
+crs = ""
+timezone = ""
+coverage = ""
+processing_command = ""
+gaps = "TMC segment shapes and lengths for five codes; needs an account and licence"
+status = "missing"
+critical = false
+
+[[source]]
+id = "ladot_hourly"
+url = "https://navigatela.lacity.org/"
+publisher = "City of Los Angeles"
+vintage = ""
+retrieved_at = ""
+license = ""
+local_path = ""
+sha256 = ""
+bytes = 0
+crs = ""
+timezone = ""
+coverage = ""
+processing_command = ""
+gaps = "hourly count reports returned Access Denied to a script; not worked around"
+status = "missing"
+critical = false
+
+[[source]]
+id = "pems"
+url = "https://pems.dot.ca.gov/"
+publisher = "Caltrans"
+vintage = ""
+retrieved_at = ""
+license = ""
+local_path = ""
+sha256 = ""
+bytes = 0
+crs = ""
+timezone = ""
+coverage = ""
+processing_command = ""
+gaps = "needs a free account; not logged in"
+status = "missing"
+critical = false
+
+[[source]]
+id = "ucla_brief"
+url = "https://escholarship.org/uc/item/8xr2x7xr"
+publisher = "UCLA"
+vintage = ""
+retrieved_at = ""
+license = ""
+local_path = ""
+sha256 = ""
+bytes = 0
+crs = ""
+timezone = ""
+coverage = ""
+processing_command = ""
+gaps = "HTTP 403 to a script; not worked around. Survey figures in the contract are unverified"
+status = "missing"
+critical = false
+
+[[source]]
+id = "fireguard"
+url = "https://doi.org/10.60752/102376.29905157.v1"
+publisher = "US National Guard, described by FSRI"
+vintage = ""
+retrieved_at = ""
+license = ""
+local_path = ""
+sha256 = ""
+bytes = 0
+crs = ""
+timezone = ""
+coverage = ""
+processing_command = ""
+gaps = "early perimeters described in FSRI Phase Two; polygons not released"
+status = "missing"
+critical = false
+
+[[normalized]]
+name = "buildings"
+path = "data/palisades/normalized/buildings.csv"
+sha256 = "40d2e138b000581a998fea76aef9ce56cc7d164c73abc8d3435363d24ac13494"
+rows = 93831
+sources = ["lac_outlines_2020", "assessor_roll_2024", "lac_parcels_current", "tiger2023", "lac_ipaws_jan2025"]
+role = "estimate"
+processing_command = "scripts/normalize/people.py then events.py"
+
+[[normalized]]
+name = "tracts"
+path = "data/palisades/normalized/tracts.geojson"
+sha256 = "2d853ede6107d8c9b785dfbf689b63708afad40f3d2316461c4a3a4a1cfea3c3"
+rows = 114
+sources = ["tiger2023"]
+role = "observation"
+processing_command = "scripts/normalize/people.py"
+
+[[normalized]]
+name = "acs_b08201"
+path = "data/palisades/normalized/acs_b08201.csv"
+sha256 = "504bb3a7a2b11765131e3466634e3acf775ba7758a5303145e2d1b98799acc33"
+rows = 2280
+sources = ["acs2023_b08201"]
+role = "estimate"
+processing_command = "scripts/normalize/people.py"
+
+[[normalized]]
+name = "acs_b08201_margins"
+path = "data/palisades/normalized/acs_b08201_margins.csv"
+sha256 = "764963075b55576e5860188a98d296fd09e52a8f6399cba5074dfd9e76d51245"
+rows = 1140
+sources = ["acs2023_b08201"]
+role = "estimate"
+processing_command = "scripts/normalize/people.py"
+
+[[normalized]]
+name = "acs_b18105"
+path = "data/palisades/normalized/acs_b18105.csv"
+sha256 = "39a664405f0bafdebcdef78bd3c982a32dc088352ab9e825a686ae2903144054"
+rows = 1140
+sources = ["acs2023_b18105"]
+role = "estimate"
+processing_command = "scripts/normalize/people.py"
+
+[[normalized]]
+name = "zones"
+path = "data/palisades/normalized/zones.geojson"
+sha256 = "4965cf724788e7842588809192f0fe69ac173dff7e64980c1709202b3fd8ac9d"
+rows = 39
+sources = ["lac_ipaws_jan2025"]
+role = "estimate"
+processing_command = "scripts/normalize/events.py"
+
+[[normalized]]
+name = "alert_polygons"
+path = "data/palisades/normalized/alert_polygons.geojson"
+sha256 = "3c9aebee70e7048caf7850d09b794266ed1f12f23a8800d78494c5a6a8bd2b45"
+rows = 25
+sources = ["lac_ipaws_jan2025", "auditor_2025_114"]
+role = "observation"
+processing_command = "scripts/normalize/events.py"
+
+[[normalized]]
+name = "cues"
+path = "data/palisades/normalized/cues.csv"
+sha256 = "e4432248f90dad554cd237e3a8dcb493df752cebd48f2ff8c3461e73331e8288"
+rows = 120
+sources = ["lac_ipaws_jan2025", "auditor_2025_114", "lafd_aarr", "fsri_phase2"]
+role = "observation"
+processing_command = "scripts/normalize/events.py"
+
+[[normalized]]
+name = "disruptions"
+path = "data/palisades/normalized/disruptions.csv"
+sha256 = "a238e3a431f2f1b76fa8933b9b951343b7a18fefaf796c837b6cc75f50597872"
+rows = 19
+sources = ["lapd_aar", "lafd_aarr", "fsri_phase1", "fsri_phase2"]
+role = "observation"
+processing_command = "scripts/normalize/events.py"
+
+[[normalized]]
+name = "hazards"
+path = "data/palisades/normalized/hazards.geojson"
+sha256 = "7474622a181cff0bd66cf99714ab4ef12e9df7a4dbba253b2f7cd9be35d64579"
+rows = 3
+sources = ["lafd_progression", "fsri_phase1", "lafd_aarr"]
+role = "observation"
+processing_command = "scripts/normalize/events.py"
+
+[[normalized]]
+name = "timeline"
+path = "data/palisades/normalized/timeline.csv"
+sha256 = "e87a223d8505c64c07c17dc41bf7bfac781ebbbe495f86d72cd344dda1899c43"
+rows = 30
+sources = ["lapd_aar", "lafd_aarr", "fsri_phase1", "fsri_phase2", "auditor_2025_114", "lac_ipaws_jan2025"]
+role = "observation"
+processing_command = "scripts/normalize/events.py"
+
+[[normalized]]
+name = "counts_aadt"
+path = "data/palisades/normalized/counts_aadt.csv"
+sha256 = "8932a512873cc71f54faed67c3a48970625465e9924ca08cdca7c6ac04dff09d"
+rows = 464
+sources = ["caltrans_2022", "caltrans_points", "ladot_summary_2020", "osm_20250107"]
+role = "observation"
+processing_command = "scripts/normalize/counts.py"
+
+[[normalized]]
+name = "baseline_trip_starts"
+path = "data/palisades/normalized/baseline_trip_starts.csv"
+sha256 = "0b4a20746807fd1e60a9a190d1afc6c4e44be73a34f15100e131575cd09292e0"
+rows = 12
+sources = ["fsri_phase2"]
+role = "estimate"
+processing_command = "scripts/normalize/counts.py"

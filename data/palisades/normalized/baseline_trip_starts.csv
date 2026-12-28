@@ -1,0 +1,13 @@
+area,date,hour_start,trip_starts,units,source_id
+FSRI Palisades study area,2024-01-08,10:00,20322,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,11:00,20864,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,12:00,20615,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,13:00,20980,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,14:00,26792,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,15:00,24945,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,16:00,21140,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,17:00,20169,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,18:00,13287,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,19:00,9669,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,20:00,7154,vehicle trip starts per hour,fsri_phase2
+FSRI Palisades study area,2024-01-08,21:00,3592,vehicle trip starts per hour,fsri_phase2

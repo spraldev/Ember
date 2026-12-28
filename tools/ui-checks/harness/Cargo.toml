@@ -1,0 +1,25 @@
+# test host and not part of the app
+# opens the app's own unmodified library so the ui checks can measure its real window
+# adapted from the desktop harness made for an earlier review
+[package]
+name = "ember-ui-host"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+ember = { path = "../../../desktop/src-tauri" }
+serde_json = "1"
+objc2 = "0.6"
+block2 = "0.6"
+dispatch2 = "0.3"
+objc2-foundation = "0.3"
+objc2-app-kit = { version = "0.3", features = ["NSWindow", "NSView", "NSApplication", "NSResponder", "NSScreen", "NSGraphics"] }
+objc2-web-kit = { version = "0.3", features = ["WKWebView", "block2"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+overflow-checks = true

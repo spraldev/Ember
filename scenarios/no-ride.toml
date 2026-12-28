@@ -1,0 +1,393 @@
+# Fictional. Ten households of two leave in ten cars. Four residents need a vehicle that
+# nobody has arranged. Add one with scenarios/branch.toml.
+schema_version = 1
+
+[run]
+id = "no-ride"
+title = "Every car gets out; four people do not"
+epoch = "2025-01-07T09:00:00-08:00"
+tick_ms = 1000
+horizon_s = 1800
+seed = 7
+crs = "local"
+mode = "synthetic"
+deadline_s = 1500
+
+[behavior]
+enabled_kinds = ["warning", "order"]
+decision = { min_s = 0, mode_s = 60, max_s = 180 }
+preparation = { min_s = 30, mode_s = 120, max_s = 300 }
+second_vehicle = { min_s = 0, mode_s = 0, max_s = 0 }
+boarding_s = 20
+assumption_id = "FICTION-no-ride"
+channels = [
+  { channel = "cellular", p_receive = 1.0, delay = { min_s = 0, mode_s = 10, max_s = 60 }, p_comprehend = 1.0, p_act = 1.0 },
+]
+
+[dispatch]
+replan_s = 60
+single_pickup = false
+local_search_moves = 100
+[[node]]
+id = "west"
+x_m = 0
+y_m = 0
+[[node]]
+id = "junction"
+x_m = 600
+y_m = 0
+[[node]]
+id = "east"
+x_m = 1800
+y_m = 0
+[[node]]
+id = "safe"
+x_m = 2600
+y_m = 0
+[[edge]]
+id = "west-junction"
+from = "west"
+to = "junction"
+length_m = 600
+lanes = 1
+v_mps = 13.0
+name = "Valley Road"
+[[edge]]
+id = "junction-west"
+from = "junction"
+to = "west"
+length_m = 600
+lanes = 1
+v_mps = 13.0
+name = "Valley Road"
+[[edge]]
+id = "junction-east"
+from = "junction"
+to = "east"
+length_m = 1200
+lanes = 1
+v_mps = 13.0
+name = "Valley Road"
+[[edge]]
+id = "east-junction"
+from = "east"
+to = "junction"
+length_m = 1200
+lanes = 1
+v_mps = 13.0
+name = "Valley Road"
+[[edge]]
+id = "east-safe"
+from = "east"
+to = "safe"
+length_m = 800
+lanes = 1
+v_mps = 13.0
+name = "Valley Road"
+[[edge]]
+id = "safe-east"
+from = "safe"
+to = "east"
+length_m = 800
+lanes = 1
+v_mps = 13.0
+name = "Valley Road"
+
+[[destination]]
+id = "county-shelter"
+name = "Fictional shelter"
+site = "shelter"
+unload_s = 60
+[[portal]]
+id = "town-line"
+edge = "east-safe"
+service_pcu_h = 900
+receiving_id = "county-shelter"
+[[zone]]
+id = "Z"
+name = "Fictional canyon"
+[[building]]
+id = "shelter"
+zone = "Z"
+entrance = "east-safe"
+offset_m = 400
+x_m = 2200
+y_m = 20
+[[building]]
+id = "care-home"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 100
+x_m = 100
+y_m = 20
+[[building]]
+id = "bus-yard"
+zone = "Z"
+entrance = "junction-west"
+offset_m = 100
+x_m = 500
+y_m = 20
+[[provider]]
+id = "community-transport"
+name = "Community transport (fictional, no vehicle assigned)"
+[[cue]]
+id = "order-1"
+zone = "Z"
+kind = "order"
+channel = "cellular"
+issued_s = 0
+available_s = 0
+source = "fictional"
+[[building]]
+id = "house-0"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 60
+x_m = 60
+y_m = -20
+[[household]]
+id = "family-0"
+building = "house-0"
+vehicles = 1
+drivers = 1
+policy = "self_drive"
+[[person]]
+id = "family-0-a"
+household = "family-0"
+[[person]]
+id = "family-0-b"
+household = "family-0"
+[[building]]
+id = "house-1"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 110
+x_m = 110
+y_m = -20
+[[household]]
+id = "family-1"
+building = "house-1"
+vehicles = 1
+drivers = 1
+policy = "self_drive"
+[[person]]
+id = "family-1-a"
+household = "family-1"
+[[person]]
+id = "family-1-b"
+household = "family-1"
+[[building]]
+id = "house-2"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 160
+x_m = 160
+y_m = -20
+[[household]]
+id = "family-2"
+building = "house-2"
+vehicles = 1
+drivers = 1
+policy = "self_drive"
+[[person]]
+id = "family-2-a"
+household = "family-2"
+[[person]]
+id = "family-2-b"
+household = "family-2"
+[[building]]
+id = "house-3"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 210
+x_m = 210
+y_m = -20
+[[household]]
+id = "family-3"
+building = "house-3"
+vehicles = 1
+drivers = 1
+policy = "self_drive"
+[[person]]
+id = "family-3-a"
+household = "family-3"
+[[person]]
+id = "family-3-b"
+household = "family-3"
+[[building]]
+id = "house-4"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 260
+x_m = 260
+y_m = -20
+[[household]]
+id = "family-4"
+building = "house-4"
+vehicles = 1
+drivers = 1
+policy = "self_drive"
+[[person]]
+id = "family-4-a"
+household = "family-4"
+[[person]]
+id = "family-4-b"
+household = "family-4"
+[[building]]
+id = "house-5"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 310
+x_m = 310
+y_m = -20
+[[household]]
+id = "family-5"
+building = "house-5"
+vehicles = 1
+drivers = 1
+policy = "self_drive"
+[[person]]
+id = "family-5-a"
+household = "family-5"
+[[person]]
+id = "family-5-b"
+household = "family-5"
+[[building]]
+id = "house-6"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 360
+x_m = 360
+y_m = -20
+[[household]]
+id = "family-6"
+building = "house-6"
+vehicles = 1
+drivers = 1
+policy = "self_drive"
+[[person]]
+id = "family-6-a"
+household = "family-6"
+[[person]]
+id = "family-6-b"
+household = "family-6"
+[[building]]
+id = "house-7"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 410
+x_m = 410
+y_m = -20
+[[household]]
+id = "family-7"
+building = "house-7"
+vehicles = 1
+drivers = 1
+policy = "self_drive"
+[[person]]
+id = "family-7-a"
+household = "family-7"
+[[person]]
+id = "family-7-b"
+household = "family-7"
+[[building]]
+id = "house-8"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 460
+x_m = 460
+y_m = -20
+[[household]]
+id = "family-8"
+building = "house-8"
+vehicles = 1
+drivers = 1
+policy = "self_drive"
+[[person]]
+id = "family-8-a"
+household = "family-8"
+[[person]]
+id = "family-8-b"
+household = "family-8"
+[[building]]
+id = "house-9"
+zone = "Z"
+entrance = "west-junction"
+offset_m = 510
+x_m = 510
+y_m = -20
+[[household]]
+id = "family-9"
+building = "house-9"
+vehicles = 1
+drivers = 1
+policy = "self_drive"
+[[person]]
+id = "family-9-a"
+household = "family-9"
+[[person]]
+id = "family-9-b"
+household = "family-9"
+[[household]]
+id = "care-residents"
+building = "care-home"
+vehicles = 0
+drivers = 0
+policy = "await_ride"
+ready_s = 0
+[[person]]
+id = "resident-1"
+household = "care-residents"
+assistance = "ride"
+kind = "institutional"
+[[request]]
+id = "ride-1"
+party = ["resident-1"]
+pickup = "care-home"
+eligible_destinations = ["county-shelter"]
+earliest_s = 0
+latest_arrival_s = 1500
+board_s = 60
+unload_s = 60
+[[person]]
+id = "resident-2"
+household = "care-residents"
+assistance = "ride"
+kind = "institutional"
+[[request]]
+id = "ride-2"
+party = ["resident-2"]
+pickup = "care-home"
+eligible_destinations = ["county-shelter"]
+earliest_s = 0
+latest_arrival_s = 1500
+board_s = 60
+unload_s = 60
+[[person]]
+id = "resident-3"
+household = "care-residents"
+assistance = "ride"
+kind = "institutional"
+[[request]]
+id = "ride-3"
+party = ["resident-3"]
+pickup = "care-home"
+eligible_destinations = ["county-shelter"]
+earliest_s = 0
+latest_arrival_s = 1500
+board_s = 60
+unload_s = 60
+[[person]]
+id = "resident-4"
+household = "care-residents"
+assistance = "ride"
+kind = "institutional"
+[[request]]
+id = "ride-4"
+party = ["resident-4"]
+pickup = "care-home"
+eligible_destinations = ["county-shelter"]
+earliest_s = 0
+latest_arrival_s = 1500
+board_s = 60
+unload_s = 60

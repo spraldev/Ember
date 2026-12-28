@@ -1,0 +1,465 @@
+station_id,lon,lat,road,location,direction,date,hour_start,period,volume,units,quality,source_id,assumption_id
+CT-001-31.78-back,-118.447783,33.990479,CA-1,"back of LOS ANGELES, WASHINGTON BLVD",both,2022,,annual_average_day,63000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-31.78-back,-118.447783,33.990479,CA-1,"back of LOS ANGELES, WASHINGTON BLVD",both,2022,,peak_hour,4100,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-31.78-ahead,-118.447783,33.990479,CA-1,"ahead of LOS ANGELES, WASHINGTON BLVD",both,2022,,annual_average_day,44500,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-31.78-ahead,-118.447783,33.990479,CA-1,"ahead of LOS ANGELES, WASHINGTON BLVD",both,2022,,peak_hour,2900,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-32.166-back,-118.452743,33.994115,CA-1,"back of LOS ANGELES, JCT. RTE. 187",both,2022,,annual_average_day,44500,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-32.166-back,-118.452743,33.994115,CA-1,"back of LOS ANGELES, JCT. RTE. 187",both,2022,,peak_hour,2900,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-32.166-ahead,-118.452743,33.994115,CA-1,"ahead of LOS ANGELES, JCT. RTE. 187",both,2022,,annual_average_day,38500,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-32.166-ahead,-118.452743,33.994115,CA-1,"ahead of LOS ANGELES, JCT. RTE. 187",both,2022,,peak_hour,2500,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-R34.576-back,-118.485893,34.014821,CA-1,"back of SANTA MONICA, JCT. RTE. 10",both,2022,,annual_average_day,40000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-R34.576-back,-118.485893,34.014821,CA-1,"back of SANTA MONICA, JCT. RTE. 10",both,2022,,peak_hour,2600,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-R34.576-ahead,-118.485893,34.014821,CA-1,"ahead of SANTA MONICA, JCT. RTE. 10",both,2022,,annual_average_day,58000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-R34.576-ahead,-118.485893,34.014821,CA-1,"ahead of SANTA MONICA, JCT. RTE. 10",both,2022,,peak_hour,3750,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-35.184-back,-118.494897,34.011437,CA-1,"back of SANTA MONICA, OCEAN AVENUE",both,2022,,annual_average_day,58000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-35.184-back,-118.494897,34.011437,CA-1,"back of SANTA MONICA, OCEAN AVENUE",both,2022,,peak_hour,3750,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-35.184-ahead,-118.494897,34.011437,CA-1,"ahead of SANTA MONICA, OCEAN AVENUE",both,2022,,annual_average_day,68000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-35.184-ahead,-118.494897,34.011437,CA-1,"ahead of SANTA MONICA, OCEAN AVENUE",both,2022,,peak_hour,4400,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-36.11-back,-118.506605,34.020247,CA-1,"back of SANTA MONICA, CALIFORNIA AVENUE INCLINE",both,2022,,annual_average_day,68000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-36.11-back,-118.506605,34.020247,CA-1,"back of SANTA MONICA, CALIFORNIA AVENUE INCLINE",both,2022,,peak_hour,4400,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-36.11-ahead,-118.506605,34.020247,CA-1,"ahead of SANTA MONICA, CALIFORNIA AVENUE INCLINE",both,2022,,annual_average_day,73000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-36.11-ahead,-118.506605,34.020247,CA-1,"ahead of SANTA MONICA, CALIFORNIA AVENUE INCLINE",both,2022,,peak_hour,4750,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-37.045-back,-118.519399,34.028271,CA-1,"back of LOS ANGELES, CHAUTAUQUA BOULEVARD",both,2022,,annual_average_day,73000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-37.045-back,-118.519399,34.028271,CA-1,"back of LOS ANGELES, CHAUTAUQUA BOULEVARD",both,2022,,peak_hour,4750,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-37.045-ahead,-118.519399,34.028271,CA-1,"ahead of LOS ANGELES, CHAUTAUQUA BOULEVARD",both,2022,,annual_average_day,74000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-37.045-ahead,-118.519399,34.028271,CA-1,"ahead of LOS ANGELES, CHAUTAUQUA BOULEVARD",both,2022,,peak_hour,4800,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-39.326-back,-118.555649,34.038573,CA-1,"back of LOS ANGELES, SUNSET BOULEVARD",both,2022,,annual_average_day,59000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-39.326-back,-118.555649,34.038573,CA-1,"back of LOS ANGELES, SUNSET BOULEVARD",both,2022,,peak_hour,3800,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-39.326-ahead,-118.555649,34.038573,CA-1,"ahead of LOS ANGELES, SUNSET BOULEVARD",both,2022,,annual_average_day,56000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-39.326-ahead,-118.555649,34.038573,CA-1,"ahead of LOS ANGELES, SUNSET BOULEVARD",both,2022,,peak_hour,3600,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-40.769-back,-118.57931,34.04015,CA-1,back of JCT. RTE. 27,both,2022,,annual_average_day,49500,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-40.769-back,-118.57931,34.04015,CA-1,back of JCT. RTE. 27,both,2022,,peak_hour,3200,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-40.769-ahead,-118.57931,34.04015,CA-1,ahead of JCT. RTE. 27,both,2022,,annual_average_day,46000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-40.769-ahead,-118.57931,34.04015,CA-1,ahead of JCT. RTE. 27,both,2022,,peak_hour,3000,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-44.121-back,-118.63603,34.036922,CA-1,"back of MALIBU, LAS FLORES CANYON ROAD",both,2022,,annual_average_day,37500,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-44.121-back,-118.63603,34.036922,CA-1,"back of MALIBU, LAS FLORES CANYON ROAD",both,2022,,peak_hour,2450,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-44.121-ahead,-118.63603,34.036922,CA-1,"ahead of MALIBU, LAS FLORES CANYON ROAD",both,2022,,annual_average_day,38000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-001-44.121-ahead,-118.63603,34.036922,CA-1,"ahead of MALIBU, LAS FLORES CANYON ROAD",both,2022,,peak_hour,2500,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-002-2.321-ahead,-118.467734,34.038634,Route 2,"ahead of LOS ANGELES, CENTINELA  AVENUE",both,2022,,annual_average_day,23400,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-002-2.321-ahead,-118.467734,34.038634,Route 2,"ahead of LOS ANGELES, CENTINELA  AVENUE",both,2022,,peak_hour,2250,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-002-2.6-back,-118.463369,34.040475,Route 2,"back of LOS ANGELES, BUNDY DRIVE",both,2022,,annual_average_day,23400,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-002-2.6-back,-118.463369,34.040475,Route 2,"back of LOS ANGELES, BUNDY DRIVE",both,2022,,peak_hour,2250,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-002-2.6-ahead,-118.463369,34.040475,Route 2,"ahead of LOS ANGELES, BUNDY DRIVE",both,2022,,annual_average_day,24300,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-002-2.6-ahead,-118.463369,34.040475,Route 2,"ahead of LOS ANGELES, BUNDY DRIVE",both,2022,,peak_hour,2350,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-002-3.645-back,-118.44685,34.046902,Route 2,"back of LOS ANGELES, JCT. RTE. 405",both,2022,,annual_average_day,40500,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-002-3.645-back,-118.44685,34.046902,Route 2,"back of LOS ANGELES, JCT. RTE. 405",both,2022,,peak_hour,3900,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-002-3.645-ahead,-118.44685,34.046902,Route 2,"ahead of LOS ANGELES, JCT. RTE. 405",both,2022,,annual_average_day,40500,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-002-3.645-ahead,-118.44685,34.046902,Route 2,"ahead of LOS ANGELES, JCT. RTE. 405",both,2022,,peak_hour,3900,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R2.155-ahead,-118.485796,34.014755,Route 10,"ahead of SANTA MONICA, JCT. RTE. 1",both,2022,,annual_average_day,143000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R2.155-ahead,-118.485796,34.014755,Route 10,"ahead of SANTA MONICA, JCT. RTE. 1",both,2022,,peak_hour,9000,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R3.21-back,-118.471372,34.023879,Route 10,"back of SANTA MONICA, CLOVERFIELD BOULEVARD",both,2022,,annual_average_day,143000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R3.21-back,-118.471372,34.023879,Route 10,"back of SANTA MONICA, CLOVERFIELD BOULEVARD",both,2022,,peak_hour,9000,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R3.21-ahead,-118.471372,34.023879,Route 10,"ahead of SANTA MONICA, CLOVERFIELD BOULEVARD",both,2022,,annual_average_day,179000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R3.21-ahead,-118.471372,34.023879,Route 10,"ahead of SANTA MONICA, CLOVERFIELD BOULEVARD",both,2022,,peak_hour,11300,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R4.242-back,-118.454279,34.027674,Route 10,"back of SANTA MONICA, CENTINELA AVENUE/PICO BOULEVARD",both,2022,,annual_average_day,179000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R4.242-back,-118.454279,34.027674,Route 10,"back of SANTA MONICA, CENTINELA AVENUE/PICO BOULEVARD",both,2022,,peak_hour,11300,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R4.242-ahead,-118.454279,34.027674,Route 10,"ahead of SANTA MONICA, CENTINELA AVENUE/PICO BOULEVARD",both,2022,,annual_average_day,185000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R4.242-ahead,-118.454279,34.027674,Route 10,"ahead of SANTA MONICA, CENTINELA AVENUE/PICO BOULEVARD",both,2022,,peak_hour,11700,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R4.51-back,-118.449486,34.028114,Route 10,"back of LOS ANGELES, BUNDY DRIVE",both,2022,,annual_average_day,185000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R4.51-back,-118.449486,34.028114,Route 10,"back of LOS ANGELES, BUNDY DRIVE",both,2022,,peak_hour,11700,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R4.51-ahead,-118.449486,34.028114,Route 10,"ahead of LOS ANGELES, BUNDY DRIVE",both,2022,,annual_average_day,227000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R4.51-ahead,-118.449486,34.028114,Route 10,"ahead of LOS ANGELES, BUNDY DRIVE",both,2022,,peak_hour,14300,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R5.454-back,-118.433533,34.031223,Route 10,"back of LOS ANGELES, JCT. RTE. 405",both,2022,,annual_average_day,227000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R5.454-back,-118.433533,34.031223,Route 10,"back of LOS ANGELES, JCT. RTE. 405",both,2022,,peak_hour,14300,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R5.454-ahead,-118.433533,34.031223,Route 10,"ahead of LOS ANGELES, JCT. RTE. 405",both,2022,,annual_average_day,239000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-010-R5.454-ahead,-118.433533,34.031223,Route 10,"ahead of LOS ANGELES, JCT. RTE. 405",both,2022,,peak_hour,15100,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-027-0.0-ahead,-118.579306,34.040069,Route 27,ahead of JCT. RTE. 1,both,2022,,annual_average_day,14100,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-027-0.0-ahead,-118.579306,34.040069,Route 27,ahead of JCT. RTE. 1,both,2022,,peak_hour,920,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-027-4.31-back,-118.604374,34.089651,Route 27,back of OLD TOPANGA CANYON ROAD,both,2022,,annual_average_day,15900,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-027-4.31-back,-118.604374,34.089651,Route 27,back of OLD TOPANGA CANYON ROAD,both,2022,,peak_hour,1050,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-027-4.31-ahead,-118.604374,34.089651,Route 27,ahead of OLD TOPANGA CANYON ROAD,both,2022,,annual_average_day,15800,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-027-4.31-ahead,-118.604374,34.089651,Route 27,ahead of OLD TOPANGA CANYON ROAD,both,2022,,peak_hour,1000,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-29.538-back,-118.4334,34.031249,Route 405,"back of LOS ANGELES, JCT. RTE. 10",both,2022,,annual_average_day,312000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-29.538-back,-118.4334,34.031249,Route 405,"back of LOS ANGELES, JCT. RTE. 10",both,2022,,peak_hour,21900,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-29.538-ahead,-118.4334,34.031249,Route 405,"ahead of LOS ANGELES, JCT. RTE. 10",both,2022,,annual_average_day,286000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-29.538-ahead,-118.4334,34.031249,Route 405,"ahead of LOS ANGELES, JCT. RTE. 10",both,2022,,peak_hour,20000,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-30.183-back,-118.439662,34.038948,Route 405,"back of LOS ANGELES, OLYMPIC BOULEVARD",both,2022,,annual_average_day,286000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-30.183-back,-118.439662,34.038948,Route 405,"back of LOS ANGELES, OLYMPIC BOULEVARD",both,2022,,peak_hour,20000,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-30.183-ahead,-118.439662,34.038948,Route 405,"ahead of LOS ANGELES, OLYMPIC BOULEVARD",both,2022,,annual_average_day,309000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-30.183-ahead,-118.439662,34.038948,Route 405,"ahead of LOS ANGELES, OLYMPIC BOULEVARD",both,2022,,peak_hour,21600,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-30.856-back,-118.446459,34.046882,Route 405,"back of LOS ANGELES, JCT. RTE. 2",both,2022,,annual_average_day,309000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-30.856-back,-118.446459,34.046882,Route 405,"back of LOS ANGELES, JCT. RTE. 2",both,2022,,peak_hour,21600,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-30.856-ahead,-118.446459,34.046882,Route 405,"ahead of LOS ANGELES, JCT. RTE. 2",both,2022,,annual_average_day,292000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-30.856-ahead,-118.446459,34.046882,Route 405,"ahead of LOS ANGELES, JCT. RTE. 2",both,2022,,peak_hour,20500,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-31.542-back,-118.451906,34.055645,Route 405,"back of LOS ANGELES, WILSHIRE BOULEVARD",both,2022,,annual_average_day,292000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-31.542-back,-118.451906,34.055645,Route 405,"back of LOS ANGELES, WILSHIRE BOULEVARD",both,2022,,peak_hour,20500,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-31.542-ahead,-118.451906,34.055645,Route 405,"ahead of LOS ANGELES, WILSHIRE BOULEVARD",both,2022,,annual_average_day,269000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-31.542-ahead,-118.451906,34.055645,Route 405,"ahead of LOS ANGELES, WILSHIRE BOULEVARD",both,2022,,peak_hour,18800,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-32.502-back,-118.461497,34.067073,Route 405,"back of LOS ANGELES, WATERFORD STREET/MONTANA AVENUE",both,2022,,annual_average_day,269000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-32.502-back,-118.461497,34.067073,Route 405,"back of LOS ANGELES, WATERFORD STREET/MONTANA AVENUE",both,2022,,peak_hour,18800,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-32.502-ahead,-118.461497,34.067073,Route 405,"ahead of LOS ANGELES, WATERFORD STREET/MONTANA AVENUE",both,2022,,annual_average_day,263000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-32.502-ahead,-118.461497,34.067073,Route 405,"ahead of LOS ANGELES, WATERFORD STREET/MONTANA AVENUE",both,2022,,peak_hour,18400,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-32.996-back,-118.466728,34.072738,Route 405,"back of LOS ANGELES, SUNSET BOULEVARD",both,2022,,annual_average_day,263000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-32.996-back,-118.466728,34.072738,Route 405,"back of LOS ANGELES, SUNSET BOULEVARD",both,2022,,peak_hour,18400,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-32.996-ahead,-118.466728,34.072738,Route 405,"ahead of LOS ANGELES, SUNSET BOULEVARD",both,2022,,annual_average_day,265000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-32.996-ahead,-118.466728,34.072738,Route 405,"ahead of LOS ANGELES, SUNSET BOULEVARD",both,2022,,peak_hour,18500,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-33.29-back,-118.469301,34.076461,Route 405,"back of LOS ANGELES, MORAGA DRIVE",both,2022,,annual_average_day,265000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-33.29-back,-118.469301,34.076461,Route 405,"back of LOS ANGELES, MORAGA DRIVE",both,2022,,peak_hour,18500,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-33.29-ahead,-118.469301,34.076461,Route 405,"ahead of LOS ANGELES, MORAGA DRIVE",both,2022,,annual_average_day,269000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-33.29-ahead,-118.469301,34.076461,Route 405,"ahead of LOS ANGELES, MORAGA DRIVE",both,2022,,peak_hour,18800,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-34.764-back,-118.476759,34.096313,Route 405,"back of LOS ANGELES, GETTY CENTER DRIVE",both,2022,,annual_average_day,269000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-34.764-back,-118.476759,34.096313,Route 405,"back of LOS ANGELES, GETTY CENTER DRIVE",both,2022,,peak_hour,18800,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-34.764-ahead,-118.476759,34.096313,Route 405,"ahead of LOS ANGELES, GETTY CENTER DRIVE",both,2022,,annual_average_day,266000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-34.764-ahead,-118.476759,34.096313,Route 405,"ahead of LOS ANGELES, GETTY CENTER DRIVE",both,2022,,peak_hour,18600,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-37.026-back,-118.475365,34.126351,Route 405,"back of LOS ANGELES, MULHOLLAND DRIVE",both,2022,,annual_average_day,266000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-37.026-back,-118.475365,34.126351,Route 405,"back of LOS ANGELES, MULHOLLAND DRIVE",both,2022,,peak_hour,18600,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-37.026-ahead,-118.475365,34.126351,Route 405,"ahead of LOS ANGELES, MULHOLLAND DRIVE",both,2022,,annual_average_day,267000,veh/day both directions,ok,caltrans_2022,A-CNT-COORD-CT
+CT-405-37.026-ahead,-118.475365,34.126351,Route 405,"ahead of LOS ANGELES, MULHOLLAND DRIVE",both,2022,,peak_hour,18700,veh/h both directions,ok,caltrans_2022,A-CNT-COORD-CT
+LADOT-N122653047,-118.460687,34.001831,APPLEBY ST,N/O LAKE ST,NB,2013-01-29,,count_total_auto,12620,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,BARRINGTON AV,AT SUNSET BL,NB,2013-11-12,,count_total_man,5201,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,BARRINGTON AV,AT SUNSET BL,SB,2013-11-12,,count_total_man,3182,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,BARRINGTON AV,AT SUNSET BL,NB,2013-09-05,,count_total_auto,6325,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,BARRINGTON AV,AT SUNSET BL,SB,2013-09-05,,count_total_auto,2721,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122883597,-118.458585,34.074427,BENTLEY AV (WEST JOG),AT SUNSET BL,SB,2013-01-28,,count_total_man,193,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122883597,-118.458585,34.074427,BENTLEY AV (WEST JOG),AT SUNSET BL,NB,2011-01-10,,count_total_auto,1801,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122883597,-118.458585,34.074427,BENTLEY AV (WEST JOG),AT SUNSET BL,SB,2011-01-10,,count_total_auto,715,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122648024,-118.530493,34.046256,BOWDOIN ST,W/O TEMESCAL CANYON RD,NB,2011-02-01,,count_total_auto,12615,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122648024,-118.530493,34.046256,BOWDOIN ST,W/O TEMESCAL CANYON RD,SB,2011-02-01,,count_total_auto,11069,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123744381,-118.469136,34.047174,BUNDY DR,AT MAYFIELD AV,NB,2013-03-21,,count_total_man,8173,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123744381,-118.469136,34.047174,BUNDY DR,AT MAYFIELD AV,SB,2013-03-21,,count_total_man,7351,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123744381,-118.469136,34.047174,BUNDY DR,AT MAYFIELD AV,NB,2013-04-02,,count_total_aut,13373,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123744381,-118.469136,34.047174,BUNDY DR,AT MAYFIELD AV,SB,2013-04-02,,count_total_aut,9041,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122639306,-118.444985,34.051406,CAMDEN AV,N/O OHIO AV,EB,2011-06-05,,count_total_auto,5199,veh per count period (duration not stated),weekend|pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123072100,-118.484476,34.057229,CANYON VIEW DR,S/O SUNSET BL,NB,2012-12-04,,count_total_auto,13811,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123072100,-118.484476,34.057229,CANYON VIEW DR,S/O SUNSET BL,SB,2012-12-04,,count_total_auto,11973,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123072109,-118.482124,34.050336,CANYON VIEW DR,N/O SAN VICENTE BL,NB,2011-04-14,,count_total_man,12554,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123072109,-118.482124,34.050336,CANYON VIEW DR,N/O SAN VICENTE BL,SB,2011-04-14,,count_total_man,13404,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122847223,-118.516572,34.030172,CHANNEL LN,S/O W CHANNEL RD,NB,2011-08-09,,count_total_auto,5481,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122847223,-118.516572,34.030172,CHANNEL LN,S/O W CHANNEL RD,SB,2011-08-09,,count_total_auto,5458,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123098132,-118.467655,34.056325,CHENAULT ST,E/O BARRINGTON AV,WB,2011-04-11,,count_total_auto,13927,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123098132,-118.467655,34.056325,CHENAULT ST,E/O BARRINGTON AV,EB,2011-04-11,,count_total_auto,14313,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123179581,-118.510665,34.037684,E CHANNEL RD,N/O ESPARTA WY,NB,2011-06-15,,count_total_auto,2156,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123179581,-118.510665,34.037684,E CHANNEL RD,N/O ESPARTA WY,SB,2011-06-15,,count_total_auto,2663,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122558990,-118.51746,34.032786,EAST RUSTIC RD,S/O WEST RUSTIC RD,NB,2011-02-24,,count_total_auto,9033,veh per count period (duration not stated),pre_2013|ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122558990,-118.51746,34.032786,EAST RUSTIC RD,S/O WEST RUSTIC RD,SB,2011-02-24,,count_total_auto,10635,veh per count period (duration not stated),pre_2013|ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122558990,-118.51746,34.032786,EAST RUSTIC RD,N/O WEST RUSTIC RD,NB,2011-03-31,,count_total_man,12587,veh per count period (duration not stated),pre_2013|ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122558990,-118.51746,34.032786,EAST RUSTIC RD,N/O WEST RUSTIC RD,SB,2011-03-31,,count_total_man,10723,veh per count period (duration not stated),pre_2013|ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122558990,-118.51746,34.032786,EAST RUSTIC RD,S/O WEST RUSTIC RD,NB,2011-03-01,,count_total_auto,12016,veh per count period (duration not stated),pre_2013|ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122558990,-118.51746,34.032786,EAST RUSTIC RD,S/O WEST RUSTIC RD,SB,2011-03-01,,count_total_auto,12838,veh per count period (duration not stated),pre_2013|ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122948705,-118.510179,34.033851,ENTRADA DR,AT STASSI LN,NB,2014-05-24,,count_total_auto,5621,veh per count period (duration not stated),sum_mismatch|weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122948705,-118.510179,34.033851,ENTRADA DR,AT STASSI LN,SB,2014-05-24,,count_total_auto,11340,veh per count period (duration not stated),sum_mismatch|weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923680,-118.512751,34.030921,ENTRADA DR,AT OCEAN AV,SB,2011-06-14,,count_total_auto,8479,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122948705,-118.510179,34.033851,ENTRADA DR,AT STASSI LN,NB,2014-05-26,,count_total_auto,6108,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122948705,-118.510179,34.033851,ENTRADA DR,AT STASSI LN,SB,2014-05-26,,count_total_auto,9568,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122948705,-118.510179,34.033851,ENTRADA DR,AT STASSI LN,NB,2014-05-25,,count_total_auto,5686,veh per count period (duration not stated),weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122948705,-118.510179,34.033851,ENTRADA DR,AT STASSI LN,SB,2014-05-25,,count_total_auto,10139,veh per count period (duration not stated),weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122948705,-118.510179,34.033851,ENTRADA DR,AT STASSI LN,NB,2014-05-23,,count_total_auto,7015,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122948705,-118.510179,34.033851,ENTRADA DR,AT STASSI LN,SB,2014-05-23,,count_total_auto,12607,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122714164,-118.474139,33.992314,MAIN ST,AT ABBOT KINNEY BL / BROOKS AV,NB,2011-06-10,,count_total_auto,1149,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122714164,-118.474139,33.992314,MAIN ST,AT ABBOT KINNEY BL / BROOKS AV,SB,2011-06-10,,count_total_auto,657,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122714164,-118.474139,33.992314,MAIN ST,AT ABBOT KINNEY BL / BROOKS AV,WB,2011-10-19,,count_total_auto,20660,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122714164,-118.474139,33.992314,MAIN ST,AT ABBOT KINNEY BL / BROOKS AV,EB,2011-10-19,,count_total_auto,19340,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122563594,-118.489702,34.007978,MAIN ST,AT PICO BL,NB,2012-12-20,,count_total_man,13997,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122563594,-118.489702,34.007978,MAIN ST,AT PICO BL,SB,2012-12-20,,count_total_man,11228,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123138232,-118.435743,34.060865,MANNING AV,AT WILSHIRE BL,WB,2011-06-22,,count_total_auto,9986,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123138232,-118.435743,34.060865,MANNING AV,AT WILSHIRE BL,EB,2011-06-22,,count_total_auto,12669,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123698394,-118.433756,34.055086,MANNING AV,AT HOLMAN AV,NB,2011-02-03,,count_total_man,18161,veh per count period (duration not stated),sum_mismatch|pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123698394,-118.433756,34.055086,MANNING AV,AT HOLMAN AV,SB,2011-02-03,,count_total_man,14460,veh per count period (duration not stated),sum_mismatch|pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N1712565709,-118.42884,34.049881,MANNING AV,AT LA GRANGE AV,WB,2011-06-21,,count_total_auto,16822,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N1712565709,-118.42884,34.049881,MANNING AV,AT LA GRANGE AV,EB,2011-06-21,,count_total_auto,16430,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123744381,-118.469136,34.047174,MAYFIELD AV,AT BUNDY DR,WB,2013-03-21,,count_total_man,736,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123744381,-118.469136,34.047174,MAYFIELD AV,AT BUNDY DR,EB,2013-03-21,,count_total_man,616,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122701207,-118.442461,34.039568,MISSISSIPPI AV,AT SAWTELLE BL,WB,2013-10-21,,count_total_auto,789,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122701207,-118.442461,34.039568,MISSISSIPPI AV,AT SAWTELLE BL,EB,2013-10-21,,count_total_auto,3592,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N8758723246,-118.471959,34.128995,MULHOLLAND DR,AT CASIANO RD,WB,2013-01-16,,count_total_man,14756,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N8758723246,-118.471959,34.128995,MULHOLLAND DR,AT CASIANO RD,EB,2013-01-16,,count_total_man,8469,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N563243473,-118.48046,34.129793,MULHOLLAND DR,AT MULHOLLAND PL,WB,2013-01-17,,count_total_man,21110,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N563243473,-118.48046,34.129793,MULHOLLAND DR,AT MULHOLLAND PL,EB,2013-01-17,,count_total_man,29678,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923688,-118.513825,34.029401,OCEAN AV,AT MABERY RD,NB,2014-05-24,,count_total_auto,4101,veh per count period (duration not stated),weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923688,-118.513825,34.029401,OCEAN AV,AT MABERY RD,SB,2014-05-24,,count_total_auto,2088,veh per count period (duration not stated),weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923688,-118.513825,34.029401,OCEAN AV,AT MABERY RD,NB,2014-05-25,,count_total_auto,4569,veh per count period (duration not stated),weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923688,-118.513825,34.029401,OCEAN AV,AT MABERY RD,SB,2014-05-25,,count_total_auto,2261,veh per count period (duration not stated),weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923688,-118.513825,34.029401,OCEAN AV,AT MABERY RD,NB,2014-05-26,,count_total_auto,4488,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923688,-118.513825,34.029401,OCEAN AV,AT MABERY RD,SB,2014-05-26,,count_total_auto,2418,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923688,-118.513825,34.029401,OCEAN AV,AT MABERY RD,NB,2014-05-22,,count_total_auto,4961,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923688,-118.513825,34.029401,OCEAN AV,AT MABERY RD,SB,2014-05-22,,count_total_auto,2816,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923688,-118.513825,34.029401,OCEAN AV,AT MABERY RD,NB,2014-05-23,,count_total_auto,5908,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923688,-118.513825,34.029401,OCEAN AV,AT MABERY RD,SB,2014-05-23,,count_total_auto,2792,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123139149,-118.437299,34.000487,PACIFIC AV,AT WADE ST,WB,2014-05-12,,count_total_auto,837,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123139149,-118.437299,34.000487,PACIFIC AV,AT WADE ST,EB,2014-05-12,,count_total_auto,514,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122655585,-118.478606,33.995674,PACIFIC AV,AT ROSE AV,NB,2013-08-06,,count_total_man,14340,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122655585,-118.478606,33.995674,PACIFIC AV,AT ROSE AV,SB,2013-08-06,,count_total_man,13127,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123129711,-118.561721,34.070447,PALISADES DR,AT AVENIDA DE SANTA YNEZ,NB,2011-03-08,,count_total_auto,3398,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123129711,-118.561721,34.070447,PALISADES DR,AT AVENIDA DE SANTA YNEZ,SB,2011-03-08,,count_total_auto,4858,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123001145,-118.551279,34.072875,PALISADES DR,AT PIEDRA MORADA DR,NB,2011-07-08,,count_total_auto,18561,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123001145,-118.551279,34.072875,PALISADES DR,AT PIEDRA MORADA DR,SB,2011-07-08,,count_total_auto,18148,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N3886955693,-118.441715,34.033757,PICO BL,AT GATEWAY BL,EB,2014-02-13,,count_total_man,296,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122655565,-118.473377,33.99845,RENNIE AV   ( EAST JOG ),AT ROSE AV,NB,2014-02-25,,count_total_man,247,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122655565,-118.473377,33.99845,RENNIE AV   ( WEST JOG ),AT ROSE AV,SB,2014-02-25,,count_total_man,273,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122796675,-118.463594,34.115206,ROSCOMARE RD,AT STRADELLA RD / LINDA FLORA DR,NB,2011-06-28,,count_total_auto,17571,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122796675,-118.463594,34.115206,ROSCOMARE RD,AT STRADELLA RD / LINDA FLORA DR,SB,2011-06-28,,count_total_auto,15770,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122661659,-118.465452,34.125324,ROSCOMARE RD,AT BROWNWOOD PL,NB,2011-04-27,,count_total_auto,19219,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122661659,-118.465452,34.125324,ROSCOMARE RD,AT BROWNWOOD PL,SB,2011-04-27,,count_total_auto,14947,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123051759,-118.462689,34.092934,ROSCOMARE RD,AT ANZIO RD,NB,2011-04-28,,count_total_auto,17379,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123051759,-118.462689,34.092934,ROSCOMARE RD,AT ANZIO RD,SB,2011-04-28,,count_total_auto,17261,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122748462,-118.467001,34.126996,ROSCOMARE RD,AT MORAGA DR,NB,2011-04-28,,count_total_auto,21324,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122748462,-118.467001,34.126996,ROSCOMARE RD,AT MORAGA DR,SB,2011-04-28,,count_total_auto,17047,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123051796,-118.463062,34.126119,ROSCOMARE RD,AT HAMNER DR,NB,2011-04-27,,count_total_auto,24231,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123051796,-118.463062,34.126119,ROSCOMARE RD,AT HAMNER DR,SB,2011-04-27,,count_total_auto,18923,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122655585,-118.478606,33.995674,ROSE AV,AT PACIFIC AV,WB,2013-08-06,,count_total_man,2862,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122655585,-118.478606,33.995674,ROSE AV,AT PACIFIC AV,EB,2013-08-06,,count_total_man,1302,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122655565,-118.473377,33.99845,ROSE AV,AT RENNIE AV   ( WEST JOG ),EB,2014-02-25,,count_total_man,6253,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122655565,-118.473377,33.99845,ROSE AV,AT RENNIE AV   ( EAST JOG ),WB,2014-02-25,,count_total_man,6472,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122701207,-118.442461,34.039568,SAWTELLE BL,AT MISSISSIPPI AV,NB,2013-10-21,,count_total_auto,7470,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122701207,-118.442461,34.039568,SAWTELLE BL,AT MISSISSIPPI AV,SB,2013-10-21,,count_total_auto,9925,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122701223,-118.43304,34.02826,SAWTELLE BL,AT SARDIS AV,NB,2012-12-11,,count_total_auto,20889,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122701223,-118.43304,34.02826,SAWTELLE BL,AT SARDIS AV,SB,2012-12-11,,count_total_auto,21513,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122648134,-118.517781,34.029254,SHORT ST,S/O W CHANNEL RD,WB,2011-10-12,,count_total_man,9708,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122648134,-118.517781,34.029254,SHORT ST,S/O W CHANNEL RD,EB,2011-10-12,,count_total_man,6700,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123635448,-118.446877,34.0899,STONE CANYON RD,AT CAPELLO WY,NB,2011-08-10,,count_total_auto,6640,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123635448,-118.446877,34.0899,STONE CANYON RD,AT CAPELLO WY,SB,2011-08-10,,count_total_auto,4743,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123635454,-118.454055,34.100025,STONE CANYON RD,AT LEVICO WY,NB,2011-08-10,,count_total_auto,7104,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123635454,-118.454055,34.100025,STONE CANYON RD,AT LEVICO WY,SB,2011-08-10,,count_total_auto,10827,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123108834,-118.449425,34.095476,STONE CANYON RD,AT OTTONE WY,NB,2011-08-10,,count_total_auto,11440,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123108834,-118.449425,34.095476,STONE CANYON RD,AT OTTONE WY,SB,2011-08-10,,count_total_auto,6758,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122883597,-118.458585,34.074427,SUNSET BL,AT BENTLEY AV (WEST JOG),NB,2011-03-31,,count_total_auto,15709,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122883597,-118.458585,34.074427,SUNSET BL,AT BENTLEY AV (WEST JOG),SB,2011-03-31,,count_total_auto,16819,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,SUNSET BL,AT BARRINGTON AV,WB,2013-11-12,,count_total_man,17301,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,SUNSET BL,AT BARRINGTON AV,EB,2013-11-12,,count_total_man,15559,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122883597,-118.458585,34.074427,SUNSET BL,AT BENTLEY AV (WEST JOG),WB,2013-01-28,,count_total_man,20619,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122883597,-118.458585,34.074427,SUNSET BL,AT BENTLEY AV (WEST JOG),EB,2013-01-28,,count_total_man,15275,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,SUNSET BL,AT BARRINGTON AV,WB,2013-09-05,,count_total_auto,20268,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,SUNSET BL,AT BARRINGTON AV,EB,2013-09-05,,count_total_auto,17950,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123653142,-118.462042,34.004034,VERNON AV,W/O COURTLAND ST,NB,2011-11-07,,count_total_auto,895,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123653142,-118.462042,34.004034,VERNON AV,W/O COURTLAND ST,SB,2011-11-07,,count_total_auto,521,veh per count period (duration not stated),pre_2013,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123139149,-118.437299,34.000487,WADE ST,AT PACIFIC AV,NB,2014-05-12,,count_total_auto,2397,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123139149,-118.437299,34.000487,WADE ST,AT PACIFIC AV,SB,2014-05-12,,count_total_auto,3000,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122746046,-118.504655,34.075335,WESTRIDGE RD,AT JEFFERSONIA WAY,NB,2013-09-12,,count_total_auto,756,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122746046,-118.504655,34.075335,WESTRIDGE RD,AT JEFFERSONIA WAY,SB,2013-09-12,,count_total_auto,661,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123350362,-118.504471,34.077444,WESTRIDGE RD,AT BANYAN DR,NB,2013-09-16,,count_total_auto,1135,veh per count period (duration not stated),ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123350362,-118.504471,34.077444,WESTRIDGE RD,AT BANYAN DR,SB,2013-09-16,,count_total_auto,1064,veh per count period (duration not stated),ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122816995,-118.497005,34.067197,WESTRIDGE RD,AT MANGO WAY,NB,2013-09-16,,count_total_auto,1764,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122816995,-118.497005,34.067197,WESTRIDGE RD,AT MANGO WAY,SB,2013-09-16,,count_total_auto,1764,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123146767,-118.493276,34.06421,WESTRIDGE RD,W/O MANDEVILLE CANYON RD,NB,2013-09-16,,count_total_auto,3174,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123146767,-118.493276,34.06421,WESTRIDGE RD,W/O MANDEVILLE CANYON RD,SB,2013-09-16,,count_total_auto,878,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122655585,-118.478606,33.995674,PACIFIC AV,AT ROSE AV,NB,2016-07-14,,count_total_auto,15062,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122655585,-118.478606,33.995674,PACIFIC AV,AT ROSE AV,SB,2016-07-14,,count_total_auto,13724,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122822144,-118.54512,34.046033,SUNSET BL,AT MARQUEZ AV,WB,2014-09-02,,count_total_auto,9854,veh per count period (duration not stated),ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122822144,-118.54512,34.046033,SUNSET BL,AT MARQUEZ AV,EB,2014-09-02,,count_total_auto,6868,veh per count period (duration not stated),ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N702386189,-118.459206,34.050845,WILSHIRE BL,E/O SAN VICENTE BL,WB,2015-11-22,,count_total_auto,10244,veh per count period (duration not stated),weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N702386189,-118.459206,34.050845,WILSHIRE BL,E/O SAN VICENTE BL,EB,2015-11-22,,count_total_auto,10292,veh per count period (duration not stated),weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N4085534545,-118.519427,34.028299,PACIFIC COAST HWY,AT CHANNEL RD / CHAUTAUQUA BL,NB,2015-04-23,,count_total_man,31018,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N4085534545,-118.519427,34.028299,PACIFIC COAST HWY,AT CHANNEL RD / CHAUTAUQUA BL,SB,2015-04-23,,count_total_man,41583,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N702386189,-118.459206,34.050845,WILSHIRE BL,E/O SAN VICENTE BL,WB,2015-11-20,,count_total_auto,16263,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N702386189,-118.459206,34.050845,WILSHIRE BL,E/O SAN VICENTE BL,EB,2015-11-20,,count_total_auto,16955,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123520453,-118.468716,34.008963,14th ST,AT HILL ST,WB,2015-08-18,,count_total_man,186,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123520453,-118.468716,34.008963,14th ST,AT HILL ST,EB,2015-08-18,,count_total_man,362,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122603065,-118.432904,34.038033,MILITARY AV,S/O PICO BL,NB,2016-05-25,,count_total_auto,1958,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122603065,-118.432904,34.038033,MILITARY AV,S/O PICO BL,SB,2016-05-25,,count_total_auto,2717,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166185,-118.433562,34.003679,CENTINELA AV,AT VENICE BL,NB,2015-05-07,,count_total_man,16685,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166185,-118.433562,34.003679,CENTINELA AV,AT VENICE BL,SB,2015-05-07,,count_total_man,15566,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123109175,-118.446141,34.106638,BEVERLY GLEN BL,AT CHRYSANTHEMUM LN,NB,2014-10-09,,count_total_auto,10443,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123109175,-118.446141,34.106638,BEVERLY GLEN BL,AT CHRYSANTHEMUM LN,SB,2014-10-09,,count_total_auto,9989,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123098132,-118.467655,34.056325,BARRINGTON AV,S/O CHENAULT ST,NB,2015-11-17,,count_total_auto,13175,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123098132,-118.467655,34.056325,BARRINGTON AV,S/O CHENAULT ST,SB,2015-11-17,,count_total_auto,9183,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122603065,-118.432904,34.038033,PICO BL,W/O MILITARY AV,WB,2016-05-25,,count_total_auto,16209,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122603065,-118.432904,34.038033,PICO BL,W/O MILITARY AV,EB,2016-05-25,,count_total_auto,17295,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082639,-118.522989,34.045062,SUNSET BL,AT CAREY ST,WB,2014-09-02,,count_total_auto,14556,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082639,-118.522989,34.045062,SUNSET BL,AT CAREY ST,EB,2014-09-02,,count_total_auto,15023,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N739161505,-118.451562,34.056071,WILSHIRE BL,AT SEPULVEDA BL,WB,2015-04-08,,count_total_man,40911,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N739161505,-118.451562,34.056071,WILSHIRE BL,AT SEPULVEDA BL,EB,2015-04-08,,count_total_man,33012,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,SUNSET BL,AT BARRINGTON AV,WB,2014-08-11,,count_total_auto,20903,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,SUNSET BL,AT BARRINGTON AV,EB,2014-08-11,,count_total_auto,19185,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N442393238,-118.432721,34.082612,SUNSET BL,AT MAPLETON DR,WB,2014-06-03,,count_total_auto,17193,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N442393238,-118.432721,34.082612,SUNSET BL,AT MAPLETON DR,EB,2014-06-03,,count_total_auto,16116,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122956605,-118.478247,34.058509,SUNSET BL,AT KENTER AV,WB,2014-08-12,,count_total_auto,19549,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122956605,-118.478247,34.058509,SUNSET BL,AT KENTER AV,EB,2014-08-12,,count_total_auto,18524,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6879020878,-118.533311,34.048774,SUNSET BL,AT EL MEDIO AV,WB,2014-09-02,,count_total_auto,15191,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6879020878,-118.533311,34.048774,SUNSET BL,AT EL MEDIO AV,EB,2014-09-02,,count_total_auto,12746,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122818787,-118.481086,34.001993,3rd ST,E/O HILL ST,WB,2016-02-09,,count_total_auto,20995,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122778741,-118.460254,34.078519,CASCADA WAY,N/O GLENROY AV,NB,2015-08-31,,count_total_auto,1332,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122778741,-118.460254,34.078519,CASCADA WAY,N/O GLENROY AV,SB,2015-08-31,,count_total_auto,733,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122783220,-118.518188,34.041372,SUNSET BL,AT CHAUTAUQUA BL,WB,2014-08-26,,count_total_auto,14508,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122783220,-118.518188,34.041372,SUNSET BL,AT CHAUTAUQUA BL,EB,2014-08-26,,count_total_auto,16203,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923680,-118.512751,34.030921,ENTRADA DR,AT OCEAN AV/E CHANNEL,WB,2014-08-20,,count_total_man,9322,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122923680,-118.512751,34.030921,ENTRADA DR,AT OCEAN AV/E CHANNEL,EB,2014-08-20,,count_total_man,7889,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N7301245626,-118.50962,34.046332,SUNSET BL,AT AMALFI DR,WB,2014-08-26,,count_total_auto,14354,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N7301245626,-118.50962,34.046332,SUNSET BL,AT AMALFI DR,EB,2014-08-26,,count_total_auto,12367,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N702386189,-118.459206,34.050845,WILSHIRE BL,E/O SAN VICENTE BL,WB,2015-11-21,,count_total_auto,11946,veh per count period (duration not stated),weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N702386189,-118.459206,34.050845,WILSHIRE BL,E/O SAN VICENTE BL,EB,2015-11-21,,count_total_auto,12423,veh per count period (duration not stated),weekend,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122651602,-118.464305,34.052514,BARRINGTON AV,AT DARLINGTON AV,NB,2016-04-25,,count_total_auto,7163,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122651602,-118.464305,34.052514,BARRINGTON AV,AT DARLINGTON AV,SB,2016-04-25,,count_total_auto,5903,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166185,-118.433562,34.003679,VENICE BL,AT CENTINELA AV,WB,2015-05-06,,count_total_man,21766,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166185,-118.433562,34.003679,VENICE BL,AT CENTINELA AV,EB,2015-05-06,,count_total_man,23418,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123598480,-118.438842,34.010579,PALMS BL,AT CENTINELA AV,WB,2015-11-12,,count_total_man,6307,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123598480,-118.438842,34.010579,PALMS BL,AT CENTINELA AV,EB,2015-11-12,,count_total_man,9315,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N739161505,-118.451562,34.056071,WILSHIRE BL,AT SEPULVEDA BL,WB,2015-04-09,,count_total_man,41301,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N739161505,-118.451562,34.056071,WILSHIRE BL,AT SEPULVEDA BL,EB,2015-04-09,,count_total_man,33544,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082518,-118.506642,34.048695,SUNSET BL,AT MINORCA DR,WB,2014-08-19,,count_total_auto,14958,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082518,-118.506642,34.048695,SUNSET BL,AT MINORCA DR,EB,2014-08-19,,count_total_auto,14166,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123520453,-118.468716,34.008963,HILL ST,AT 14th ST,NB,2015-08-18,,count_total_man,5927,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123520453,-118.468716,34.008963,HILL ST,AT 14th ST,SB,2015-08-18,,count_total_man,6411,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123098132,-118.467655,34.056325,BARRINGTON AV,N/O CHENAULT ST,NB,2015-11-17,,count_total_auto,12950,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123098132,-118.467655,34.056325,BARRINGTON AV,N/O CHENAULT ST,SB,2015-11-17,,count_total_auto,9428,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122886515,-118.440338,34.043003,SEPULVEDA BL,AT LA GRANGE AV,NB,2015-04-23,,count_total_auto,12731,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122886515,-118.440338,34.043003,SEPULVEDA BL,AT LA GRANGE AV,SB,2015-04-23,,count_total_auto,11028,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166185,-118.433562,34.003679,VENICE BL,AT CENTINELA AV,WB,2015-05-07,,count_total_man,22424,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166185,-118.433562,34.003679,VENICE BL,AT CENTINELA AV,EB,2015-05-07,,count_total_man,23559,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122824856,-118.446155,34.119553,BEVERLY GLEN BL,AT BRIARWOOD DR,NB,2014-10-08,,count_total_auto,10172,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122824856,-118.446155,34.119553,BEVERLY GLEN BL,AT BRIARWOOD DR,SB,2014-10-08,,count_total_auto,9198,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123129711,-118.561721,34.070447,PALISADES DR,AT AVENIDA DE SANTA YNEZ,NB,2015-08-11,,count_total_auto,4562,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123129711,-118.561721,34.070447,PALISADES DR,AT AVENIDA DE SANTA YNEZ,SB,2015-08-11,,count_total_auto,4042,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122762242,-118.441086,34.064073,HILGARD AV,AT LE CONTE AV,NB,2015-03-25,,count_total_auto,3853,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122762242,-118.441086,34.064073,HILGARD AV,AT LE CONTE AV,SB,2015-03-25,,count_total_auto,7224,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N10722642737,-118.445278,34.073788,SUNSET BL,AT WESTWOOD PLAZA,WB,2014-06-24,,count_total_auto,18078,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N10722642737,-118.445278,34.073788,SUNSET BL,AT WESTWOOD PLAZA,EB,2014-06-24,,count_total_auto,16106,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166105,-118.452729,33.994067,VENICE BL,AT LINCOLN BL,WB,2015-04-30,,count_total_man,15860,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166105,-118.452729,33.994067,VENICE BL,AT LINCOLN BL,EB,2015-04-30,,count_total_man,16443,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6878883819,-118.529341,34.049745,SUNSET BL,AT TEMESCAL CANYON RD,WB,2014-09-02,,count_total_auto,13944,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6878883819,-118.529341,34.049745,SUNSET BL,AT TEMESCAL CANYON RD,EB,2014-09-02,,count_total_auto,13922,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122989927,-118.450275,34.037057,BARRINGTON AV,AT LA GRANGE AV,NB,2016-06-14,,count_total_auto,10511,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122989927,-118.450275,34.037057,BARRINGTON AV,AT LA GRANGE AV,SB,2016-06-14,,count_total_auto,9036,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123098132,-118.467655,34.056325,CHENAULT ST,E/O BARRINGTON AV,WB,2015-11-17,,count_total_auto,481,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123098132,-118.467655,34.056325,CHENAULT ST,E/O BARRINGTON AV,EB,2015-11-17,,count_total_auto,473,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6032283539,-118.552002,34.044424,PALISADES DR,N/O SUNSET BL,NB,2015-08-11,,count_total_auto,4904,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6032283539,-118.552002,34.044424,PALISADES DR,N/O SUNSET BL,SB,2015-08-11,,count_total_auto,4544,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N739161505,-118.451562,34.056071,SEPULVEDA BL,AT WILSHIRE BL,NB,2015-04-09,,count_total_man,13108,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N739161505,-118.451562,34.056071,SEPULVEDA BL,AT WILSHIRE BL,SB,2015-04-09,,count_total_man,12380,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122978997,-118.436881,34.049737,WESTWOOD BL,AT SANTA MONICA BL,NB,2015-04-08,,count_total_man,13787,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122978997,-118.436881,34.049737,WESTWOOD BL,AT SANTA MONICA BL,SB,2015-04-08,,count_total_man,15146,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,NATIONAL BL,E/O FEDERAL AV,WB,2016-05-26,,count_total_auto,10220,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,NATIONAL BL,E/O FEDERAL AV,EB,2016-05-26,,count_total_auto,12774,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123598480,-118.438842,34.010579,CENTINELA AV,AT PALMS BL,NB,2015-11-12,,count_total_man,18965,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123598480,-118.438842,34.010579,CENTINELA AV,AT PALMS BL,SB,2015-11-12,,count_total_man,19035,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6017633891,-118.558957,34.075539,PALISADES DR,AT PALISADES CT,WB,2015-08-25,,count_total_auto,2165,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6017633891,-118.558957,34.075539,PALISADES DR,AT PALISADES CT,EB,2015-08-25,,count_total_auto,2428,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122576027,-118.432457,34.032963,SEPULVEDA BL,AT RICHLAND AV,NB,2015-04-23,,count_total_auto,17056,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122576027,-118.432457,34.032963,SEPULVEDA BL,AT RICHLAND AV,SB,2015-04-23,,count_total_auto,14174,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123217458,-118.462271,34.081752,CASCADA WAY,S/O BELLAGIO RD,NB,2015-08-31,,count_total_auto,1165,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123217458,-118.462271,34.081752,CASCADA WAY,S/O BELLAGIO RD,SB,2015-08-31,,count_total_auto,670,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6032283539,-118.552002,34.044424,SUNSET BL,AT PALISADES DR,WB,2014-09-03,,count_total_auto,6172,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6032283539,-118.552002,34.044424,SUNSET BL,AT PALISADES DR,EB,2014-09-03,,count_total_auto,7850,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123109153,-118.43639,34.088009,BEVERLY GLEN BL,AT GREENDALE DR,NB,2014-10-09,,count_total_auto,13782,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123109153,-118.43639,34.088009,BEVERLY GLEN BL,AT GREENDALE DR,SB,2014-10-09,,count_total_auto,12256,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166185,-118.433562,34.003679,CENTINELA AV,AT VENICE BL,NB,2015-05-06,,count_total_man,16234,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166185,-118.433562,34.003679,CENTINELA AV,AT VENICE BL,SB,2015-05-06,,count_total_man,15440,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122978997,-118.436881,34.049737,SANTA MONICA BL,AT WESTWOOD BL,WB,2015-04-09,,count_total_man,24816,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122978997,-118.436881,34.049737,SANTA MONICA BL,AT WESTWOOD BL,EB,2015-04-09,,count_total_man,26708,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122510510,-118.440014,34.036717,SAWTELLE BL,AT TENNESSEE AV,NB,2016-11-29,,count_total_auto,9787,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122510510,-118.440014,34.036717,SAWTELLE BL,AT TENNESSEE AV,SB,2016-11-29,,count_total_auto,9812,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122629759,-118.435067,34.081613,BEVERLY GLEN BL,S/O SUNSET BL,NB,2014-10-02,,count_total_auto,9324,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122629759,-118.435067,34.081613,BEVERLY GLEN BL,S/O SUNSET BL,SB,2014-10-02,,count_total_auto,7979,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166105,-118.452729,33.994067,VENICE BL,AT LINCOLN BL,WB,2015-05-05,,count_total_man,15524,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166105,-118.452729,33.994067,VENICE BL,AT LINCOLN BL,EB,2015-05-05,,count_total_man,15115,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N702386189,-118.459206,34.050845,WILSHIRE BL,E/O SAN VICENTE BL,WB,2015-11-19,,count_total_auto,17934,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N702386189,-118.459206,34.050845,WILSHIRE BL,E/O SAN VICENTE BL,EB,2015-11-19,,count_total_auto,17442,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6878883819,-118.529341,34.049745,TEMESCAL CANYON RD,S/O SUNSET BL,NB,2015-04-20,,count_total_auto,6261,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6878883819,-118.529341,34.049745,TEMESCAL CANYON RD,S/O SUNSET BL,SB,2015-04-20,,count_total_auto,6101,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6031887097,-118.55562,34.038507,SUNSET BL,AT PACIFIC COAST HWY,NB,2015-04-23,,count_total_man,139,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6031887097,-118.55562,34.038507,SUNSET BL,AT PACIFIC COAST HWY,SB,2015-04-23,,count_total_man,10446,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122978997,-118.436881,34.049737,SANTA MONICA BL,AT WESTWOOD BL,WB,2015-04-08,,count_total_man,24793,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122978997,-118.436881,34.049737,SANTA MONICA BL,AT WESTWOOD BL,EB,2015-04-08,,count_total_man,26546,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122762238,-118.439577,34.066648,HILGARD AV,AT MANNING AV,NB,2015-03-25,,count_total_auto,6492,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122762238,-118.439577,34.066648,HILGARD AV,AT MANNING AV,SB,2015-03-25,,count_total_auto,9288,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N739161505,-118.451562,34.056071,SEPULVEDA BL,AT WILSHIRE BL,NB,2015-04-08,,count_total_man,13141,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N739161505,-118.451562,34.056071,SEPULVEDA BL,AT WILSHIRE BL,SB,2015-04-08,,count_total_man,10996,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123426968,-118.463058,34.034619,CENTINELA AV,AT PENNSYLVANIA AV / IOWA AV,NB,2016-06-07,,count_total_man,8169,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123426968,-118.463058,34.034619,CENTINELA AV,AT PENNSYLVANIA AV / IOWA AV,SB,2016-06-07,,count_total_man,7445,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122830850,-118.502554,34.052871,SUNSET BL,AT CAPRI DR,WB,2014-08-19,,count_total_auto,13832,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122830850,-118.502554,34.052871,SUNSET BL,AT CAPRI DR,EB,2014-08-19,,count_total_auto,12332,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122998852,-118.447685,34.03064,PICO BL,AT GRANVILLE  AV,WB,2014-09-24,,count_total_man,11405,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122998852,-118.447685,34.03064,PICO BL,AT GRANVILLE  AV,EB,2014-09-24,,count_total_man,18809,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122979003,-118.435471,34.048185,MISSOURI AV,AT WESTWOOD BL,WB,2014-07-09,,count_total_auto,3027,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122979003,-118.435471,34.048185,MISSOURI AV,AT WESTWOOD BL,EB,2014-07-09,,count_total_auto,1431,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122979003,-118.435471,34.048185,MISSOURI AV,AT WESTWOOD BL,WB,2014-07-09,,count_total_auto,3027,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122979003,-118.435471,34.048185,MISSOURI AV,AT WESTWOOD BL,EB,2014-07-09,,count_total_auto,1431,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122701197,-118.447455,34.045352,SAWTELLE BL,AT IOWA AV,NB,2016-04-25,,count_total_auto,6007,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122701197,-118.447455,34.045352,SAWTELLE BL,AT IOWA AV,SB,2016-04-25,,count_total_auto,5265,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166105,-118.452729,33.994067,LINCOLN BL,AT VENICE BL,NB,2015-04-30,,count_total_man,21359,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166105,-118.452729,33.994067,LINCOLN BL,AT VENICE BL,SB,2015-04-30,,count_total_man,15360,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N1712565627,-118.436632,34.032813,SAWTELLE BL,AT PEARL ST,NB,2016-09-07,,count_total_auto,13586,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N1712565627,-118.436632,34.032813,SAWTELLE BL,AT PEARL ST,SB,2016-09-07,,count_total_auto,16214,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N702386191,-118.460863,34.049455,BARRINGTON AV,AT WILSHIRE BL,NB,2016-06-14,,count_total_auto,8384,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N702386191,-118.460863,34.049455,BARRINGTON AV,AT WILSHIRE BL,SB,2016-06-14,,count_total_auto,11365,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166105,-118.452729,33.994067,LINCOLN BL,AT VENICE BL,NB,2015-05-05,,count_total_man,21305,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N18166105,-118.452729,33.994067,LINCOLN BL,AT VENICE BL,SB,2015-05-05,,count_total_man,17841,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123519212,-118.463329,34.040557,SANTA MONICA BL,AT BUNDY DR,WB,2015-04-23,,count_total_man,15400,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123519212,-118.463329,34.040557,SANTA MONICA BL,AT BUNDY DR,EB,2015-04-23,,count_total_man,13588,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123098132,-118.467655,34.056325,CHENAULT ST,W/O BARRINGTON AV,WB,2015-11-17,,count_total_auto,1202,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123098132,-118.467655,34.056325,CHENAULT ST,W/O BARRINGTON AV,EB,2015-11-17,,count_total_auto,626,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123496367,-118.431509,34.073444,BEVERLY GLEN BL,AT COMSTOCK AV,NB,2014-10-02,,count_total_auto,8696,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123496367,-118.431509,34.073444,BEVERLY GLEN BL,AT COMSTOCK AV,SB,2014-10-02,,count_total_auto,10842,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123109151,-118.435185,34.085149,BEVERLY GLEN BL,AT MAPLETON DR / ST PIERRE RD,NB,2014-10-02,,count_total_auto,8927,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123109151,-118.435185,34.085149,BEVERLY GLEN BL,AT MAPLETON DR / ST PIERRE RD,SB,2014-10-02,,count_total_auto,10623,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6031887097,-118.55562,34.038507,PACIFIC COAST HWY,AT SUNSET BL,WB,2015-04-22,,count_total_man,28849,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6031887097,-118.55562,34.038507,PACIFIC COAST HWY,AT SUNSET BL,EB,2015-04-22,,count_total_man,33518,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123067332,-118.431214,34.004906,VENICE BL,AT GRAND VIEW BL,WB,2016-05-12,,count_total_man,23310,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123067332,-118.431214,34.004906,VENICE BL,AT GRAND VIEW BL,EB,2016-05-12,,count_total_man,22001,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122978997,-118.436881,34.049737,WESTWOOD BL,AT SANTA MONICA BL,NB,2015-04-09,,count_total_man,13604,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122978997,-118.436881,34.049737,WESTWOOD BL,AT SANTA MONICA BL,SB,2015-04-09,,count_total_man,15200,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122979003,-118.435471,34.048185,WESTWOOD BL,AT MISSOURI AV,NB,2014-07-09,,count_total_auto,15166,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122979003,-118.435471,34.048185,WESTWOOD BL,AT MISSOURI AV,SB,2014-07-09,,count_total_auto,16931,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122979003,-118.435471,34.048185,WESTWOOD BL,AT MISSOURI AV,NB,2014-07-09,,count_total_auto,15166,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122979003,-118.435471,34.048185,WESTWOOD BL,AT MISSOURI AV,SB,2014-07-09,,count_total_auto,16931,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123531852,-118.454027,34.04141,BARRINGTON AV,AT IOWA AV,NB,2016-06-14,,count_total_auto,9241,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123531852,-118.454027,34.04141,BARRINGTON AV,AT IOWA AV,SB,2016-06-14,,count_total_auto,9114,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122762231,-118.438953,34.069601,HILGARD AV,AT WESTHOLME AV,NB,2015-03-25,,count_total_auto,5630,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122762231,-118.438953,34.069601,HILGARD AV,AT WESTHOLME AV,SB,2015-03-25,,count_total_auto,6399,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N21300202,-118.444307,34.04766,SEPULVEDA BL,AT SANTA MONICA BL,NB,2015-04-23,,count_total_auto,14166,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N21300202,-118.444307,34.04766,SEPULVEDA BL,AT SANTA MONICA BL,SB,2015-04-23,,count_total_auto,12121,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123129654,-118.556568,34.074161,PALISADES DR,AT EL BOSQUE CT,WB,2015-08-25,,count_total_auto,2027,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123129654,-118.556568,34.074161,PALISADES DR,AT EL BOSQUE CT,EB,2015-08-25,,count_total_auto,2068,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122592440,-118.485599,34.05719,SUNSET BL,AT CLIFFWOOD AV,WB,2014-08-12,,count_total_auto,14473,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122592440,-118.485599,34.05719,SUNSET BL,AT CLIFFWOOD AV,EB,2014-08-12,,count_total_auto,13822,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6031887097,-118.55562,34.038507,PACIFIC COAST HWY,AT SUNSET BL,WB,2015-04-23,,count_total_man,29775,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6031887097,-118.55562,34.038507,PACIFIC COAST HWY,AT SUNSET BL,EB,2015-04-23,,count_total_man,33220,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082232,-118.44433,34.076646,SUNSET BL,AT MARYMOUNT PL,WB,2014-06-24,,count_total_auto,16890,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082232,-118.44433,34.076646,SUNSET BL,AT MARYMOUNT PL,EB,2014-06-24,,count_total_auto,15752,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123067332,-118.431214,34.004906,GRAND VIEW BL,AT VENICE BL,NB,2016-05-12,,count_total_man,4209,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123067332,-118.431214,34.004906,GRAND VIEW BL,AT VENICE BL,SB,2016-05-12,,count_total_man,4771,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6031887097,-118.55562,34.038507,SUNSET BL,AT PACIFIC COAST HWY,NB,2015-04-22,,count_total_man,108,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6031887097,-118.55562,34.038507,SUNSET BL,AT PACIFIC COAST HWY,SB,2015-04-22,,count_total_man,10213,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6585208323,-118.535754,34.035816,TEMESCAL CANYON RD,N/O PACIFIC COAST HWY,NB,2015-04-20,,count_total_auto,7862,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N6585208323,-118.535754,34.035816,TEMESCAL CANYON RD,N/O PACIFIC COAST HWY,SB,2015-04-20,,count_total_auto,8281,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122563594,-118.489702,34.007978,MAIN ST,AT PICO BL,NB,2014-10-16,,count_total_auto,10586,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122563594,-118.489702,34.007978,MAIN ST,AT PICO BL,SB,2014-10-16,,count_total_auto,6710,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082396,-118.491429,34.056744,SUNSET BL,AT BURLINGAME AV,WB,2014-08-12,,count_total_auto,13632,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082396,-118.491429,34.056744,SUNSET BL,AT BURLINGAME AV,EB,2014-08-12,,count_total_auto,13920,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082743,-118.544434,34.043627,SUNSET BL,AT ARNO WAY,WB,2014-09-03,,count_total_auto,8285,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082743,-118.544434,34.043627,SUNSET BL,AT ARNO WAY,EB,2014-09-03,,count_total_auto,6542,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122762256,-118.43871,34.076417,HILGARD AV,AT COMSTOCK AV,NB,2015-03-25,,count_total_auto,5285,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122762256,-118.43871,34.076417,HILGARD AV,AT COMSTOCK AV,SB,2015-03-25,,count_total_auto,6089,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,NATIONAL BL,W/O FEDERAL AV,WB,2016-05-26,,count_total_auto,10084,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,NATIONAL BL,W/O FEDERAL AV,EB,2016-05-26,,count_total_auto,12952,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123129717,-118.564252,34.074031,PALISADES DR,AT PALISADES CIRCLE (NORTH INTER),NB,2015-08-11,,count_total_auto,4110,veh per count period (duration not stated),ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123129717,-118.564252,34.074031,PALISADES DR,AT PALISADES CIRCLE (NORTH INTER),SB,2015-08-11,,count_total_auto,3890,veh per count period (duration not stated),ambiguous_location,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123519212,-118.463329,34.040557,BUNDY DR,AT SANTA MONICA BL,NB,2015-04-22,,count_total_man,14295,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123519212,-118.463329,34.040557,BUNDY DR,AT SANTA MONICA BL,SB,2015-04-22,,count_total_man,13442,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,BARRINGTON AV,AT SUNSET BL,NB,2016-04-25,,count_total_auto,7368,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122446826,-118.470204,34.065266,BARRINGTON AV,AT SUNSET BL,SB,2016-04-25,,count_total_auto,3372,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122886519,-118.437892,34.040211,SEPULVEDA BL,AT OLYMPIC BL,NB,2015-04-23,,count_total_auto,14110,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122886519,-118.437892,34.040211,SEPULVEDA BL,AT OLYMPIC BL,SB,2015-04-23,,count_total_auto,10936,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123109165,-118.445255,34.101763,BEVERLY GLEN BL,AT CORFU LN,NB,2014-10-09,,count_total_auto,10632,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123109165,-118.445255,34.101763,BEVERLY GLEN BL,AT CORFU LN,SB,2014-10-09,,count_total_auto,10436,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,FEDERAL AV,AT NATIONAL BL,NB,2016-06-07,,count_total_man,726,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,FEDERAL AV,AT NATIONAL BL,SB,2016-06-07,,count_total_man,848,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123519212,-118.463329,34.040557,SANTA MONICA BL,AT BUNDY DR,WB,2015-04-22,,count_total_man,14798,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123519212,-118.463329,34.040557,SANTA MONICA BL,AT BUNDY DR,EB,2015-04-22,,count_total_man,13762,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,FEDERAL AV,S/O NATIONAL BL,NB,2016-05-25,,count_total_auto,588,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,FEDERAL AV,S/O NATIONAL BL,SB,2016-05-25,,count_total_auto,1035,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,FEDERAL AV,N/O NATIONAL BL,NB,2016-05-25,,count_total_auto,601,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,FEDERAL AV,N/O NATIONAL BL,SB,2016-05-25,,count_total_auto,476,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,NATIONAL BL,AT FEDERAL AV,WB,2016-06-07,,count_total_man,9760,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N60957875,-118.436642,34.023696,NATIONAL BL,AT FEDERAL AV,EB,2016-06-07,,count_total_man,12500,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122603065,-118.432904,34.038033,PICO BL,AE/O MILITARY AV,WB,2016-05-25,,count_total_auto,18938,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122603065,-118.432904,34.038033,PICO BL,AE/O MILITARY AV,EB,2016-05-25,,count_total_auto,19612,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123001145,-118.551279,34.072875,PALISADES DR,AT PIEDRA MORADA DR,WB,2015-08-25,,count_total_auto,765,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123001145,-118.551279,34.072875,PALISADES DR,AT PIEDRA MORADA DR,EB,2015-08-25,,count_total_auto,1340,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N1712565627,-118.436632,34.032813,SAWTELLE BL,AT PEARL ST,NB,2016-09-08,,count_total_auto,13713,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N1712565627,-118.436632,34.032813,SAWTELLE BL,AT PEARL ST,SB,2016-09-08,,count_total_auto,16642,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122971373,-118.431898,34.05032,OVERLAND AV,AT MISSOURI AV,NB,2015-09-09,,count_total_auto,4180,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122971373,-118.431898,34.05032,OVERLAND AV,AT MISSOURI AV,SB,2015-09-09,,count_total_auto,5184,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122510510,-118.440014,34.036717,SAWTELLE BL,AT TENNESSEE AV,NB,2016-11-28,,count_total_auto,9550,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122510510,-118.440014,34.036717,SAWTELLE BL,AT TENNESSEE AV,SB,2016-11-28,,count_total_auto,9239,veh per count period (duration not stated),sum_mismatch,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082829,-118.554639,34.039562,SUNSET BL,AT CASTELLAMMARE DR,WB,2014-09-03,,count_total_auto,13803,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123082829,-118.554639,34.039562,SUNSET BL,AT CASTELLAMMARE DR,EB,2014-09-03,,count_total_auto,8861,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122818787,-118.481086,34.001993,HILL ST,N/O 3rd ST,NB,2016-02-09,,count_total_auto,10814,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122818787,-118.481086,34.001993,HILL ST,N/O 3rd ST,SB,2016-02-09,,count_total_auto,13438,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122701205,-118.443706,34.041011,SAWTELLE BL,AT LA GRANGE AV,NB,2016-04-25,,count_total_auto,5977,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122701205,-118.443706,34.041011,SAWTELLE BL,AT LA GRANGE AV,SB,2016-04-25,,count_total_auto,5850,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122998852,-118.447685,34.03064,GRANVILLE AV,AT PICO BL,NB,2014-09-24,,count_total_man,543,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N122998852,-118.447685,34.03064,GRANVILLE AV,AT PICO BL,SB,2014-09-24,,count_total_man,409,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123519212,-118.463329,34.040557,BUNDY DR,AT SANTA MONICA BL,NB,2015-04-23,,count_total_man,14283,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N123519212,-118.463329,34.040557,BUNDY DR,AT SANTA MONICA BL,SB,2015-04-23,,count_total_man,13433,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N15857088,-118.442641,34.01558,CENTINELA AV,S/O STANWOOD DR,NB,2014-11-06,,count_total_auto,19804,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM
+LADOT-N15857088,-118.442641,34.01558,CENTINELA AV,S/O STANWOOD DR,SB,2014-11-06,,count_total_auto,22631,veh per count period (duration not stated),ok,ladot_summary_2020,A-CNT-COORD-OSM

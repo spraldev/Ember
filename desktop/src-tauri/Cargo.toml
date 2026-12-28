@@ -1,0 +1,55 @@
+[package]
+name = "ember"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+license = "MIT OR Apache-2.0"
+publish = false
+description = "Desktop scenario studio for the Ember engine"
+
+# Its own workspace: the engine's root manifest and lock file are part of the fingerprint that
+# frozen experiments are checked against, so the app must not touch them.
+[workspace]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[build-dependencies]
+tauri-build = { version = "2.8", features = [] }
+
+[dependencies]
+lco-bounds = { path = "../../crates/bounds" }
+lco-core = { path = "../../crates/core" }
+lco-engine = { path = "../../crates/engine" }
+lco-hazard = { path = "../../crates/hazard" }
+lco-ingest = { path = "../../crates/ingest" }
+lco-sim = { path = "../../crates/sim" }
+lco-traffic = { path = "../../crates/traffic" }
+tauri = { version = "2.13", features = [] }
+tauri-plugin-dialog = "2.9"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.151"
+toml = "0.9.8"
+chrono = { version = "0.4.45", default-features = false, features = ["std", "clock"] }
+flate2 = "1.1"
+png = "0.18"
+ureq = "3"
+chrono-tz = { version = "0.10.4", default-features = false, features = ["std"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = { version = "0.6.5", default-features = false, features = ["std"] }
+objc2-foundation = { version = "0.3.2", default-features = false, features = ["std", "NSObject", "NSProcessInfo", "NSString"] }
+
+[dev-dependencies]
+tempfile = "3.27"
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+overflow-checks = true
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2

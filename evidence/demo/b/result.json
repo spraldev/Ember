@@ -1,0 +1,823 @@
+{
+  "kind": "conflicts",
+  "value": {
+    "subsets": [
+      {
+        "facilities": [
+          "site-A"
+        ],
+        "persons_requested": 4,
+        "persons_served": 4,
+        "requests": 4,
+        "requests_served": 4,
+        "answer": {
+          "kind": "feasible"
+        },
+        "proof": "bound_met"
+      },
+      {
+        "facilities": [
+          "site-B"
+        ],
+        "persons_requested": 4,
+        "persons_served": 4,
+        "requests": 4,
+        "requests_served": 4,
+        "answer": {
+          "kind": "feasible"
+        },
+        "proof": "bound_met"
+      },
+      {
+        "facilities": [
+          "site-C"
+        ],
+        "persons_requested": 4,
+        "persons_served": 4,
+        "requests": 4,
+        "requests_served": 4,
+        "answer": {
+          "kind": "feasible"
+        },
+        "proof": "bound_met"
+      },
+      {
+        "facilities": [
+          "site-A",
+          "site-B"
+        ],
+        "persons_requested": 8,
+        "persons_served": 8,
+        "requests": 8,
+        "requests_served": 8,
+        "answer": {
+          "kind": "feasible"
+        },
+        "proof": "bound_met"
+      },
+      {
+        "facilities": [
+          "site-A",
+          "site-C"
+        ],
+        "persons_requested": 8,
+        "persons_served": 8,
+        "requests": 8,
+        "requests_served": 8,
+        "answer": {
+          "kind": "feasible"
+        },
+        "proof": "bound_met"
+      },
+      {
+        "facilities": [
+          "site-B",
+          "site-C"
+        ],
+        "persons_requested": 8,
+        "persons_served": 8,
+        "requests": 8,
+        "requests_served": 8,
+        "answer": {
+          "kind": "feasible"
+        },
+        "proof": "bound_met"
+      },
+      {
+        "facilities": [
+          "site-A",
+          "site-B",
+          "site-C"
+        ],
+        "persons_requested": 12,
+        "persons_served": 8,
+        "requests": 12,
+        "requests_served": 8,
+        "answer": {
+          "kind": "infeasible",
+          "best": 8,
+          "at_most": 8,
+          "required": 12,
+          "scope": "given travel times; one driver per vehicle for the horizon; one destination per trip; all requests, vehicles and drivers in the instance"
+        },
+        "proof": "bound_met"
+      }
+    ],
+    "conflict": {
+      "facilities": [
+        "site-A",
+        "site-B",
+        "site-C"
+      ],
+      "request_ids": [
+        "req-A1",
+        "req-A2",
+        "req-A3",
+        "req-A4",
+        "req-B1",
+        "req-B2",
+        "req-B3",
+        "req-B4",
+        "req-C1",
+        "req-C2",
+        "req-C3",
+        "req-C4"
+      ],
+      "unresolved_ids": [
+        "req-C1",
+        "req-C2",
+        "req-C3",
+        "req-C4"
+      ],
+      "shared_providers": [
+        "valley-access"
+      ],
+      "interval_s": [
+        0,
+        900
+      ],
+      "requested": 12,
+      "available": 8,
+      "at_most": 8,
+      "primary_cause": "fleet",
+      "undecided_causes": [],
+      "repairs": [
+        {
+          "cause": "destination",
+          "description": "remove destination place limits",
+          "added": 0,
+          "like": null,
+          "persons_served": 8,
+          "at_most": 8,
+          "resolves": false,
+          "proven": true,
+          "least": true,
+          "schedule": null
+        },
+        {
+          "cause": "driver",
+          "description": "add 4 qualified drivers, no vehicles",
+          "added": 4,
+          "like": null,
+          "persons_served": 8,
+          "at_most": 8,
+          "resolves": false,
+          "proven": true,
+          "least": false,
+          "schedule": null
+        },
+        {
+          "cause": "fleet",
+          "description": "add 2 staffed vehicles like van-1",
+          "added": 2,
+          "like": "van-1",
+          "persons_served": 12,
+          "at_most": 12,
+          "resolves": true,
+          "proven": true,
+          "least": true,
+          "schedule": {
+            "trips": [
+              {
+                "vehicle": "van-1",
+                "crew": "driver-1",
+                "layout": 0,
+                "depart_s": 0,
+                "stops": [
+                  {
+                    "kind": "pickup",
+                    "site": "site-A",
+                    "destination": null,
+                    "requests": [
+                      "req-A1",
+                      "req-A2"
+                    ],
+                    "arrive_s": 240,
+                    "start_s": 240,
+                    "end_s": 360
+                  },
+                  {
+                    "kind": "dropoff",
+                    "site": "refuge",
+                    "destination": "refuge",
+                    "requests": [
+                      "req-A1",
+                      "req-A2"
+                    ],
+                    "arrive_s": 600,
+                    "start_s": 600,
+                    "end_s": 720
+                  }
+                ]
+              },
+              {
+                "vehicle": "van-1+1",
+                "crew": "driver-1+1",
+                "layout": 0,
+                "depart_s": 0,
+                "stops": [
+                  {
+                    "kind": "pickup",
+                    "site": "site-C",
+                    "destination": null,
+                    "requests": [
+                      "req-C1",
+                      "req-C2"
+                    ],
+                    "arrive_s": 240,
+                    "start_s": 240,
+                    "end_s": 360
+                  },
+                  {
+                    "kind": "dropoff",
+                    "site": "refuge",
+                    "destination": "refuge",
+                    "requests": [
+                      "req-C1",
+                      "req-C2"
+                    ],
+                    "arrive_s": 600,
+                    "start_s": 600,
+                    "end_s": 720
+                  }
+                ]
+              },
+              {
+                "vehicle": "van-1+2",
+                "crew": "driver-1+2",
+                "layout": 0,
+                "depart_s": 0,
+                "stops": [
+                  {
+                    "kind": "pickup",
+                    "site": "site-C",
+                    "destination": null,
+                    "requests": [
+                      "req-C3",
+                      "req-C4"
+                    ],
+                    "arrive_s": 240,
+                    "start_s": 240,
+                    "end_s": 360
+                  },
+                  {
+                    "kind": "dropoff",
+                    "site": "refuge",
+                    "destination": "refuge",
+                    "requests": [
+                      "req-C3",
+                      "req-C4"
+                    ],
+                    "arrive_s": 600,
+                    "start_s": 600,
+                    "end_s": 720
+                  }
+                ]
+              },
+              {
+                "vehicle": "van-2",
+                "crew": "driver-2",
+                "layout": 0,
+                "depart_s": 0,
+                "stops": [
+                  {
+                    "kind": "pickup",
+                    "site": "site-A",
+                    "destination": null,
+                    "requests": [
+                      "req-A3",
+                      "req-A4"
+                    ],
+                    "arrive_s": 240,
+                    "start_s": 240,
+                    "end_s": 360
+                  },
+                  {
+                    "kind": "dropoff",
+                    "site": "refuge",
+                    "destination": "refuge",
+                    "requests": [
+                      "req-A3",
+                      "req-A4"
+                    ],
+                    "arrive_s": 600,
+                    "start_s": 600,
+                    "end_s": 720
+                  }
+                ]
+              },
+              {
+                "vehicle": "van-3",
+                "crew": "driver-3",
+                "layout": 0,
+                "depart_s": 0,
+                "stops": [
+                  {
+                    "kind": "pickup",
+                    "site": "site-B",
+                    "destination": null,
+                    "requests": [
+                      "req-B1",
+                      "req-B2"
+                    ],
+                    "arrive_s": 240,
+                    "start_s": 240,
+                    "end_s": 360
+                  },
+                  {
+                    "kind": "dropoff",
+                    "site": "refuge",
+                    "destination": "refuge",
+                    "requests": [
+                      "req-B1",
+                      "req-B2"
+                    ],
+                    "arrive_s": 600,
+                    "start_s": 600,
+                    "end_s": 720
+                  }
+                ]
+              },
+              {
+                "vehicle": "van-4",
+                "crew": "driver-4",
+                "layout": 0,
+                "depart_s": 0,
+                "stops": [
+                  {
+                    "kind": "pickup",
+                    "site": "site-B",
+                    "destination": null,
+                    "requests": [
+                      "req-B3",
+                      "req-B4"
+                    ],
+                    "arrive_s": 240,
+                    "start_s": 240,
+                    "end_s": 360
+                  },
+                  {
+                    "kind": "dropoff",
+                    "site": "refuge",
+                    "destination": "refuge",
+                    "requests": [
+                      "req-B3",
+                      "req-B4"
+                    ],
+                    "arrive_s": 600,
+                    "start_s": 600,
+                    "end_s": 720
+                  }
+                ]
+              }
+            ],
+            "served": [
+              "req-A1",
+              "req-A2",
+              "req-A3",
+              "req-A4",
+              "req-B1",
+              "req-B2",
+              "req-B3",
+              "req-B4",
+              "req-C1",
+              "req-C2",
+              "req-C3",
+              "req-C4"
+            ],
+            "unserved": [],
+            "persons_served": 12,
+            "persons_total": 12
+          }
+        }
+      ],
+      "deletion_minimal": true,
+      "minimality_unknown": [],
+      "globally_smallest": true,
+      "counting": {
+        "staffed_vehicles": 4,
+        "places_per_trip": 2,
+        "first_completion_s": 720,
+        "cycle_s": 720,
+        "deadline_s": 900,
+        "trips_per_vehicle": 1,
+        "upper_bound": 8
+      }
+    },
+    "joint_schedule": {
+      "trips": [
+        {
+          "vehicle": "van-1",
+          "crew": "driver-1",
+          "layout": 0,
+          "depart_s": 0,
+          "stops": [
+            {
+              "kind": "pickup",
+              "site": "site-A",
+              "destination": null,
+              "requests": [
+                "req-A1",
+                "req-A2"
+              ],
+              "arrive_s": 240,
+              "start_s": 240,
+              "end_s": 360
+            },
+            {
+              "kind": "dropoff",
+              "site": "refuge",
+              "destination": "refuge",
+              "requests": [
+                "req-A1",
+                "req-A2"
+              ],
+              "arrive_s": 600,
+              "start_s": 600,
+              "end_s": 720
+            }
+          ]
+        },
+        {
+          "vehicle": "van-2",
+          "crew": "driver-2",
+          "layout": 0,
+          "depart_s": 0,
+          "stops": [
+            {
+              "kind": "pickup",
+              "site": "site-A",
+              "destination": null,
+              "requests": [
+                "req-A3",
+                "req-A4"
+              ],
+              "arrive_s": 240,
+              "start_s": 240,
+              "end_s": 360
+            },
+            {
+              "kind": "dropoff",
+              "site": "refuge",
+              "destination": "refuge",
+              "requests": [
+                "req-A3",
+                "req-A4"
+              ],
+              "arrive_s": 600,
+              "start_s": 600,
+              "end_s": 720
+            }
+          ]
+        },
+        {
+          "vehicle": "van-3",
+          "crew": "driver-3",
+          "layout": 0,
+          "depart_s": 0,
+          "stops": [
+            {
+              "kind": "pickup",
+              "site": "site-B",
+              "destination": null,
+              "requests": [
+                "req-B1",
+                "req-B2"
+              ],
+              "arrive_s": 240,
+              "start_s": 240,
+              "end_s": 360
+            },
+            {
+              "kind": "dropoff",
+              "site": "refuge",
+              "destination": "refuge",
+              "requests": [
+                "req-B1",
+                "req-B2"
+              ],
+              "arrive_s": 600,
+              "start_s": 600,
+              "end_s": 720
+            }
+          ]
+        },
+        {
+          "vehicle": "van-4",
+          "crew": "driver-4",
+          "layout": 0,
+          "depart_s": 0,
+          "stops": [
+            {
+              "kind": "pickup",
+              "site": "site-B",
+              "destination": null,
+              "requests": [
+                "req-B3",
+                "req-B4"
+              ],
+              "arrive_s": 240,
+              "start_s": 240,
+              "end_s": 360
+            },
+            {
+              "kind": "dropoff",
+              "site": "refuge",
+              "destination": "refuge",
+              "requests": [
+                "req-B3",
+                "req-B4"
+              ],
+              "arrive_s": 600,
+              "start_s": 600,
+              "end_s": 720
+            }
+          ]
+        }
+      ],
+      "served": [
+        "req-A1",
+        "req-A2",
+        "req-A3",
+        "req-A4",
+        "req-B1",
+        "req-B2",
+        "req-B3",
+        "req-B4"
+      ],
+      "unserved": [
+        "req-C1",
+        "req-C2",
+        "req-C3",
+        "req-C4"
+      ],
+      "persons_served": 8,
+      "persons_total": 12
+    },
+    "joint_answer": {
+      "kind": "infeasible",
+      "best": 8,
+      "at_most": 8,
+      "required": 12,
+      "scope": "given travel times; one driver per vehicle for the horizon; one destination per trip; all requests, vehicles and drivers in the instance"
+    },
+    "joint_proof": "bound_met",
+    "infeasible_alone": [],
+    "unknown_alone": [],
+    "repairs": [
+      {
+        "cause": "destination",
+        "description": "remove destination place limits",
+        "added": 0,
+        "like": null,
+        "persons_served": 8,
+        "at_most": 8,
+        "resolves": false,
+        "proven": true,
+        "least": true,
+        "schedule": null
+      },
+      {
+        "cause": "driver",
+        "description": "add 4 qualified drivers, no vehicles",
+        "added": 4,
+        "like": null,
+        "persons_served": 8,
+        "at_most": 8,
+        "resolves": false,
+        "proven": true,
+        "least": false,
+        "schedule": null
+      },
+      {
+        "cause": "fleet",
+        "description": "add 2 staffed vehicles like van-1",
+        "added": 2,
+        "like": "van-1",
+        "persons_served": 12,
+        "at_most": 12,
+        "resolves": true,
+        "proven": true,
+        "least": true,
+        "schedule": {
+          "trips": [
+            {
+              "vehicle": "van-1",
+              "crew": "driver-1",
+              "layout": 0,
+              "depart_s": 0,
+              "stops": [
+                {
+                  "kind": "pickup",
+                  "site": "site-A",
+                  "destination": null,
+                  "requests": [
+                    "req-A1",
+                    "req-A2"
+                  ],
+                  "arrive_s": 240,
+                  "start_s": 240,
+                  "end_s": 360
+                },
+                {
+                  "kind": "dropoff",
+                  "site": "refuge",
+                  "destination": "refuge",
+                  "requests": [
+                    "req-A1",
+                    "req-A2"
+                  ],
+                  "arrive_s": 600,
+                  "start_s": 600,
+                  "end_s": 720
+                }
+              ]
+            },
+            {
+              "vehicle": "van-1+1",
+              "crew": "driver-1+1",
+              "layout": 0,
+              "depart_s": 0,
+              "stops": [
+                {
+                  "kind": "pickup",
+                  "site": "site-C",
+                  "destination": null,
+                  "requests": [
+                    "req-C1",
+                    "req-C2"
+                  ],
+                  "arrive_s": 240,
+                  "start_s": 240,
+                  "end_s": 360
+                },
+                {
+                  "kind": "dropoff",
+                  "site": "refuge",
+                  "destination": "refuge",
+                  "requests": [
+                    "req-C1",
+                    "req-C2"
+                  ],
+                  "arrive_s": 600,
+                  "start_s": 600,
+                  "end_s": 720
+                }
+              ]
+            },
+            {
+              "vehicle": "van-1+2",
+              "crew": "driver-1+2",
+              "layout": 0,
+              "depart_s": 0,
+              "stops": [
+                {
+                  "kind": "pickup",
+                  "site": "site-C",
+                  "destination": null,
+                  "requests": [
+                    "req-C3",
+                    "req-C4"
+                  ],
+                  "arrive_s": 240,
+                  "start_s": 240,
+                  "end_s": 360
+                },
+                {
+                  "kind": "dropoff",
+                  "site": "refuge",
+                  "destination": "refuge",
+                  "requests": [
+                    "req-C3",
+                    "req-C4"
+                  ],
+                  "arrive_s": 600,
+                  "start_s": 600,
+                  "end_s": 720
+                }
+              ]
+            },
+            {
+              "vehicle": "van-2",
+              "crew": "driver-2",
+              "layout": 0,
+              "depart_s": 0,
+              "stops": [
+                {
+                  "kind": "pickup",
+                  "site": "site-A",
+                  "destination": null,
+                  "requests": [
+                    "req-A3",
+                    "req-A4"
+                  ],
+                  "arrive_s": 240,
+                  "start_s": 240,
+                  "end_s": 360
+                },
+                {
+                  "kind": "dropoff",
+                  "site": "refuge",
+                  "destination": "refuge",
+                  "requests": [
+                    "req-A3",
+                    "req-A4"
+                  ],
+                  "arrive_s": 600,
+                  "start_s": 600,
+                  "end_s": 720
+                }
+              ]
+            },
+            {
+              "vehicle": "van-3",
+              "crew": "driver-3",
+              "layout": 0,
+              "depart_s": 0,
+              "stops": [
+                {
+                  "kind": "pickup",
+                  "site": "site-B",
+                  "destination": null,
+                  "requests": [
+                    "req-B1",
+                    "req-B2"
+                  ],
+                  "arrive_s": 240,
+                  "start_s": 240,
+                  "end_s": 360
+                },
+                {
+                  "kind": "dropoff",
+                  "site": "refuge",
+                  "destination": "refuge",
+                  "requests": [
+                    "req-B1",
+                    "req-B2"
+                  ],
+                  "arrive_s": 600,
+                  "start_s": 600,
+                  "end_s": 720
+                }
+              ]
+            },
+            {
+              "vehicle": "van-4",
+              "crew": "driver-4",
+              "layout": 0,
+              "depart_s": 0,
+              "stops": [
+                {
+                  "kind": "pickup",
+                  "site": "site-B",
+                  "destination": null,
+                  "requests": [
+                    "req-B3",
+                    "req-B4"
+                  ],
+                  "arrive_s": 240,
+                  "start_s": 240,
+                  "end_s": 360
+                },
+                {
+                  "kind": "dropoff",
+                  "site": "refuge",
+                  "destination": "refuge",
+                  "requests": [
+                    "req-B3",
+                    "req-B4"
+                  ],
+                  "arrive_s": 600,
+                  "start_s": 600,
+                  "end_s": 720
+                }
+              ]
+            }
+          ],
+          "served": [
+            "req-A1",
+            "req-A2",
+            "req-A3",
+            "req-A4",
+            "req-B1",
+            "req-B2",
+            "req-B3",
+            "req-B4",
+            "req-C1",
+            "req-C2",
+            "req-C3",
+            "req-C4"
+          ],
+          "unserved": [],
+          "persons_served": 12,
+          "persons_total": 12
+        }
+      }
+    ],
+    "smallest_repair": 2,
+    "same_travel": true,
+    "nodes": 644,
+    "exhausted": false,
+    "replays": []
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "request": {
+    "directory": "exports/mock-town-11",
+    "run": "run-mock-4"
+  },
+  "response": {
+    "directory": "exports/mock-town-11",
+    "files": [
+      {
+        "bytes": 10196,
+        "path": "detectors.csv",
+        "sha256": "e98428a825ff9902d0890399fdb0b615f49e59d8ca4a334955f46d06ea438cea"
+      },
+      {
+        "bytes": 19912,
+        "path": "events.jsonl.zst",
+        "sha256": "1c631f1953c9f14a3796d35ec0098744e2bfa4f238664135e880c636c746d833"
+      },
+      {
+        "bytes": 503,
+        "path": "manifest.json",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "bytes": 1041,
+        "path": "metrics.csv",
+        "sha256": "f85671bab4ad1c3738d8af1216b8839a97a84ab59a782283b74e84e98510b222"
+      },
+      {
+        "bytes": 53367,
+        "path": "persons.csv",
+        "sha256": "1f112ec1229a604ff3ec4b082d660de7793a7a20ddb365f9b6f49c91e3077d9d"
+      },
+      {
+        "bytes": 0,
+        "path": "queue_profiles.csv",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 185,
+        "path": "reconciliation.csv",
+        "sha256": "cf04148c8015a30b2feb97cb676fd2226af2932441f83f8065cc76b371e0b007"
+      },
+      {
+        "bytes": 1034,
+        "path": "report.md",
+        "sha256": "6a3f6a911571fc0390244caccd4fe100adb9bc01fa81d6a524ba724d49057f48"
+      },
+      {
+        "bytes": 840,
+        "path": "requests.csv",
+        "sha256": "2119f52b093d86ede0ae1a02a83591421962b348b16ae9f0d4c0d8da337f68f4"
+      },
+      {
+        "bytes": 127267,
+        "path": "scenario.toml",
+        "sha256": "21f71a43cc3c46fde6a769207693ba9eaa71b5053185d7f1a662bd4fee61af3c"
+      },
+      {
+        "bytes": 1912,
+        "path": "summary.json",
+        "sha256": "b615b3d43f25d65ab5fc26f52e61a1aef60867630a24792fc7519400acf2c999"
+      },
+      {
+        "bytes": 1928,
+        "path": "trips.json",
+        "sha256": "5fcff9bd62c241fe49ea87a0fdc35bf9e7a35698ed701354659e6e5a1ed576fd"
+      },
+      {
+        "bytes": 139,
+        "path": "unresolved.csv",
+        "sha256": "b7b8e428cbdac20d771d39f1a5b497a087a0a98ffae90f0c004ba6e9a5daec19"
+      }
+    ]
+  }
+}

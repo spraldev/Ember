@@ -1,0 +1,120 @@
+/* the workspace with its side panel and map and the bar below */
+main.map{--side:clamp(304px,22vw,352px);display:grid;grid-template:minmax(0,1fr) 54px/var(--side) minmax(0,1fr);height:calc(100dvh - var(--head));min-height:0;overflow:hidden}
+.side{grid-row:1/3;display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--line);background:var(--panel)}
+.sidebody{flex:1;min-height:0;padding:14px 18px;overflow:hidden auto;overscroll-behavior:contain;scrollbar-width:thin}
+.sidefoot{flex:none;padding:12px 18px;border-top:1px solid var(--line)}
+.sidefoot .dark{width:100%;min-height:38px}
+.sidehead{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.sidehead h1{font-size:20px}
+.sidehead .soft{min-height:28px;padding:0 10px;font-size:12px}
+.scenario{margin-top:12px}
+.scenario>span{display:block;margin-bottom:4px;font-size:12px;color:var(--soft)}
+.areas{margin-top:0}
+.scenario>span small{float:right;font-size:12px}
+.areas select{font-size:15px;font-weight:600}
+.heard{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.scenario select{width:100%;font-weight:500;text-overflow:ellipsis}
+.side section{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.side h2{display:flex;align-items:center;justify-content:space-between;min-height:20px;margin-bottom:4px;font-size:13px}
+.side h2 .quiet{margin:-4px -6px -4px 0}
+.field{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:34px;font-size:13.5px}
+.field>span:first-child{color:var(--soft)}
+.field small{display:block;font-size:11.5px;line-height:1.2}
+.field output{font-weight:500;text-align:right;white-space:nowrap}
+#stats .field{gap:6px;font-size:13px}
+.field .soft{min-height:28px;padding:0 10px;font-size:12.5px}
+.field select,.field input:not([type=checkbox]){height:28px;font-size:13px}
+.field select{max-width:176px;text-overflow:ellipsis}
+.num{position:relative;display:inline-flex;align-items:center}
+.num input[type=number]{width:92px;padding-right:10px;-moz-appearance:textfield}
+.num i{position:absolute;right:9px;font-style:normal;font-size:12px;color:var(--soft);pointer-events:none}
+.num:has(i) input[type=number]{padding-right:38px}
+.with{display:inline-flex;align-items:center;gap:7px}
+#needle{display:grid;color:var(--red);transition:transform .2s}
+#additional{margin-top:14px;border-top:1px solid var(--line)}
+#additional summary{display:flex;align-items:center;justify-content:space-between;padding:11px 0;font-size:13px;font-weight:600;list-style:none}
+#additional summary::-webkit-details-marker{display:none}
+#additional summary .ico{color:var(--soft);transition:transform .18s}
+#additional[open] summary .ico{transform:rotate(180deg)}
+#notes:empty{display:none}
+
+.headline{display:flex;align-items:baseline;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.headline span{color:var(--soft)}
+.headline strong{font-size:22px;letter-spacing:-.4px}
+.stack{display:flex;height:8px;margin:8px 0;border-radius:4px;overflow:hidden;background:#e3e2db}
+.stack i{display:block;height:100%}
+.side .field .dot{margin-right:9px}
+#stats .field{min-height:30px}
+.pairbtn{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.pairbtn .soft{font-size:12.5px}
+.closed{display:inline-block;width:18px;margin-right:9px;border-top:3px dotted #8f1d10;vertical-align:3px}
+.contour:before{content:'';display:inline-block;width:18px;margin-right:9px;border-top:2px dashed #a12717;vertical-align:3px}
+.legend .key{margin-left:6px;margin-right:15px}.legend .dot{margin-left:5px;margin-right:14px}
+.outcomes td,.outcomes th{padding:6px 6px 6px 0}
+.outcomes td{font-size:12.5px}.outcomes td+td{white-space:nowrap}
+
+#viewport{position:relative;min-width:0;min-height:0;overflow:hidden;background:#efece3}
+#world{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab}
+#world:active{cursor:grabbing}
+#world:focus-visible{outline-offset:-3px}
+#world>*{position:absolute;pointer-events:none;user-select:none}
+#base,#cars{left:0;top:0;transform-origin:0 0}
+#marks{inset:0}
+.pin{position:absolute;display:flex;align-items:center;gap:5px;padding:4px 8px;border-radius:6px;background:var(--ink);color:#fff;font-size:12px;font-weight:500;line-height:1.3;white-space:nowrap;transform:translate(-50%,-50%);pointer-events:auto}
+.pin:hover{background:var(--red)}
+.pin small{color:inherit;opacity:.8}
+#marks .pin{left:calc((var(--px) - var(--x))*var(--s)*1px);top:calc((var(--py) - var(--y))*var(--s)*1px)}
+#marks .above{margin-top:-25px}
+#marks .way{padding:3px 7px;background:#fffdf7;color:#33312b;font-size:11.5px;box-shadow:0 0 0 1px #20211f2e}
+#marks .way:hover,#marks .shut{background:var(--red);color:#fff}
+#marks .side0{transform:translate(-50%,3px)}#marks .side1{transform:translate(calc(-100% - 3px),-50%)}#marks .side3{transform:translate(3px,-50%)}
+#marks .site{justify-content:center;width:22px;height:22px;padding:0;border-radius:50%;box-shadow:0 0 0 2px #fffdf7}
+#marks .shelter{background:var(--green)}
+#marks .site:hover{background:var(--red)}
+#marks .household{background:#fffdf7;color:var(--ink);box-shadow:0 0 0 1px #20211f59}
+.mapbar,.maptools,.layers,.hint{position:absolute;border:1px solid var(--line);border-radius:9px;background:var(--panel);box-shadow:0 1px 4px #20211f1f}
+.mapbar{left:14px;top:14px;display:flex;padding:3px}
+.mapbar button{display:flex;align-items:center;gap:7px;height:32px;padding:0 11px;border-radius:6px;font-size:13px;font-weight:500}
+.mapbar button:hover,.maptools button:hover{background:var(--fill)}
+.mapbar .on,.maptools .on{background:var(--ink);color:#fff}
+.maptools{right:14px;top:14px;display:grid;padding:3px}
+.maptools button{display:grid;place-items:center;width:32px;height:32px;border-radius:6px}
+.layers{right:62px;top:14px;width:214px;padding:12px 14px}
+.layers h3{margin-bottom:6px}
+.layers label{display:flex;align-items:center;gap:9px;min-height:28px;font-size:13px;cursor:pointer}
+.hint{left:14px;top:62px;display:flex;align-items:center;gap:12px;padding:8px 12px;font-size:13px}
+.hint button{font-weight:600;color:var(--red-dark)}
+.mapfoot{position:absolute;right:14px;bottom:8px;display:flex;align-items:flex-end;gap:12px;font-size:11px;color:#45443d;pointer-events:none}
+.mapfoot>*{padding:1px 5px;border-radius:3px;background:#fffdf7d9}
+#scalebar{border-bottom:2px solid #45443d;border-radius:0;text-align:center;white-space:nowrap}
+
+.dock{display:flex;align-items:center;min-width:0;padding:0 18px;border-top:1px solid var(--line);background:var(--panel)}
+.strip{gap:clamp(18px,3vw,56px)}
+.strip>div{display:flex;align-items:baseline;gap:7px;white-space:nowrap}
+.strip strong{font-size:15px}
+.strip span{font-size:12.5px;color:var(--soft)}
+.player{gap:12px}
+.player>button{display:grid;place-items:center;width:34px;height:34px;min-height:0;padding:0;border-radius:7px}
+.player>button:not(.dark):hover{background:var(--fill)}
+.track{position:relative;flex:1;min-width:60px;padding-top:2px}
+.track input{display:block;position:relative;z-index:1}
+.deadline{position:absolute;top:-10px;padding-left:5px;border-left:1.5px solid var(--red);height:32px;font-size:10.5px;line-height:1;color:var(--red-dark);white-space:nowrap}
+.player>b{min-width:78px;text-align:right;font-size:15px;line-height:1.15;white-space:nowrap}
+.player>b small{display:block;font-weight:400}
+
+.stage{display:flex;flex-direction:column;justify-content:center;gap:clamp(12px,4vh,44px);padding:20px clamp(20px,3vw,56px)}
+#viewport.stage{background:var(--bg)}
+.stage figure{margin:0}
+.stage figcaption{margin-bottom:2px;font-size:13px;color:var(--soft)}
+.stage figcaption strong{margin-right:6px;font-size:14px;color:var(--ink)}
+.stage .busy{width:320px;margin:auto}
+.stage .note{text-align:center}
+.network{display:block;width:100%;max-height:62vh}
+.network text{font-size:12px;fill:#5f615c;text-anchor:middle}
+.network .name{font-weight:600;fill:#20211f}
+
+/* a low window keeps every field up to the further settings in sight */
+@media screen and (max-height:860px){.sidebody{padding-block:10px}.side section{margin-top:8px;padding-top:8px}.scenario{margin-top:8px}.field{min-height:30px}#additional{margin-top:8px}#additional summary{padding:8px 0}.sidefoot{padding-block:10px}}
+@media screen and (max-width:1340px){.strip span{font-size:12px}.strip{gap:18px;padding:0 14px}}
+@media screen and (max-width:1099px){main.map{--side:280px}.strip div:nth-child(2),.strip div:nth-child(4){display:none}}
+@media print{main.map{display:block;height:auto}}

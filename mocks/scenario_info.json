@@ -1,0 +1,36 @@
+{
+  "request": {
+    "scenario": "scenario-mock-2"
+  },
+  "response": {
+    "buildings": 160,
+    "content_sha256": "1a5e2b1cdef9d4655b7adf9cbd7b508daaef7384d80b9a4ca221a32a11bb68df",
+    "crs": "EPSG:32611",
+    "deadline_s": 3600,
+    "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+    "epoch": "2025-01-07T09:00:00-08:00",
+    "handle": "scenario-mock-2",
+    "has_cut_problem": false,
+    "has_stress_problem": false,
+    "horizon_s": 5400,
+    "households": 158,
+    "id": "mock-town",
+    "interventions": [
+      "hold-east",
+      "second-van"
+    ],
+    "label": "Synthetic scenario",
+    "mode": "synthetic",
+    "persons_at_risk": 402,
+    "plans": [
+      "base",
+      "both",
+      "second-van"
+    ],
+    "requests": 8,
+    "roads": 137,
+    "tick_ms": 1000,
+    "title": "Mock town (fictional)",
+    "vehicles": 1
+  }
+}

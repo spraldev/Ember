@@ -1,0 +1,200 @@
+# Modelling choices for `lco ingest data/palisades/manifest.toml`. Everything here is an
+# assumption, fixed before any score was computed. Sources are in manifest.toml.
+schema_version = 1
+
+[run]
+id = "palisades"
+title = "Palisades, 7 January 2025: traffic hindcast with partial historical inputs"
+epoch = "2025-01-07T09:00:00-08:00"
+horizon_s = 25200                 # 09:00 to 16:00 PST
+seed = 0
+crs = "EPSG:32611"
+
+# People and cars are drawn once, from this seed. Run seeds vary behaviour only.
+[population]
+seed = 20250107
+snap_radius_m = 150.0
+# 1,661 residential footprints have no recorded unit count (GAP-13). Empty means unknown, not zero:
+# each takes the count of a similar recorded footprint (tract, use code group, size), zeros included.
+# "leave_out" keeps them empty, as before revision 2. Tract totals are the same either way.
+unknown_units = "similar_buildings"
+# Homes in zones that got their first alert after the horizon are left out as evacuees.
+[population.synthesis]
+assumption_id = "A-POP-MIDDAY"
+day_part = "weekday_midday"
+home_share = [0.95, 0.45, 0.70]   # no local time-use data; swept in the sensitivity runs
+large_sizes = [0.62, 0.25, 0.09, 0.04]
+p_ride_given_difficulty = 0.15
+p_wheelchair_given_difficulty = 0.0
+p_second_vehicle = 0.46           # UCLA survey share of respondents, as quoted in the brief; not independently confirmed
+occupancy = 1.0
+
+[network]
+assumption_id = "A-NET"
+# Gated streets are home streets here; excluding them would strand their residents.
+open_private_classes = ["residential", "unclassified"]
+
+# Evacuees leave through the east and south edges. The clip box ends just past Topanga and
+# Malibu, where the nearest edge is not a destination, and CA-27 was closed to outsiders.
+[exits]
+assumption_id = "A-EXIT-EAST-SOUTH"
+evacuee_sides = ["east", "south"]
+background_excluded_classes = ["motorway"]
+
+[behavior]
+assumption_id = "A-BEHAVIOUR"
+decision = { min_s = 0, mode_s = 300, max_s = 1800 }
+preparation = { min_s = 120, mode_s = 900, max_s = 3600 }
+second_vehicle = { min_s = 0, mode_s = 120, max_s = 900 }
+boarding_s = 0
+enabled_kinds = ["warning", "order", "door_knock", "observed_sign", "social_contact"]
+channels = [
+  { channel = "cellular",  p_receive = 0.75, delay = { min_s = 0,  mode_s = 60,  max_s = 900 },  p_comprehend = 0.95, p_act = 0.85 },
+  { channel = "in_person", p_receive = 0.90, delay = { min_s = 0,  mode_s = 600, max_s = 2400 }, p_comprehend = 1.0,  p_act = 0.95 },
+  { channel = "visual",    p_receive = 0.60, delay = { min_s = 0,  mode_s = 900, max_s = 3600 }, p_comprehend = 1.0,  p_act = 0.60 },
+  { channel = "social",    p_receive = 0.50, delay = { min_s = 60, mode_s = 900, max_s = 3600 }, p_comprehend = 1.0,  p_act = 0.60 },
+]
+
+# Alert channels in cues.csv. Opt-in lists reach few people; nobody published how many.
+[[channel]]
+name = "WEA"
+channel = "cellular"
+[[channel]]
+name = "NotifyLA and Nixle (opt-in)"
+channel = "cellular"
+p_receive = 0.10
+[[channel]]
+name = "NotifyLA (opt-in)"
+channel = "cellular"
+p_receive = 0.10
+
+# Cues that no alert log records. Times are timeline entries; reach is assumed. A cue is offered to
+# the homes within radius_m of the point, by footprint centre, never to a whole zone it only touches.
+# `time` is when it was given; optional `available` when it could first be perceived. When a
+# household receives it and whether it acts is drawn from [behavior].
+[[extra_cue]]
+id = "X-SMOKE"
+kind = "observed_sign"
+channel = "visual"
+time = "2025-01-07T10:30:00-08:00"
+near = [-118.5455, 34.0705]       # head of the fire near the Highlands and Skull Rock (approximate)
+radius_m = 3000
+source = "timeline E03: smoke plume on camera at 10:30"
+assumption_id = "A-CUE-DIFFUSION"
+[[extra_cue]]
+id = "X-DOORS"
+kind = "door_knock"
+channel = "in_person"
+time = "2025-01-07T10:43:00-08:00"
+near = [-118.5560, 34.0745]
+radius_m = 1200
+source = "timeline E04, E05: door-to-door notification in the Highlands"
+assumption_id = "A-CUE-DIFFUSION"
+[[extra_cue]]
+id = "X-SOCIAL"
+kind = "social_contact"
+channel = "social"
+time = "2025-01-07T11:00:00-08:00"
+near = [-118.5400, 34.0600]
+radius_m = 3500
+source = "no record; assumed spread by phone and neighbours after the first half hour"
+assumption_id = "A-CUE-DIFFUSION"
+
+# Which entries of disruptions.csv are applied, and where. The table gives no end times and no
+# factors, so both are assumed. Requested or declined closures, and D10 and D15 (abandoned cars
+# and gridlock, which are partly outcomes), are left out.
+[[disruption]]
+source = "D01"
+road = "Topanga Canyon Boulevard"
+cross = "Pacific Coast Highway"
+leg = "after"
+direction = "NB"
+[[disruption]]
+source = "D03"
+road = "Sunset Boulevard"
+cross = "Bienveneda Avenue"
+leg = "before"
+direction = "both"
+factor = 0.5
+duration_s = 3600
+[[disruption]]
+source = "D04"                    # the log names no junction; the road meets only this through street
+road = "Las Pulgas Road"
+cross = "Bienveneda Avenue"
+leg = "after"
+direction = "any"
+duration_s = 3600
+[[disruption]]
+source = "D11"
+road = "Sunset Boulevard"
+cross = "Palisades Drive"
+leg = "after"
+direction = "both"
+[[disruption]]
+source = "D12"
+road = "Pacific Coast Highway"
+cross = "Sunset Boulevard"
+leg = "before"
+direction = "both"
+factor = 0.5
+[[disruption]]
+source = "D13"
+road = "Pacific Coast Highway"
+cross = "Las Flores Canyon Road"
+leg = "before"
+direction = "both"
+
+# Signals are timed for this traffic: green in proportion to each phase's critical flow ratio.
+# Real timing plans were not available. Checked only against the no-incident control.
+# Ordinary weekday traffic, fitted to older counts by station and direction.
+[background]
+assumption_id = "A-BG-COUNTS"
+# LADOT files do not state their duration; taken as 24 hours. Caltrans two-way AADT is halved.
+# Share of a day's traffic by hour from 09:00, a generic urban weekday profile.
+hour_share = [0.055, 0.053, 0.056, 0.059, 0.060, 0.064, 0.070]
+station_radius_m = 80.0
+min_flow_per_h = 2.0
+iterations = 300
+max_utilisation = 0.85            # an ordinary day has to work without an incident
+aliases = { "CA-1" = ["pacific coast highway", "palisades beach road", "lincoln boulevard"] }
+# Places inside the area where ordinary trips begin and end.
+[[background.place]]
+id = "highlands"
+road = "Palisades Drive"
+at = [-118.5570, 34.0745]
+[[background.place]]
+id = "village"
+road = "Sunset Boulevard"
+at = [-118.5245, 34.0465]
+[[background.place]]
+id = "marquez"
+road = "Sunset Boulevard"
+at = [-118.5430, 34.0440]
+[[background.place]]
+id = "riviera"
+road = "Sunset Boulevard"
+at = [-118.5030, 34.0520]
+[[background.place]]
+id = "brentwood"
+road = "Sunset Boulevard"
+at = [-118.4800, 34.0580]
+[[background.place]]
+id = "santa-monica-canyon"
+road = "Entrada Drive"
+at = [-118.5150, 34.0305]
+[[background.place]]
+id = "santa-monica"
+road = "Ocean Avenue"
+at = [-118.4990, 34.0180]
+
+# Junctions that must exist and be reachable for the five checkpoints.
+[[corridor]]
+name = "Sunset Boulevard"
+[[corridor]]
+name = "Pacific Coast Highway"
+[[corridor]]
+name = "Temescal Canyon Road"
+[[corridor]]
+name = "Palisades Drive"
+[[corridor]]
+name = "Chautauqua Boulevard"

@@ -1,0 +1,12 @@
+{
+  "request": null,
+  "response": {
+    "api_version": 1,
+    "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+    "engine_version": "0.1.0",
+    "replay_version": 1,
+    "rng_scheme": "chacha8-addressed-v1",
+    "scenario_schema_version": 1,
+    "worker_threads": 1
+  }
+}

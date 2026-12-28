@@ -1,0 +1,15 @@
+{
+  "request": {
+    "run": "run-mock-6"
+  },
+  "response": {
+    "error": null,
+    "geometry_id": "985e4cda03cb94d9",
+    "parent": null,
+    "run": "run-mock-6",
+    "scenario": "scenario-mock-5",
+    "seed": 11,
+    "start_s": 0.0,
+    "state": "paused"
+  }
+}

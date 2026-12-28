@@ -1,0 +1,13 @@
+{
+  "request": {
+    "job": "job-mock-9"
+  },
+  "response": {
+    "done": 20,
+    "elapsed_ms": 0,
+    "error": null,
+    "job": "job-mock-9",
+    "state": "finished",
+    "total": 20
+  }
+}

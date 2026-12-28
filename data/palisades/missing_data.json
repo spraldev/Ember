@@ -1,0 +1,128 @@
+[
+ {
+  "id": "GAP-01",
+  "source": "ritis_tmc_shapes",
+  "what": "Geometry and length of TMCs 106+12327, 106-31229, 106+12329, 106-06057, 106+16338",
+  "impact": "No checkpoint can be called exact. The slides suggest segments much longer than 250 m, so a proxy speed and a TMC speed may measure different things.",
+  "critical": false,
+  "remedy": "With a RITIS account: Probe Data Analytics, export the TMC_Identification.csv for the five codes, map version in force on 2025-01-07. Then replace experiments/crosswalk/palisades.csv.",
+  "fallback": "250 m proxy, with 150 m and 400 m reported separately"
+ },
+ {
+  "id": "GAP-02",
+  "source": "ritis_2025_02_06",
+  "what": "Whether 11:45 etc. mark bin start, end or a snapshot, and how probes were aggregated",
+  "impact": "A 15-minute shift is possible at every checkpoint.",
+  "critical": false,
+  "remedy": "Ask the presenters or RITIS support; or export the raw 1-minute data for the five TMCs.",
+  "fallback": "Primary [t, t+900 s); preceding and centred bins as secondary"
+ },
+ {
+  "id": "GAP-03",
+  "source": "ladot_hourly",
+  "what": "Hourly counts on Sunset, Temescal, Entrada and Palisades Dr",
+  "impact": "No measured time-of-day or directional profile; background demand cannot be calibrated.",
+  "critical": false,
+  "remedy": "In a browser at https://navigatela.lacity.org/ turn on the Traffic Counts layer, open each report, save the PDF to data/palisades/raw/counts/manual/, then write counts.csv.",
+  "fallback": "Low/base/high demand assumptions; result exploratory"
+ },
+ {
+  "id": "GAP-04",
+  "source": "pems",
+  "what": "Detector hourly data; also any 2024-12-03 comparison day",
+  "impact": "The RITIS reference day cannot be reproduced.",
+  "critical": false,
+  "remedy": "Create an account at https://pems.dot.ca.gov/, check whether any District 7 station lies on CA-1 in the bbox, export 5-minute data for ordinary Tuesdays in late 2024.",
+  "fallback": "Low/base/high demand assumptions; result exploratory"
+ },
+ {
+  "id": "GAP-05",
+  "source": "lafd_progression",
+  "what": "Any fire perimeter observed before 14:11 PST",
+  "impact": "All five checkpoints (11:45-13:00) precede the first perimeter. Fire cannot be shown to close any road before them.",
+  "critical": false,
+  "remedy": "Request the FireGuard polygons from FSRI (contact on the DOI page); add them with python3 -I scripts/normalize/events.py.",
+  "fallback": "Real warnings plus labelled hypothetical disruptions, and a no-disruption control"
+ },
+ {
+  "id": "GAP-06",
+  "source": "lapd_aar",
+  "what": "End time of every disruption; completion of requested closures; lane layout and capacity effect",
+  "impact": "'end' and 'factor' are empty in all 19 rows of disruptions.csv; treating a request as a closure would invent evidence.",
+  "critical": false,
+  "remedy": "California Public Records Act request to LAPD, CHP West Valley, LADOT and Caltrans District 7 for traffic control logs of 2025-01-07.",
+  "fallback": "Scenario assumptions with IDs, run as sensitivity"
+ },
+ {
+  "id": "GAP-07",
+  "source": "osm_20250107",
+  "what": "Signal timing plans, and when signals lost power or were overridden by officers",
+  "impact": "Junction capacity at P1-P4 rests on assumed green splits.",
+  "critical": false,
+  "remedy": "Public records request to LADOT (ATSAC timing sheets and event log) and Caltrans for the CA-1 signals.",
+  "fallback": "Assumed effective green with bounds"
+ },
+ {
+  "id": "GAP-08",
+  "source": "lac_ipaws_jan2025",
+  "what": "Who received or read each alert, and NotifyLA and Nixle subscriber numbers",
+  "impact": "'available' equals issue time and is an upper bound on awareness.",
+  "critical": false,
+  "remedy": "Ask the LA City Emergency Management Department for NotifyLA delivery statistics.",
+  "fallback": "Cue diffusion assumption"
+ },
+ {
+  "id": "GAP-09",
+  "source": "fsri_phase2",
+  "what": "Place and time of door knocks, observed smoke and social contact, except for a few log entries",
+  "impact": "cues.csv has no door_knock, observed_sign or social rows; the few dated entries are in timeline.csv.",
+  "critical": false,
+  "remedy": "No public dataset known; the UCLA survey microdata would be the best lead.",
+  "fallback": "Arm C cue assumptions, clearly labelled"
+ },
+ {
+  "id": "GAP-10",
+  "source": "auditor_2025_114",
+  "what": "Named City evacuation zones in use on the morning of 2025-01-07",
+  "impact": "zones.geojson is a computed overlay of alert polygons, not official zones.",
+  "critical": false,
+  "remedy": "None: the State Auditor and FSRI describe improvised boundaries. Genasys zones in raw/zones/max_extent_zones.geojson are later maximum extents.",
+  "fallback": "Alert overlay cells"
+ },
+ {
+  "id": "GAP-11",
+  "source": "ucla_brief",
+  "what": "UCLA evacuation survey brief",
+  "impact": "The 92% and 46% figures in the contract are unverified here.",
+  "critical": false,
+  "remedy": "Open https://escholarship.org/uc/item/8xr2x7xr in a browser and save the PDF to data/palisades/raw/timelines/ucla_brief.pdf.",
+  "fallback": "Leave out, or sensitivity only"
+ },
+ {
+  "id": "GAP-12",
+  "source": "acs2023_b18105",
+  "what": "Care-home residents, pupils, workers and visitors in the area at 10:30 on a Tuesday",
+  "impact": "The synthetic population covers households at home only.",
+  "critical": false,
+  "remedy": "Join California HHS licensed facility listings, CDE school enrolment and LEHD LODES workplace data (all open).",
+  "fallback": "Explicit scenario assumption"
+ },
+ {
+  "id": "GAP-13",
+  "source": "lac_parcels_current",
+  "what": "Pre-fire parcel polygons; units on 1209 residential lots with no recorded count",
+  "impact": "Units are missing for those lots and must not be read as zero.",
+  "critical": false,
+  "remedy": "Request the 2024 parcel polygon archive from the LA County Assessor.",
+  "fallback": "Scale to ACS household totals per tract"
+ },
+ {
+  "id": "GAP-14",
+  "source": "caltrans_2022",
+  "what": "counts.csv (hourly counts) was not created",
+  "impact": "No hourly evidence exists in any open source reached.",
+  "critical": false,
+  "remedy": "See GAP-03 and GAP-04.",
+  "fallback": "counts_aadt.csv and baseline_trip_starts.csv"
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "scenario": "studio",
+ "seed": 8,
+ "deadline_s": 5400,
+ "horizon_s": 7200,
+ "everyone": {
+  "people": 30611,
+  "accepted_by_deadline": 29423,
+  "accepted_by_horizon": 29704
+ },
+ "depend_on_transport": {
+  "people": 1154,
+  "accepted_by_deadline": 476,
+  "accepted_by_horizon": 754
+ },
+ "in_a_request": {
+  "people": 1154,
+  "accepted_by_deadline": 476,
+  "accepted_by_horizon": 754
+ },
+ "dependent_without_request": {
+  "people": 0,
+  "accepted_by_deadline": 0,
+  "accepted_by_horizon": 0
+ },
+ "without_request_examples": [],
+ "requests": 568,
+ "requests_collected": 398,
+ "requests_delivered": 373,
+ "requests_unloading_at_end": 25,
+ "trips": 26,
+ "no_ride_available": 332,
+ "no_ride_available_without_request": 0,
+ "at_deadline": {
+  "accepted": 29423,
+  "arriving": 50,
+  "declined": 207,
+  "no_route": 12,
+  "not_informed": 216,
+  "not_understood": 92,
+  "own_car": 3,
+  "ride_all_busy": 473,
+  "ride_ran_out_of_time": 35,
+  "ride_under_way": 100
+ },
+ "at_horizon": {
+  "accepted": 29704,
+  "arriving": 50,
+  "declined": 205,
+  "no_route": 12,
+  "not_informed": 216,
+  "not_understood": 92,
+  "ride_ran_out_of_time": 330,
+  "ride_unreachable": 2
+ },
+ "problems": []
+}

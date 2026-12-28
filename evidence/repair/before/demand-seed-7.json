@@ -1,0 +1,40 @@
+{
+ "scenario": "studio",
+ "seed": 7,
+ "deadline_s": 5400,
+ "horizon_s": 7200,
+ "everyone": {
+  "people": 30611,
+  "accepted_by_deadline": 29496,
+  "accepted_by_horizon": 29542
+ },
+ "depend_on_transport": {
+  "people": 1154,
+  "accepted_by_deadline": 524,
+  "accepted_by_horizon": 570
+ },
+ "in_a_request": {
+  "people": 605,
+  "accepted_by_deadline": 524,
+  "accepted_by_horizon": 570
+ },
+ "dependent_without_request": {
+  "people": 549,
+  "accepted_by_deadline": 0,
+  "accepted_by_horizon": 0
+ },
+ "without_request_examples": [
+  "carless-00845-0",
+  "carless-00845-1",
+  "carless-00860-0",
+  "carless-00860-1",
+  "carless-00880-0"
+ ],
+ "requests": 32,
+ "requests_collected": 20,
+ "requests_delivered": 20,
+ "trips": 20,
+ "no_ride_available": 580,
+ "no_ride_available_without_request": 545,
+ "problems": []
+}

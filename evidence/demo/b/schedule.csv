@@ -1,0 +1,9 @@
+trip,vehicle,crew,trip_departs_s,stop,kind,site,destination,requests,arrive_s,start_s,end_s
+1,van-1,driver-1,0,1,pickup,site-A,,req-A1 req-A2,240,240,360
+1,van-1,driver-1,0,2,dropoff,refuge,refuge,req-A1 req-A2,600,600,720
+2,van-2,driver-2,0,1,pickup,site-A,,req-A3 req-A4,240,240,360
+2,van-2,driver-2,0,2,dropoff,refuge,refuge,req-A3 req-A4,600,600,720
+3,van-3,driver-3,0,1,pickup,site-B,,req-B1 req-B2,240,240,360
+3,van-3,driver-3,0,2,dropoff,refuge,refuge,req-B1 req-B2,600,600,720
+4,van-4,driver-4,0,1,pickup,site-B,,req-B3 req-B4,240,240,360
+4,van-4,driver-4,0,2,dropoff,refuge,refuge,req-B3 req-B4,600,600,720

@@ -1,0 +1,165 @@
+{
+ "limit_mph": 1.0,
+ "arm": "C",
+ "boxes": {
+  "smaller": [
+   -118.624,
+   34.0035,
+   -118.446,
+   34.1165
+  ],
+  "larger": [
+   -118.656,
+   33.976,
+   -118.414,
+   34.144
+  ]
+ },
+ "points": {
+  "P1": {
+   "locked": {
+    "median_mph": 35.89716436366604,
+    "valid": 500,
+    "runs": 500
+   },
+   "smaller": {
+    "median_mph": 35.856930142328864,
+    "valid": 100,
+    "runs": 100,
+    "difference_mph": -0.040234221337179576,
+    "interval_95": [
+     -0.1368527712409744,
+     0.004898955680111783
+    ],
+    "verdict": "below 1 mph"
+   },
+   "larger": {
+    "median_mph": 35.870919025688366,
+    "valid": 100,
+    "runs": 100,
+    "difference_mph": -0.026245337977677252,
+    "interval_95": [
+     -0.04731054129187129,
+     0.009195789657383102
+    ],
+    "verdict": "below 1 mph"
+   }
+  },
+  "P2": {
+   "locked": {
+    "median_mph": 3.559209914383615,
+    "valid": 500,
+    "runs": 500
+   },
+   "smaller": {
+    "median_mph": 3.5529598427917284,
+    "valid": 100,
+    "runs": 100,
+    "difference_mph": -0.00625007159188673,
+    "interval_95": [
+     -0.09052419432963354,
+     0.04013094226639158
+    ],
+    "verdict": "below 1 mph"
+   },
+   "larger": {
+    "median_mph": 3.593436589149677,
+    "valid": 100,
+    "runs": 100,
+    "difference_mph": 0.034226674766062004,
+    "interval_95": [
+     0.00010712497130427323,
+     0.06718286454530809
+    ],
+    "verdict": "below 1 mph"
+   }
+  },
+  "P3": {
+   "locked": {
+    "median_mph": 11.378193671761792,
+    "valid": 500,
+    "runs": 500
+   },
+   "smaller": {
+    "median_mph": 34.75497879408188,
+    "valid": 100,
+    "runs": 100,
+    "difference_mph": 23.376785122320086,
+    "interval_95": [
+     21.532640483594534,
+     24.612761516959992
+    ],
+    "verdict": "1 mph or more"
+   },
+   "larger": {
+    "median_mph": 10.70067141380429,
+    "valid": 100,
+    "runs": 100,
+    "difference_mph": -0.6775222579575022,
+    "interval_95": [
+     -2.5944111170148254,
+     1.8650757096425359
+    ],
+    "verdict": "not resolved by these runs"
+   }
+  },
+  "P4": {
+   "locked": {
+    "median_mph": 47.84537360260666,
+    "valid": 500,
+    "runs": 500
+   },
+   "smaller": {
+    "median_mph": 0.0,
+    "valid": 100,
+    "runs": 100,
+    "difference_mph": -47.84537360260666,
+    "interval_95": [
+     -47.84867759676742,
+     -33.83051988573433
+    ],
+    "verdict": "1 mph or more"
+   },
+   "larger": {
+    "median_mph": 47.84397286831896,
+    "valid": 100,
+    "runs": 100,
+    "difference_mph": -0.001400734287699379,
+    "interval_95": [
+     -0.007294614883868178,
+     0.006586661626116097
+    ],
+    "verdict": "below 1 mph"
+   }
+  },
+  "P5": {
+   "locked": {
+    "median_mph": 30.26041221644954,
+    "valid": 393,
+    "runs": 500
+   },
+   "smaller": {
+    "median_mph": 30.189790570781618,
+    "valid": 41,
+    "runs": 100,
+    "difference_mph": -0.07062164566792362,
+    "interval_95": [
+     -0.12208116732448104,
+     0.018778053230629865
+    ],
+    "verdict": "below 1 mph"
+   },
+   "larger": {
+    "median_mph": 30.420645708273323,
+    "valid": 90,
+    "runs": 100,
+    "difference_mph": 0.16023349182378155,
+    "interval_95": [
+     0.08241410423923412,
+     0.21156728321053464
+    ],
+    "verdict": "below 1 mph"
+   }
+  }
+ }
+}

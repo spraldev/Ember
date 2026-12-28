@@ -1,0 +1,35 @@
+{
+  "request": null,
+  "response": [
+    {
+      "error": null,
+      "geometry_id": "985e4cda03cb94d9",
+      "parent": null,
+      "run": "run-mock-4",
+      "scenario": "scenario-mock-2",
+      "seed": 11,
+      "start_s": 0.0,
+      "state": "finished"
+    },
+    {
+      "error": null,
+      "geometry_id": "985e4cda03cb94d9",
+      "parent": null,
+      "run": "run-mock-6",
+      "scenario": "scenario-mock-5",
+      "seed": 11,
+      "start_s": 0.0,
+      "state": "cancelled"
+    },
+    {
+      "error": null,
+      "geometry_id": "985e4cda03cb94d9",
+      "parent": "run-mock-4",
+      "run": "run-mock-7",
+      "scenario": "scenario-mock-2",
+      "seed": 11,
+      "start_s": 1200.0,
+      "state": "paused"
+    }
+  ]
+}

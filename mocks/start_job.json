@@ -1,0 +1,22 @@
+{
+  "request": {
+    "kind": "compare",
+    "plans": [
+      "base",
+      "repair"
+    ],
+    "scenario": "scenario-mock-8",
+    "seeds": {
+      "end": 10,
+      "start": 0
+    }
+  },
+  "response": {
+    "done": 0,
+    "elapsed_ms": 0,
+    "error": null,
+    "job": "job-mock-9",
+    "state": "running",
+    "total": 0
+  }
+}

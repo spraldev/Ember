@@ -1,0 +1,311 @@
+{
+  "request": {
+    "households": [
+      "household-001",
+      "household-003",
+      "care-residents"
+    ],
+    "limit": 3,
+    "run": "run-mock-4"
+  },
+  "response": {
+    "items": [
+      {
+        "building": 3,
+        "household": "household-001",
+        "persons": [
+          {
+            "accepted_s": 2102.0,
+            "assistance": "none",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": 1982.0,
+            "departed_s": 1930.54,
+            "destination": "shelter",
+            "household": "household-001",
+            "informed_s": 999.257,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "person-001-0",
+            "possible_exposure": false,
+            "ready_s": 1910.54,
+            "reason": "unloaded",
+            "request": null,
+            "state": "accepted"
+          },
+          {
+            "accepted_s": 2102.0,
+            "assistance": "none",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": 1982.0,
+            "departed_s": 1930.54,
+            "destination": "shelter",
+            "household": "household-001",
+            "informed_s": 999.257,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "person-001-1",
+            "possible_exposure": false,
+            "ready_s": 1910.54,
+            "reason": "unloaded",
+            "request": null,
+            "state": "accepted"
+          },
+          {
+            "accepted_s": 2102.0,
+            "assistance": "none",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": 1982.0,
+            "departed_s": 1930.54,
+            "destination": "shelter",
+            "household": "household-001",
+            "informed_s": 999.257,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "person-001-2",
+            "possible_exposure": false,
+            "ready_s": 1910.54,
+            "reason": "unloaded",
+            "request": null,
+            "state": "accepted"
+          }
+        ],
+        "vehicles": [
+          {
+            "name": "household-001/car0",
+            "path": [
+              {
+                "enter_s": 1932.0,
+                "road": 3
+              },
+              {
+                "enter_s": 1946.0,
+                "road": 17
+              },
+              {
+                "enter_s": 1964.0,
+                "road": 136
+              }
+            ],
+            "riders": [
+              "person-001-0",
+              "person-001-1",
+              "person-001-2"
+            ],
+            "vehicle": 129
+          }
+        ]
+      },
+      {
+        "building": 5,
+        "household": "household-003",
+        "persons": [
+          {
+            "accepted_s": 1067.0,
+            "assistance": "none",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": 947.0,
+            "departed_s": 899.011,
+            "destination": "shelter",
+            "household": "household-003",
+            "informed_s": 370.264,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "person-003-0",
+            "possible_exposure": false,
+            "ready_s": 879.011,
+            "reason": "unloaded",
+            "request": null,
+            "state": "accepted"
+          }
+        ],
+        "vehicles": [
+          {
+            "name": "household-003/car0",
+            "path": [
+              {
+                "enter_s": 901.0,
+                "road": 3
+              },
+              {
+                "enter_s": 911.0,
+                "road": 17
+              },
+              {
+                "enter_s": 929.0,
+                "road": 136
+              }
+            ],
+            "riders": [
+              "person-003-0"
+            ],
+            "vehicle": 37
+          }
+        ]
+      },
+      {
+        "building": 1,
+        "household": "care-residents",
+        "persons": [
+          {
+            "accepted_s": 1683.0,
+            "assistance": "wheelchair",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": null,
+            "departed_s": 1494.0,
+            "destination": "shelter",
+            "household": "care-residents",
+            "informed_s": null,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "resident-1",
+            "possible_exposure": false,
+            "ready_s": 900.0,
+            "reason": "unloaded",
+            "request": "ride-1",
+            "state": "accepted"
+          },
+          {
+            "accepted_s": 1683.0,
+            "assistance": "wheelchair",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": null,
+            "departed_s": 1494.0,
+            "destination": "shelter",
+            "household": "care-residents",
+            "informed_s": null,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "resident-2",
+            "possible_exposure": false,
+            "ready_s": 900.0,
+            "reason": "unloaded",
+            "request": "ride-2",
+            "state": "accepted"
+          },
+          {
+            "accepted_s": 2217.0,
+            "assistance": "wheelchair",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": null,
+            "departed_s": 2028.0,
+            "destination": "shelter",
+            "household": "care-residents",
+            "informed_s": null,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "resident-3",
+            "possible_exposure": false,
+            "ready_s": 900.0,
+            "reason": "unloaded",
+            "request": "ride-3",
+            "state": "accepted"
+          },
+          {
+            "accepted_s": 1149.0,
+            "assistance": "ride",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": null,
+            "departed_s": 960.0,
+            "destination": "shelter",
+            "household": "care-residents",
+            "informed_s": null,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "resident-4",
+            "possible_exposure": false,
+            "ready_s": 900.0,
+            "reason": "unloaded",
+            "request": "ride-4",
+            "state": "accepted"
+          },
+          {
+            "accepted_s": 1149.0,
+            "assistance": "ride",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": null,
+            "departed_s": 960.0,
+            "destination": "shelter",
+            "household": "care-residents",
+            "informed_s": null,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "resident-5",
+            "possible_exposure": false,
+            "ready_s": 900.0,
+            "reason": "unloaded",
+            "request": "ride-5",
+            "state": "accepted"
+          },
+          {
+            "accepted_s": 1149.0,
+            "assistance": "ride",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": null,
+            "departed_s": 960.0,
+            "destination": "shelter",
+            "household": "care-residents",
+            "informed_s": null,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "resident-6",
+            "possible_exposure": false,
+            "ready_s": 900.0,
+            "reason": "unloaded",
+            "request": "ride-6",
+            "state": "accepted"
+          },
+          {
+            "accepted_s": 1149.0,
+            "assistance": "ride",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": null,
+            "departed_s": 960.0,
+            "destination": "shelter",
+            "household": "care-residents",
+            "informed_s": null,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "resident-7",
+            "possible_exposure": false,
+            "ready_s": 900.0,
+            "reason": "unloaded",
+            "request": "ride-7",
+            "state": "accepted"
+          },
+          {
+            "accepted_s": 1683.0,
+            "assistance": "ride",
+            "at_deadline": "accepted",
+            "at_horizon": "accepted",
+            "crossed_s": null,
+            "departed_s": 1494.0,
+            "destination": "shelter",
+            "household": "care-residents",
+            "informed_s": null,
+            "last_state": "accepted",
+            "missed_deadline": false,
+            "person": "resident-8",
+            "possible_exposure": false,
+            "ready_s": 900.0,
+            "reason": "unloaded",
+            "request": "ride-8",
+            "state": "accepted"
+          }
+        ],
+        "vehicles": []
+      }
+    ],
+    "total": 3
+  }
+}

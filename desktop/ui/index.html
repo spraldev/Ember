@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- page shell that the scripts fill in -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Ember</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="depth.css">
+</head>
+<body>
+<header><div class="brand"><svg width="25" height="30" viewBox="0 0 26 32" fill="#d83224"><path d="M14 0C16 11 -5 13 4 28C3 19 24 15 14 0M20 9C22 17 3 22 10 32C11 25 32 22 20 9"/></svg>Ember</div><nav id="nav"></nav><div class="mode"><span>Planning simulation</span><button id="info" onclick="help()" aria-label="Model information" title="Model information"></button></div></header>
+<main id="app"></main>
+<dialog id="modal"><div class="row"><h2 id="heading" tabindex="-1" autofocus></h2><button id="close" onclick="modal.close()" aria-label="Close"></button></div><div id="content"></div></dialog>
+<div id="msg" role="status" hidden></div>
+<script src="bridge.js"></script>
+<script src="basemap.js"></script>
+<script src="explain.js"></script>
+<script src="app.js"></script>
+<script src="map.js"></script>
+<script src="pages.js"></script>
+<script src="exercises.js"></script>
+<script>boot()</script>
+</body>
+</html>

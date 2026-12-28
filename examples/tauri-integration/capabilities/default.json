@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Lets the main window use channels and the commands of this app.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

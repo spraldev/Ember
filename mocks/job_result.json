@@ -1,0 +1,1624 @@
+{
+  "request": {
+    "job": "job-mock-9"
+  },
+  "response": {
+    "kind": "compare",
+    "value": {
+      "deltas": [
+        {
+          "accepted_by_deadline": {
+            "max": 4.0,
+            "mean": 4.0,
+            "mean95": {
+              "high": 4.0,
+              "low": 4.0
+            },
+            "min": 4.0,
+            "p05": 4.0,
+            "p50": 4.0,
+            "p95": 4.0,
+            "runs": 10,
+            "std_error": 0.0,
+            "undefined": 0
+          },
+          "assistance_unresolved": {
+            "max": -4.0,
+            "mean": -4.0,
+            "mean95": {
+              "high": -4.0,
+              "low": -4.0
+            },
+            "min": -4.0,
+            "p05": -4.0,
+            "p50": -4.0,
+            "p95": -4.0,
+            "runs": 10,
+            "std_error": 0.0,
+            "undefined": 0
+          },
+          "groups_worse_off": [],
+          "losses": 0,
+          "p95_accept_s": {
+            "max": null,
+            "mean": null,
+            "mean95": null,
+            "min": null,
+            "p05": null,
+            "p50": null,
+            "p95": null,
+            "runs": 10,
+            "std_error": null,
+            "undefined": 10
+          },
+          "plan": "repair",
+          "ties": 0,
+          "versus": "base",
+          "wins": 10
+        }
+      ],
+      "plans": [
+        {
+          "cost": 0,
+          "plan": "base",
+          "runs": [
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 8,
+                  "accepted_by_deadline": 8,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": null,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": null,
+              "persons": {
+                "accepted": 8,
+                "accepted_by_deadline": 8,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 8,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "12350ac6eda8bffcef64675bfcfce6df6963db56ecac67eae3cee8b128ce71d9",
+              "schema_version": 1,
+              "seed": 0,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                },
+                "at_horizon": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                }
+              },
+              "states": {
+                "accepted": 8,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 4,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 4,
+              "unresolved": {
+                "no_ride_available": 4
+              },
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 8,
+                  "accepted_by_deadline": 8,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": null,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": null,
+              "persons": {
+                "accepted": 8,
+                "accepted_by_deadline": 8,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 8,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "12350ac6eda8bffcef64675bfcfce6df6963db56ecac67eae3cee8b128ce71d9",
+              "schema_version": 1,
+              "seed": 1,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                },
+                "at_horizon": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                }
+              },
+              "states": {
+                "accepted": 8,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 4,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 4,
+              "unresolved": {
+                "no_ride_available": 4
+              },
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 8,
+                  "accepted_by_deadline": 8,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": null,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": null,
+              "persons": {
+                "accepted": 8,
+                "accepted_by_deadline": 8,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 8,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "12350ac6eda8bffcef64675bfcfce6df6963db56ecac67eae3cee8b128ce71d9",
+              "schema_version": 1,
+              "seed": 2,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                },
+                "at_horizon": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                }
+              },
+              "states": {
+                "accepted": 8,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 4,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 4,
+              "unresolved": {
+                "no_ride_available": 4
+              },
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 8,
+                  "accepted_by_deadline": 8,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": null,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": null,
+              "persons": {
+                "accepted": 8,
+                "accepted_by_deadline": 8,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 8,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "12350ac6eda8bffcef64675bfcfce6df6963db56ecac67eae3cee8b128ce71d9",
+              "schema_version": 1,
+              "seed": 3,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                },
+                "at_horizon": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                }
+              },
+              "states": {
+                "accepted": 8,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 4,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 4,
+              "unresolved": {
+                "no_ride_available": 4
+              },
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 8,
+                  "accepted_by_deadline": 8,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": null,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": null,
+              "persons": {
+                "accepted": 8,
+                "accepted_by_deadline": 8,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 8,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "12350ac6eda8bffcef64675bfcfce6df6963db56ecac67eae3cee8b128ce71d9",
+              "schema_version": 1,
+              "seed": 4,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                },
+                "at_horizon": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                }
+              },
+              "states": {
+                "accepted": 8,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 4,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 4,
+              "unresolved": {
+                "no_ride_available": 4
+              },
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 8,
+                  "accepted_by_deadline": 8,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": null,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": null,
+              "persons": {
+                "accepted": 8,
+                "accepted_by_deadline": 8,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 8,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "12350ac6eda8bffcef64675bfcfce6df6963db56ecac67eae3cee8b128ce71d9",
+              "schema_version": 1,
+              "seed": 5,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                },
+                "at_horizon": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                }
+              },
+              "states": {
+                "accepted": 8,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 4,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 4,
+              "unresolved": {
+                "no_ride_available": 4
+              },
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 8,
+                  "accepted_by_deadline": 8,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": null,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": null,
+              "persons": {
+                "accepted": 8,
+                "accepted_by_deadline": 8,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 8,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "12350ac6eda8bffcef64675bfcfce6df6963db56ecac67eae3cee8b128ce71d9",
+              "schema_version": 1,
+              "seed": 6,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                },
+                "at_horizon": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                }
+              },
+              "states": {
+                "accepted": 8,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 4,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 4,
+              "unresolved": {
+                "no_ride_available": 4
+              },
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 8,
+                  "accepted_by_deadline": 8,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": null,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": null,
+              "persons": {
+                "accepted": 8,
+                "accepted_by_deadline": 8,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 8,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "12350ac6eda8bffcef64675bfcfce6df6963db56ecac67eae3cee8b128ce71d9",
+              "schema_version": 1,
+              "seed": 7,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                },
+                "at_horizon": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                }
+              },
+              "states": {
+                "accepted": 8,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 4,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 4,
+              "unresolved": {
+                "no_ride_available": 4
+              },
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 8,
+                  "accepted_by_deadline": 8,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": null,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": null,
+              "persons": {
+                "accepted": 8,
+                "accepted_by_deadline": 8,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 8,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "12350ac6eda8bffcef64675bfcfce6df6963db56ecac67eae3cee8b128ce71d9",
+              "schema_version": 1,
+              "seed": 8,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                },
+                "at_horizon": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                }
+              },
+              "states": {
+                "accepted": 8,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 4,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 4,
+              "unresolved": {
+                "no_ride_available": 4
+              },
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 8,
+                  "accepted_by_deadline": 8,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": null,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": null,
+              "persons": {
+                "accepted": 8,
+                "accepted_by_deadline": 8,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 8,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "12350ac6eda8bffcef64675bfcfce6df6963db56ecac67eae3cee8b128ce71d9",
+              "schema_version": 1,
+              "seed": 9,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                },
+                "at_horizon": {
+                  "accepted": 8,
+                  "ride_ran_out_of_time": 4
+                }
+              },
+              "states": {
+                "accepted": 8,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 4,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 4,
+              "unresolved": {
+                "no_ride_available": 4
+              },
+              "vehicle_moves": 0
+            }
+          ],
+          "stats": {
+            "accepted": {
+              "max": 8.0,
+              "mean": 8.0,
+              "mean95": {
+                "high": 8.0,
+                "low": 8.0
+              },
+              "min": 8.0,
+              "p05": 8.0,
+              "p50": 8.0,
+              "p95": 8.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "accepted_by_deadline": {
+              "max": 8.0,
+              "mean": 8.0,
+              "mean95": {
+                "high": 8.0,
+                "low": 8.0
+              },
+              "min": 8.0,
+              "p05": 8.0,
+              "p50": 8.0,
+              "p95": 8.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "assistance_unresolved": {
+              "max": 4.0,
+              "mean": 4.0,
+              "mean95": {
+                "high": 4.0,
+                "low": 4.0
+              },
+              "min": 4.0,
+              "p05": 4.0,
+              "p50": 4.0,
+              "p95": 4.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "civilian_cars": {
+              "max": 0.0,
+              "mean": 0.0,
+              "mean95": {
+                "high": 0.0,
+                "low": 0.0
+              },
+              "min": 0.0,
+              "p05": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "civilian_cars_crossed": {
+              "max": 0.0,
+              "mean": 0.0,
+              "mean95": {
+                "high": 0.0,
+                "low": 0.0
+              },
+              "min": 0.0,
+              "p05": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "civilian_clearance_s": {
+              "max": null,
+              "mean": null,
+              "mean95": null,
+              "min": null,
+              "p05": null,
+              "p50": null,
+              "p95": null,
+              "runs": 10,
+              "std_error": null,
+              "undefined": 10
+            },
+            "full_acceptance_s": {
+              "max": null,
+              "mean": null,
+              "mean95": null,
+              "min": null,
+              "p05": null,
+              "p50": null,
+              "p95": null,
+              "runs": 10,
+              "std_error": null,
+              "undefined": 10
+            },
+            "gridlock": {
+              "events": 0,
+              "runs": 10,
+              "wilson95": {
+                "high": 0.2775327998628892,
+                "low": 0.0
+              }
+            },
+            "p95_accept_s": {
+              "max": null,
+              "mean": null,
+              "mean95": null,
+              "min": null,
+              "p05": null,
+              "p50": null,
+              "p95": null,
+              "runs": 10,
+              "std_error": null,
+              "undefined": 10
+            },
+            "persons_crossed": {
+              "max": 0.0,
+              "mean": 0.0,
+              "mean95": {
+                "high": 0.0,
+                "low": 0.0
+              },
+              "min": 0.0,
+              "p05": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "persons_total": 12,
+            "seeds": {
+              "end": 10,
+              "start": 0
+            },
+            "shortfall": {
+              "events": 10,
+              "runs": 10,
+              "wilson95": {
+                "high": 1.0,
+                "low": 0.7224672001371107
+              }
+            }
+          }
+        },
+        {
+          "cost": 2,
+          "plan": "repair",
+          "runs": [
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 12,
+                  "accepted_by_deadline": 12,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": 720.0,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": 720.0,
+              "persons": {
+                "accepted": 12,
+                "accepted_by_deadline": 12,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 12,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "d6d736252cbc5b3d03a88f965676adde0179131d7ce9b7fa088f40d29ffd49c5",
+              "schema_version": 1,
+              "seed": 0,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 12
+                },
+                "at_horizon": {
+                  "accepted": 12
+                }
+              },
+              "states": {
+                "accepted": 12,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 0,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 6,
+              "unresolved": {},
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 12,
+                  "accepted_by_deadline": 12,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": 720.0,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": 720.0,
+              "persons": {
+                "accepted": 12,
+                "accepted_by_deadline": 12,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 12,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "d6d736252cbc5b3d03a88f965676adde0179131d7ce9b7fa088f40d29ffd49c5",
+              "schema_version": 1,
+              "seed": 1,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 12
+                },
+                "at_horizon": {
+                  "accepted": 12
+                }
+              },
+              "states": {
+                "accepted": 12,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 0,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 6,
+              "unresolved": {},
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 12,
+                  "accepted_by_deadline": 12,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": 720.0,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": 720.0,
+              "persons": {
+                "accepted": 12,
+                "accepted_by_deadline": 12,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 12,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "d6d736252cbc5b3d03a88f965676adde0179131d7ce9b7fa088f40d29ffd49c5",
+              "schema_version": 1,
+              "seed": 2,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 12
+                },
+                "at_horizon": {
+                  "accepted": 12
+                }
+              },
+              "states": {
+                "accepted": 12,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 0,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 6,
+              "unresolved": {},
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 12,
+                  "accepted_by_deadline": 12,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": 720.0,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": 720.0,
+              "persons": {
+                "accepted": 12,
+                "accepted_by_deadline": 12,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 12,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "d6d736252cbc5b3d03a88f965676adde0179131d7ce9b7fa088f40d29ffd49c5",
+              "schema_version": 1,
+              "seed": 3,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 12
+                },
+                "at_horizon": {
+                  "accepted": 12
+                }
+              },
+              "states": {
+                "accepted": 12,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 0,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 6,
+              "unresolved": {},
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 12,
+                  "accepted_by_deadline": 12,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": 720.0,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": 720.0,
+              "persons": {
+                "accepted": 12,
+                "accepted_by_deadline": 12,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 12,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "d6d736252cbc5b3d03a88f965676adde0179131d7ce9b7fa088f40d29ffd49c5",
+              "schema_version": 1,
+              "seed": 4,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 12
+                },
+                "at_horizon": {
+                  "accepted": 12
+                }
+              },
+              "states": {
+                "accepted": 12,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 0,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 6,
+              "unresolved": {},
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 12,
+                  "accepted_by_deadline": 12,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": 720.0,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": 720.0,
+              "persons": {
+                "accepted": 12,
+                "accepted_by_deadline": 12,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 12,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "d6d736252cbc5b3d03a88f965676adde0179131d7ce9b7fa088f40d29ffd49c5",
+              "schema_version": 1,
+              "seed": 5,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 12
+                },
+                "at_horizon": {
+                  "accepted": 12
+                }
+              },
+              "states": {
+                "accepted": 12,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 0,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 6,
+              "unresolved": {},
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 12,
+                  "accepted_by_deadline": 12,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": 720.0,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": 720.0,
+              "persons": {
+                "accepted": 12,
+                "accepted_by_deadline": 12,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 12,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "d6d736252cbc5b3d03a88f965676adde0179131d7ce9b7fa088f40d29ffd49c5",
+              "schema_version": 1,
+              "seed": 6,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 12
+                },
+                "at_horizon": {
+                  "accepted": 12
+                }
+              },
+              "states": {
+                "accepted": 12,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 0,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 6,
+              "unresolved": {},
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 12,
+                  "accepted_by_deadline": 12,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": 720.0,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": 720.0,
+              "persons": {
+                "accepted": 12,
+                "accepted_by_deadline": 12,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 12,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "d6d736252cbc5b3d03a88f965676adde0179131d7ce9b7fa088f40d29ffd49c5",
+              "schema_version": 1,
+              "seed": 7,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 12
+                },
+                "at_horizon": {
+                  "accepted": 12
+                }
+              },
+              "states": {
+                "accepted": 12,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 0,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 6,
+              "unresolved": {},
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 12,
+                  "accepted_by_deadline": 12,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": 720.0,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": 720.0,
+              "persons": {
+                "accepted": 12,
+                "accepted_by_deadline": 12,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 12,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "d6d736252cbc5b3d03a88f965676adde0179131d7ce9b7fa088f40d29ffd49c5",
+              "schema_version": 1,
+              "seed": 8,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 12
+                },
+                "at_horizon": {
+                  "accepted": 12
+                }
+              },
+              "states": {
+                "accepted": 12,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 0,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 6,
+              "unresolved": {},
+              "vehicle_moves": 0
+            },
+            {
+              "background_vehicles": 0,
+              "background_vehicles_crossed": 0,
+              "by_assistance": {
+                "wheelchair": {
+                  "accepted": 12,
+                  "accepted_by_deadline": 12,
+                  "total": 12
+                }
+              },
+              "civilian_cars": 0,
+              "civilian_cars_crossed": 0,
+              "civilian_clearance_s": null,
+              "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+              "finished": true,
+              "full_acceptance_s": 720.0,
+              "gridlock_s": null,
+              "mode": "synthetic",
+              "p50_accept_s": 720.0,
+              "p95_accept_s": 720.0,
+              "persons": {
+                "accepted": 12,
+                "accepted_by_deadline": 12,
+                "total": 12
+              },
+              "persons_absent": 0,
+              "persons_crossed": 0,
+              "persons_in_requests": 12,
+              "persons_late": 0,
+              "persons_possibly_exposed": 0,
+              "requests_done": 12,
+              "requests_total": 12,
+              "reroutes": 0,
+              "scenario_id": "shared-vans",
+              "scenario_sha256": "d6d736252cbc5b3d03a88f965676adde0179131d7ce9b7fa088f40d29ffd49c5",
+              "schema_version": 1,
+              "seed": 9,
+              "standing": {
+                "at_deadline": {
+                  "accepted": 12
+                },
+                "at_horizon": {
+                  "accepted": 12
+                }
+              },
+              "states": {
+                "accepted": 12,
+                "at_origin": 0,
+                "boarding": 0,
+                "transferring": 0,
+                "traveling": 0,
+                "unloading": 0,
+                "unresolved": 0,
+                "waiting": 0
+              },
+              "t_s": 1800,
+              "trips": 6,
+              "unresolved": {},
+              "vehicle_moves": 0
+            }
+          ],
+          "stats": {
+            "accepted": {
+              "max": 12.0,
+              "mean": 12.0,
+              "mean95": {
+                "high": 12.0,
+                "low": 12.0
+              },
+              "min": 12.0,
+              "p05": 12.0,
+              "p50": 12.0,
+              "p95": 12.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "accepted_by_deadline": {
+              "max": 12.0,
+              "mean": 12.0,
+              "mean95": {
+                "high": 12.0,
+                "low": 12.0
+              },
+              "min": 12.0,
+              "p05": 12.0,
+              "p50": 12.0,
+              "p95": 12.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "assistance_unresolved": {
+              "max": 0.0,
+              "mean": 0.0,
+              "mean95": {
+                "high": 0.0,
+                "low": 0.0
+              },
+              "min": 0.0,
+              "p05": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "civilian_cars": {
+              "max": 0.0,
+              "mean": 0.0,
+              "mean95": {
+                "high": 0.0,
+                "low": 0.0
+              },
+              "min": 0.0,
+              "p05": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "civilian_cars_crossed": {
+              "max": 0.0,
+              "mean": 0.0,
+              "mean95": {
+                "high": 0.0,
+                "low": 0.0
+              },
+              "min": 0.0,
+              "p05": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "civilian_clearance_s": {
+              "max": null,
+              "mean": null,
+              "mean95": null,
+              "min": null,
+              "p05": null,
+              "p50": null,
+              "p95": null,
+              "runs": 10,
+              "std_error": null,
+              "undefined": 10
+            },
+            "full_acceptance_s": {
+              "max": 720.0,
+              "mean": 720.0,
+              "mean95": {
+                "high": 720.0,
+                "low": 720.0
+              },
+              "min": 720.0,
+              "p05": 720.0,
+              "p50": 720.0,
+              "p95": 720.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "gridlock": {
+              "events": 0,
+              "runs": 10,
+              "wilson95": {
+                "high": 0.2775327998628892,
+                "low": 0.0
+              }
+            },
+            "p95_accept_s": {
+              "max": 720.0,
+              "mean": 720.0,
+              "mean95": {
+                "high": 720.0,
+                "low": 720.0
+              },
+              "min": 720.0,
+              "p05": 720.0,
+              "p50": 720.0,
+              "p95": 720.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "persons_crossed": {
+              "max": 0.0,
+              "mean": 0.0,
+              "mean95": {
+                "high": 0.0,
+                "low": 0.0
+              },
+              "min": 0.0,
+              "p05": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "runs": 10,
+              "std_error": 0.0,
+              "undefined": 0
+            },
+            "persons_total": 12,
+            "seeds": {
+              "end": 10,
+              "start": 0
+            },
+            "shortfall": {
+              "events": 0,
+              "runs": 10,
+              "wilson95": {
+                "high": 0.2775327998628892,
+                "low": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "seeds": {
+        "end": 10,
+        "start": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+ "sumo_version": "1.26.0",
+ "tolerances": {
+  "declared": "2026-12-27, before the first comparison was run",
+  "purpose": "diagnostic only: the two models are not expected to produce identical trajectories",
+  "mean_travel_time_rel": 0.15,
+  "clearance_rel": 0.05,
+  "sustained_outflow_rel": 0.05,
+  "cumulative_max_vehicles": 8,
+  "cumulative_max_rel": 0.05,
+  "onset_s": 60,
+  "peak_queue_rel": 0.15,
+  "peak_queue_vehicles": 5
+ },
+ "checks": 35,
+ "outside_tolerance": [
+  {
+   "case": "merge",
+   "measure": "mean_travel_s",
+   "lco": 189.0,
+   "sumo": 240.6,
+   "within_tolerance": false
+  },
+  {
+   "case": "merge",
+   "measure": "clearance_s",
+   "lco": 887.0,
+   "sumo": 998.2,
+   "within_tolerance": false
+  },
+  {
+   "case": "merge",
+   "measure": "outflow_veh_h",
+   "lco": 1800.0,
+   "sumo": 1565.2,
+   "within_tolerance": false
+  },
+  {
+   "case": "merge",
+   "measure": "peak_queue",
+   "lco": 101,
+   "sumo": 136,
+   "within_tolerance": false
+  },
+  {
+   "case": "merge",
+   "measure": "cumulative_gap",
+   "lco": 49,
+   "sumo": "",
+   "within_tolerance": false
+  }
+ ]
+}

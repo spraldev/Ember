@@ -1,0 +1,1689 @@
+{
+ "notice": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+ "created": "2026-12-28T03:19:13.335Z",
+ "engine": "0.1.0",
+ "scenario": "no-ride",
+ "scenario_sha256": "1c10d7657c72c9667ef09cac1a37a519e7ddac98af2840dfc180c1fea7f52a66",
+ "sections": {
+  "Scenario": "Exercise A, scenario no-ride, seed 7, content 1c10d7657c72. Fictional places and people. Deadline 25 min, simulated for 30 min.",
+  "Outcome": "No van: 20 of 24 people at the shelter, 20 by the deadline; 10 of 10 household cars out. One staffed van from T+5:00: 24 of 24 people at the shelter, 24 by the deadline; 10 of 10 household cars out.",
+  "Who was left": "resident-1, resident-2, resident-3, resident-4: waiting: no suitable vehicle with a driver exists.",
+  "Definitions": "A car counts as out when it crosses the town line. A person counts only once accepted at the shelter. Both are read from the recorded times of each person.",
+  "Limits": "One seed of an invented town with invented delays. It shows that a complete car count can hide people who are left; it does not measure how often that happens."
+ },
+ "evidence": {
+  "van_available_s": 300,
+  "summaries": [
+   {
+    "background_vehicles": 0,
+    "background_vehicles_crossed": 0,
+    "by_assistance": {
+     "none": {
+      "accepted": 20,
+      "accepted_by_deadline": 20,
+      "total": 20
+     },
+     "ride": {
+      "accepted": 0,
+      "accepted_by_deadline": 0,
+      "total": 4
+     }
+    },
+    "civilian_cars": 10,
+    "civilian_cars_crossed": 10,
+    "civilian_clearance_s": 809,
+    "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+    "finished": true,
+    "full_acceptance_s": null,
+    "gridlock_s": null,
+    "mode": "synthetic",
+    "p50_accept_s": 577,
+    "p95_accept_s": null,
+    "persons": {
+     "accepted": 20,
+     "accepted_by_deadline": 20,
+     "total": 24
+    },
+    "persons_absent": 0,
+    "persons_crossed": 20,
+    "persons_in_requests": 4,
+    "persons_late": 0,
+    "persons_possibly_exposed": 0,
+    "requests_done": 0,
+    "requests_total": 4,
+    "reroutes": 0,
+    "scenario_id": "no-ride",
+    "scenario_sha256": "1c10d7657c72c9667ef09cac1a37a519e7ddac98af2840dfc180c1fea7f52a66",
+    "schema_version": 1,
+    "seed": 7,
+    "standing": {
+     "at_deadline": {
+      "accepted": 20,
+      "ride_incompatible": 4
+     },
+     "at_horizon": {
+      "accepted": 20,
+      "ride_incompatible": 4
+     }
+    },
+    "states": {
+     "accepted": 20,
+     "at_origin": 0,
+     "boarding": 0,
+     "transferring": 0,
+     "traveling": 0,
+     "unloading": 0,
+     "unresolved": 4,
+     "waiting": 0
+    },
+    "t_s": 1800,
+    "trips": 0,
+    "unresolved": {
+     "no_ride_available": 4
+    },
+    "vehicle_moves": 551
+   },
+   {
+    "background_vehicles": 0,
+    "background_vehicles_crossed": 0,
+    "by_assistance": {
+     "none": {
+      "accepted": 20,
+      "accepted_by_deadline": 20,
+      "total": 20
+     },
+     "ride": {
+      "accepted": 4,
+      "accepted_by_deadline": 4,
+      "total": 4
+     }
+    },
+    "civilian_cars": 10,
+    "civilian_cars_crossed": 10,
+    "civilian_clearance_s": 809,
+    "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+    "finished": true,
+    "full_acceptance_s": 869,
+    "gridlock_s": null,
+    "mode": "synthetic",
+    "p50_accept_s": 577,
+    "p95_accept_s": 869,
+    "persons": {
+     "accepted": 24,
+     "accepted_by_deadline": 24,
+     "total": 24
+    },
+    "persons_absent": 0,
+    "persons_crossed": 20,
+    "persons_in_requests": 4,
+    "persons_late": 0,
+    "persons_possibly_exposed": 0,
+    "requests_done": 4,
+    "requests_total": 4,
+    "reroutes": 0,
+    "scenario_id": "no-ride",
+    "scenario_sha256": "d40fb8ab743436fa0c97a8dab4b99916d755e1a5ec1eb5073b5ad19841e0f941",
+    "schema_version": 1,
+    "seed": 7,
+    "standing": {
+     "at_deadline": {
+      "accepted": 24
+     },
+     "at_horizon": {
+      "accepted": 24
+     }
+    },
+    "states": {
+     "accepted": 24,
+     "at_origin": 0,
+     "boarding": 0,
+     "transferring": 0,
+     "traveling": 0,
+     "unloading": 0,
+     "unresolved": 0,
+     "waiting": 0
+    },
+    "t_s": 1800,
+    "trips": 1,
+    "unresolved": {},
+    "vehicle_moves": 606
+   }
+  ],
+  "households": [
+   [
+    {
+     "building": 1,
+     "household": "care-residents",
+     "persons": [
+      {
+       "accepted_s": null,
+       "assistance": "ride",
+       "at_deadline": "ride_incompatible",
+       "at_horizon": "ride_incompatible",
+       "crossed_s": null,
+       "departed_s": null,
+       "destination": null,
+       "household": "care-residents",
+       "informed_s": null,
+       "last_state": "waiting",
+       "missed_deadline": true,
+       "person": "resident-1",
+       "possible_exposure": false,
+       "ready_s": 0,
+       "reason": "no_ride_available",
+       "request": "ride-1",
+       "state": "unresolved"
+      },
+      {
+       "accepted_s": null,
+       "assistance": "ride",
+       "at_deadline": "ride_incompatible",
+       "at_horizon": "ride_incompatible",
+       "crossed_s": null,
+       "departed_s": null,
+       "destination": null,
+       "household": "care-residents",
+       "informed_s": null,
+       "last_state": "waiting",
+       "missed_deadline": true,
+       "person": "resident-2",
+       "possible_exposure": false,
+       "ready_s": 0,
+       "reason": "no_ride_available",
+       "request": "ride-2",
+       "state": "unresolved"
+      },
+      {
+       "accepted_s": null,
+       "assistance": "ride",
+       "at_deadline": "ride_incompatible",
+       "at_horizon": "ride_incompatible",
+       "crossed_s": null,
+       "departed_s": null,
+       "destination": null,
+       "household": "care-residents",
+       "informed_s": null,
+       "last_state": "waiting",
+       "missed_deadline": true,
+       "person": "resident-3",
+       "possible_exposure": false,
+       "ready_s": 0,
+       "reason": "no_ride_available",
+       "request": "ride-3",
+       "state": "unresolved"
+      },
+      {
+       "accepted_s": null,
+       "assistance": "ride",
+       "at_deadline": "ride_incompatible",
+       "at_horizon": "ride_incompatible",
+       "crossed_s": null,
+       "departed_s": null,
+       "destination": null,
+       "household": "care-residents",
+       "informed_s": null,
+       "last_state": "waiting",
+       "missed_deadline": true,
+       "person": "resident-4",
+       "possible_exposure": false,
+       "ready_s": 0,
+       "reason": "no_ride_available",
+       "request": "ride-4",
+       "state": "unresolved"
+      }
+     ],
+     "vehicles": []
+    },
+    {
+     "building": 2,
+     "household": "family-0",
+     "persons": [
+      {
+       "accepted_s": 425,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 365,
+       "departed_s": 167.563,
+       "destination": "county-shelter",
+       "household": "family-0",
+       "informed_s": 21.654,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-0-a",
+       "possible_exposure": false,
+       "ready_s": 147.563,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 425,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 365,
+       "departed_s": 167.563,
+       "destination": "county-shelter",
+       "household": "family-0",
+       "informed_s": 21.654,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-0-b",
+       "possible_exposure": false,
+       "ready_s": 147.563,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-0/car0",
+       "path": [
+        {
+         "enter_s": 169,
+         "road": 5
+        },
+        {
+         "enter_s": 211,
+         "road": 2
+        },
+        {
+         "enter_s": 304,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-0-a",
+        "family-0-b"
+       ],
+       "vehicle": 0
+      }
+     ]
+    },
+    {
+     "building": 3,
+     "household": "family-1",
+     "persons": [
+      {
+       "accepted_s": 869,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 809,
+       "departed_s": 212.329,
+       "destination": "county-shelter",
+       "household": "family-1",
+       "informed_s": 12.863,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-1-a",
+       "possible_exposure": false,
+       "ready_s": 192.329,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 869,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 809,
+       "departed_s": 212.329,
+       "destination": "county-shelter",
+       "household": "family-1",
+       "informed_s": 12.863,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-1-b",
+       "possible_exposure": false,
+       "ready_s": 192.329,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-1/car0",
+       "path": [
+        {
+         "enter_s": 214,
+         "road": 5
+        },
+        {
+         "enter_s": 255,
+         "road": 2
+        },
+        {
+         "enter_s": 347,
+         "road": 1
+        },
+        {
+         "enter_s": 409,
+         "road": 4
+        },
+        {
+         "enter_s": 470,
+         "road": 0
+        },
+        {
+         "enter_s": 563,
+         "road": 3
+        },
+        {
+         "enter_s": 609,
+         "road": 5
+        },
+        {
+         "enter_s": 655,
+         "road": 2
+        },
+        {
+         "enter_s": 747,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-1-a",
+        "family-1-b"
+       ],
+       "vehicle": 1
+      }
+     ]
+    },
+    {
+     "building": 4,
+     "household": "family-2",
+     "persons": [
+      {
+       "accepted_s": 603,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 543,
+       "departed_s": 349.216,
+       "destination": "county-shelter",
+       "household": "family-2",
+       "informed_s": 27.983,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-2-a",
+       "possible_exposure": false,
+       "ready_s": 329.216,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 603,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 543,
+       "departed_s": 349.216,
+       "destination": "county-shelter",
+       "household": "family-2",
+       "informed_s": 27.983,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-2-b",
+       "possible_exposure": false,
+       "ready_s": 329.216,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-2/car0",
+       "path": [
+        {
+         "enter_s": 351,
+         "road": 5
+        },
+        {
+         "enter_s": 389,
+         "road": 2
+        },
+        {
+         "enter_s": 482,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-2-a",
+        "family-2-b"
+       ],
+       "vehicle": 7
+      }
+     ]
+    },
+    {
+     "building": 5,
+     "household": "family-3",
+     "persons": [
+      {
+       "accepted_s": 467,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 407,
+       "departed_s": 217.7,
+       "destination": "county-shelter",
+       "household": "family-3",
+       "informed_s": 37.309,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-3-a",
+       "possible_exposure": false,
+       "ready_s": 197.7,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 467,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 407,
+       "departed_s": 217.7,
+       "destination": "county-shelter",
+       "household": "family-3",
+       "informed_s": 37.309,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-3-b",
+       "possible_exposure": false,
+       "ready_s": 197.7,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-3/car0",
+       "path": [
+        {
+         "enter_s": 219,
+         "road": 5
+        },
+        {
+         "enter_s": 253,
+         "road": 2
+        },
+        {
+         "enter_s": 345,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-3-a",
+        "family-3-b"
+       ],
+       "vehicle": 2
+      }
+     ]
+    },
+    {
+     "building": 6,
+     "household": "family-4",
+     "persons": [
+      {
+       "accepted_s": 504,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 444,
+       "departed_s": 258.406,
+       "destination": "county-shelter",
+       "household": "family-4",
+       "informed_s": 3.117,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-4-a",
+       "possible_exposure": false,
+       "ready_s": 238.406,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 504,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 444,
+       "departed_s": 258.406,
+       "destination": "county-shelter",
+       "household": "family-4",
+       "informed_s": 3.117,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-4-b",
+       "possible_exposure": false,
+       "ready_s": 238.406,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-4/car0",
+       "path": [
+        {
+         "enter_s": 260,
+         "road": 5
+        },
+        {
+         "enter_s": 290,
+         "road": 2
+        },
+        {
+         "enter_s": 382,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-4-a",
+        "family-4-b"
+       ],
+       "vehicle": 4
+      }
+     ]
+    },
+    {
+     "building": 7,
+     "household": "family-5",
+     "persons": [
+      {
+       "accepted_s": 609,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 549,
+       "departed_s": 367.276,
+       "destination": "county-shelter",
+       "household": "family-5",
+       "informed_s": 34.054,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-5-a",
+       "possible_exposure": false,
+       "ready_s": 347.276,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 609,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 549,
+       "departed_s": 367.276,
+       "destination": "county-shelter",
+       "household": "family-5",
+       "informed_s": 34.054,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-5-b",
+       "possible_exposure": false,
+       "ready_s": 347.276,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-5/car0",
+       "path": [
+        {
+         "enter_s": 369,
+         "road": 5
+        },
+        {
+         "enter_s": 395,
+         "road": 2
+        },
+        {
+         "enter_s": 487,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-5-a",
+        "family-5-b"
+       ],
+       "vehicle": 8
+      }
+     ]
+    },
+    {
+     "building": 8,
+     "household": "family-6",
+     "persons": [
+      {
+       "accepted_s": 473,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 413,
+       "departed_s": 236.439,
+       "destination": "county-shelter",
+       "household": "family-6",
+       "informed_s": 13.46,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-6-a",
+       "possible_exposure": false,
+       "ready_s": 216.439,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 473,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 413,
+       "departed_s": 236.439,
+       "destination": "county-shelter",
+       "household": "family-6",
+       "informed_s": 13.46,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-6-b",
+       "possible_exposure": false,
+       "ready_s": 216.439,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-6/car0",
+       "path": [
+        {
+         "enter_s": 238,
+         "road": 5
+        },
+        {
+         "enter_s": 259,
+         "road": 2
+        },
+        {
+         "enter_s": 352,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-6-a",
+        "family-6-b"
+       ],
+       "vehicle": 3
+      }
+     ]
+    },
+    {
+     "building": 9,
+     "household": "family-7",
+     "persons": [
+      {
+       "accepted_s": 577,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 517,
+       "departed_s": 344.717,
+       "destination": "county-shelter",
+       "household": "family-7",
+       "informed_s": 37.41,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-7-a",
+       "possible_exposure": false,
+       "ready_s": 324.717,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 577,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 517,
+       "departed_s": 344.717,
+       "destination": "county-shelter",
+       "household": "family-7",
+       "informed_s": 37.41,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-7-b",
+       "possible_exposure": false,
+       "ready_s": 324.717,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-7/car0",
+       "path": [
+        {
+         "enter_s": 346,
+         "road": 5
+        },
+        {
+         "enter_s": 363,
+         "road": 2
+        },
+        {
+         "enter_s": 456,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-7-a",
+        "family-7-b"
+       ],
+       "vehicle": 6
+      }
+     ]
+    },
+    {
+     "building": 10,
+     "household": "family-8",
+     "persons": [
+      {
+       "accepted_s": 615,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 555,
+       "departed_s": 386.531,
+       "destination": "county-shelter",
+       "household": "family-8",
+       "informed_s": 7.618,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-8-a",
+       "possible_exposure": false,
+       "ready_s": 366.531,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 615,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 555,
+       "departed_s": 386.531,
+       "destination": "county-shelter",
+       "household": "family-8",
+       "informed_s": 7.618,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-8-b",
+       "possible_exposure": false,
+       "ready_s": 366.531,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-8/car0",
+       "path": [
+        {
+         "enter_s": 388,
+         "road": 5
+        },
+        {
+         "enter_s": 401,
+         "road": 2
+        },
+        {
+         "enter_s": 493,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-8-a",
+        "family-8-b"
+       ],
+       "vehicle": 9
+      }
+     ]
+    },
+    {
+     "building": 11,
+     "household": "family-9",
+     "persons": [
+      {
+       "accepted_s": 517,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 457,
+       "departed_s": 292.19,
+       "destination": "county-shelter",
+       "household": "family-9",
+       "informed_s": 12.461,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-9-a",
+       "possible_exposure": false,
+       "ready_s": 272.19,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 517,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 457,
+       "departed_s": 292.19,
+       "destination": "county-shelter",
+       "household": "family-9",
+       "informed_s": 12.461,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-9-b",
+       "possible_exposure": false,
+       "ready_s": 272.19,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-9/car0",
+       "path": [
+        {
+         "enter_s": 294,
+         "road": 5
+        },
+        {
+         "enter_s": 303,
+         "road": 2
+        },
+        {
+         "enter_s": 395,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-9-a",
+        "family-9-b"
+       ],
+       "vehicle": 5
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "building": 1,
+     "household": "care-residents",
+     "persons": [
+      {
+       "accepted_s": 641,
+       "assistance": "ride",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": null,
+       "departed_s": 412,
+       "destination": "county-shelter",
+       "household": "care-residents",
+       "informed_s": null,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "resident-1",
+       "possible_exposure": false,
+       "ready_s": 0,
+       "reason": "unloaded",
+       "request": "ride-1",
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 641,
+       "assistance": "ride",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": null,
+       "departed_s": 412,
+       "destination": "county-shelter",
+       "household": "care-residents",
+       "informed_s": null,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "resident-2",
+       "possible_exposure": false,
+       "ready_s": 0,
+       "reason": "unloaded",
+       "request": "ride-2",
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 641,
+       "assistance": "ride",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": null,
+       "departed_s": 412,
+       "destination": "county-shelter",
+       "household": "care-residents",
+       "informed_s": null,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "resident-3",
+       "possible_exposure": false,
+       "ready_s": 0,
+       "reason": "unloaded",
+       "request": "ride-3",
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 641,
+       "assistance": "ride",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": null,
+       "departed_s": 412,
+       "destination": "county-shelter",
+       "household": "care-residents",
+       "informed_s": null,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "resident-4",
+       "possible_exposure": false,
+       "ready_s": 0,
+       "reason": "unloaded",
+       "request": "ride-4",
+       "state": "accepted"
+      }
+     ],
+     "vehicles": []
+    },
+    {
+     "building": 2,
+     "household": "family-0",
+     "persons": [
+      {
+       "accepted_s": 425,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 365,
+       "departed_s": 167.563,
+       "destination": "county-shelter",
+       "household": "family-0",
+       "informed_s": 21.654,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-0-a",
+       "possible_exposure": false,
+       "ready_s": 147.563,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 425,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 365,
+       "departed_s": 167.563,
+       "destination": "county-shelter",
+       "household": "family-0",
+       "informed_s": 21.654,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-0-b",
+       "possible_exposure": false,
+       "ready_s": 147.563,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-0/car0",
+       "path": [
+        {
+         "enter_s": 304,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-0-a",
+        "family-0-b"
+       ],
+       "vehicle": 0
+      }
+     ]
+    },
+    {
+     "building": 3,
+     "household": "family-1",
+     "persons": [
+      {
+       "accepted_s": 869,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 809,
+       "departed_s": 212.329,
+       "destination": "county-shelter",
+       "household": "family-1",
+       "informed_s": 12.863,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-1-a",
+       "possible_exposure": false,
+       "ready_s": 192.329,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 869,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 809,
+       "departed_s": 212.329,
+       "destination": "county-shelter",
+       "household": "family-1",
+       "informed_s": 12.863,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-1-b",
+       "possible_exposure": false,
+       "ready_s": 192.329,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-1/car0",
+       "path": [
+        {
+         "enter_s": 347,
+         "road": 1
+        },
+        {
+         "enter_s": 409,
+         "road": 4
+        },
+        {
+         "enter_s": 470,
+         "road": 0
+        },
+        {
+         "enter_s": 563,
+         "road": 3
+        },
+        {
+         "enter_s": 609,
+         "road": 5
+        },
+        {
+         "enter_s": 655,
+         "road": 2
+        },
+        {
+         "enter_s": 747,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-1-a",
+        "family-1-b"
+       ],
+       "vehicle": 1
+      }
+     ]
+    },
+    {
+     "building": 4,
+     "household": "family-2",
+     "persons": [
+      {
+       "accepted_s": 603,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 543,
+       "departed_s": 349.216,
+       "destination": "county-shelter",
+       "household": "family-2",
+       "informed_s": 27.983,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-2-a",
+       "possible_exposure": false,
+       "ready_s": 329.216,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 603,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 543,
+       "departed_s": 349.216,
+       "destination": "county-shelter",
+       "household": "family-2",
+       "informed_s": 27.983,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-2-b",
+       "possible_exposure": false,
+       "ready_s": 329.216,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-2/car0",
+       "path": [
+        {
+         "enter_s": 351,
+         "road": 5
+        },
+        {
+         "enter_s": 389,
+         "road": 2
+        },
+        {
+         "enter_s": 482,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-2-a",
+        "family-2-b"
+       ],
+       "vehicle": 8
+      }
+     ]
+    },
+    {
+     "building": 5,
+     "household": "family-3",
+     "persons": [
+      {
+       "accepted_s": 467,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 407,
+       "departed_s": 217.7,
+       "destination": "county-shelter",
+       "household": "family-3",
+       "informed_s": 37.309,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-3-a",
+       "possible_exposure": false,
+       "ready_s": 197.7,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 467,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 407,
+       "departed_s": 217.7,
+       "destination": "county-shelter",
+       "household": "family-3",
+       "informed_s": 37.309,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-3-b",
+       "possible_exposure": false,
+       "ready_s": 197.7,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-3/car0",
+       "path": [
+        {
+         "enter_s": 345,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-3-a",
+        "family-3-b"
+       ],
+       "vehicle": 2
+      }
+     ]
+    },
+    {
+     "building": 6,
+     "household": "family-4",
+     "persons": [
+      {
+       "accepted_s": 504,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 444,
+       "departed_s": 258.406,
+       "destination": "county-shelter",
+       "household": "family-4",
+       "informed_s": 3.117,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-4-a",
+       "possible_exposure": false,
+       "ready_s": 238.406,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 504,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 444,
+       "departed_s": 258.406,
+       "destination": "county-shelter",
+       "household": "family-4",
+       "informed_s": 3.117,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-4-b",
+       "possible_exposure": false,
+       "ready_s": 238.406,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-4/car0",
+       "path": [
+        {
+         "enter_s": 382,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-4-a",
+        "family-4-b"
+       ],
+       "vehicle": 4
+      }
+     ]
+    },
+    {
+     "building": 7,
+     "household": "family-5",
+     "persons": [
+      {
+       "accepted_s": 609,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 549,
+       "departed_s": 367.276,
+       "destination": "county-shelter",
+       "household": "family-5",
+       "informed_s": 34.054,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-5-a",
+       "possible_exposure": false,
+       "ready_s": 347.276,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 609,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 549,
+       "departed_s": 367.276,
+       "destination": "county-shelter",
+       "household": "family-5",
+       "informed_s": 34.054,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-5-b",
+       "possible_exposure": false,
+       "ready_s": 347.276,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-5/car0",
+       "path": [
+        {
+         "enter_s": 369,
+         "road": 5
+        },
+        {
+         "enter_s": 395,
+         "road": 2
+        },
+        {
+         "enter_s": 487,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-5-a",
+        "family-5-b"
+       ],
+       "vehicle": 9
+      }
+     ]
+    },
+    {
+     "building": 8,
+     "household": "family-6",
+     "persons": [
+      {
+       "accepted_s": 473,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 413,
+       "departed_s": 236.439,
+       "destination": "county-shelter",
+       "household": "family-6",
+       "informed_s": 13.46,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-6-a",
+       "possible_exposure": false,
+       "ready_s": 216.439,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 473,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 413,
+       "departed_s": 236.439,
+       "destination": "county-shelter",
+       "household": "family-6",
+       "informed_s": 13.46,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-6-b",
+       "possible_exposure": false,
+       "ready_s": 216.439,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-6/car0",
+       "path": [
+        {
+         "enter_s": 352,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-6-a",
+        "family-6-b"
+       ],
+       "vehicle": 3
+      }
+     ]
+    },
+    {
+     "building": 9,
+     "household": "family-7",
+     "persons": [
+      {
+       "accepted_s": 577,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 517,
+       "departed_s": 344.717,
+       "destination": "county-shelter",
+       "household": "family-7",
+       "informed_s": 37.41,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-7-a",
+       "possible_exposure": false,
+       "ready_s": 324.717,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 577,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 517,
+       "departed_s": 344.717,
+       "destination": "county-shelter",
+       "household": "family-7",
+       "informed_s": 37.41,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-7-b",
+       "possible_exposure": false,
+       "ready_s": 324.717,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-7/car0",
+       "path": [
+        {
+         "enter_s": 346,
+         "road": 5
+        },
+        {
+         "enter_s": 363,
+         "road": 2
+        },
+        {
+         "enter_s": 456,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-7-a",
+        "family-7-b"
+       ],
+       "vehicle": 7
+      }
+     ]
+    },
+    {
+     "building": 10,
+     "household": "family-8",
+     "persons": [
+      {
+       "accepted_s": 615,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 555,
+       "departed_s": 386.531,
+       "destination": "county-shelter",
+       "household": "family-8",
+       "informed_s": 7.618,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-8-a",
+       "possible_exposure": false,
+       "ready_s": 366.531,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 615,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 555,
+       "departed_s": 386.531,
+       "destination": "county-shelter",
+       "household": "family-8",
+       "informed_s": 7.618,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-8-b",
+       "possible_exposure": false,
+       "ready_s": 366.531,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-8/car0",
+       "path": [
+        {
+         "enter_s": 388,
+         "road": 5
+        },
+        {
+         "enter_s": 401,
+         "road": 2
+        },
+        {
+         "enter_s": 493,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-8-a",
+        "family-8-b"
+       ],
+       "vehicle": 10
+      }
+     ]
+    },
+    {
+     "building": 11,
+     "household": "family-9",
+     "persons": [
+      {
+       "accepted_s": 517,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 457,
+       "departed_s": 292.19,
+       "destination": "county-shelter",
+       "household": "family-9",
+       "informed_s": 12.461,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-9-a",
+       "possible_exposure": false,
+       "ready_s": 272.19,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      },
+      {
+       "accepted_s": 517,
+       "assistance": "none",
+       "at_deadline": "accepted",
+       "at_horizon": "accepted",
+       "crossed_s": 457,
+       "departed_s": 292.19,
+       "destination": "county-shelter",
+       "household": "family-9",
+       "informed_s": 12.461,
+       "last_state": "accepted",
+       "missed_deadline": false,
+       "person": "family-9-b",
+       "possible_exposure": false,
+       "ready_s": 272.19,
+       "reason": "unloaded",
+       "request": null,
+       "state": "accepted"
+      }
+     ],
+     "vehicles": [
+      {
+       "name": "family-9/car0",
+       "path": [
+        {
+         "enter_s": 303,
+         "road": 2
+        },
+        {
+         "enter_s": 395,
+         "road": 1
+        }
+       ],
+       "riders": [
+        "family-9-a",
+        "family-9-b"
+       ],
+       "vehicle": 5
+      }
+     ]
+    }
+   ]
+  ]
+ }
+}

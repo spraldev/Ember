@@ -1,0 +1,719 @@
+{
+  "request": {
+    "scenario": "scenario-mock-1"
+  },
+  "response": {
+    "background": [],
+    "behavior": {
+      "assumption_id": "FICTION-no-ride",
+      "background_scale": 1.0,
+      "boarding_s": 20.0,
+      "channels": [
+        {
+          "channel": "cellular",
+          "delay": {
+            "max_s": 60.0,
+            "min_s": 0.0,
+            "mode_s": 10.0
+          },
+          "p_act": 1.0,
+          "p_comprehend": 1.0,
+          "p_receive": 1.0
+        }
+      ],
+      "decision": {
+        "max_s": 180.0,
+        "min_s": 0.0,
+        "mode_s": 60.0
+      },
+      "enabled_kinds": [
+        "warning",
+        "order"
+      ],
+      "preparation": {
+        "max_s": 300.0,
+        "min_s": 30.0,
+        "mode_s": 120.0
+      },
+      "second_vehicle": {
+        "max_s": 0.0,
+        "min_s": 0.0,
+        "mode_s": 0.0
+      }
+    },
+    "building": [
+      {
+        "entrance": "junction-west",
+        "id": "bus-yard",
+        "offset_m": 100.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 500.0,
+        "y_m": 20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "care-home",
+        "offset_m": 100.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 100.0,
+        "y_m": 20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "house-0",
+        "offset_m": 60.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 60.0,
+        "y_m": -20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "house-1",
+        "offset_m": 110.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 110.0,
+        "y_m": -20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "house-2",
+        "offset_m": 160.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 160.0,
+        "y_m": -20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "house-3",
+        "offset_m": 210.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 210.0,
+        "y_m": -20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "house-4",
+        "offset_m": 260.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 260.0,
+        "y_m": -20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "house-5",
+        "offset_m": 310.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 310.0,
+        "y_m": -20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "house-6",
+        "offset_m": 360.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 360.0,
+        "y_m": -20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "house-7",
+        "offset_m": 410.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 410.0,
+        "y_m": -20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "house-8",
+        "offset_m": 460.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 460.0,
+        "y_m": -20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "west-junction",
+        "id": "house-9",
+        "offset_m": 510.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 510.0,
+        "y_m": -20.0,
+        "zone": "Z"
+      },
+      {
+        "entrance": "east-safe",
+        "id": "shelter",
+        "offset_m": 400.0,
+        "units": 1,
+        "weight": 1.0,
+        "x_m": 2200.0,
+        "y_m": 20.0,
+        "zone": "Z"
+      }
+    ],
+    "contract": [],
+    "contraflow": [],
+    "crew": [],
+    "cue": [
+      {
+        "available_s": 0,
+        "channel": "cellular",
+        "id": "order-1",
+        "issued_s": 0,
+        "kind": "order",
+        "source": "fictional",
+        "zone": "Z"
+      }
+    ],
+    "destination": [
+      {
+        "capacity_by_type": {},
+        "id": "county-shelter",
+        "name": "Fictional shelter",
+        "open_intervals": [],
+        "site": "shelter",
+        "unload_s": 60
+      }
+    ],
+    "dispatch": {
+      "local_search_moves": 100,
+      "replan_s": 60,
+      "return_to_depot": false,
+      "single_pickup": false,
+      "travel": []
+    },
+    "disruption": [],
+    "edge": [
+      {
+        "classes": [
+          "car",
+          "van",
+          "bus",
+          "emergency"
+        ],
+        "from": "east",
+        "id": "east-junction",
+        "jam_pcu_per_m_lane": 0.14,
+        "lanes": 1,
+        "length_m": 1200.0,
+        "name": "Valley Road",
+        "polyline": [],
+        "q_pcu_h_lane": 1800.0,
+        "to": "junction",
+        "v_mps": 13.0,
+        "w_mps": 5.0
+      },
+      {
+        "classes": [
+          "car",
+          "van",
+          "bus",
+          "emergency"
+        ],
+        "from": "east",
+        "id": "east-safe",
+        "jam_pcu_per_m_lane": 0.14,
+        "lanes": 1,
+        "length_m": 800.0,
+        "name": "Valley Road",
+        "polyline": [],
+        "q_pcu_h_lane": 1800.0,
+        "to": "safe",
+        "v_mps": 13.0,
+        "w_mps": 5.0
+      },
+      {
+        "classes": [
+          "car",
+          "van",
+          "bus",
+          "emergency"
+        ],
+        "from": "junction",
+        "id": "junction-east",
+        "jam_pcu_per_m_lane": 0.14,
+        "lanes": 1,
+        "length_m": 1200.0,
+        "name": "Valley Road",
+        "polyline": [],
+        "q_pcu_h_lane": 1800.0,
+        "to": "east",
+        "v_mps": 13.0,
+        "w_mps": 5.0
+      },
+      {
+        "classes": [
+          "car",
+          "van",
+          "bus",
+          "emergency"
+        ],
+        "from": "junction",
+        "id": "junction-west",
+        "jam_pcu_per_m_lane": 0.14,
+        "lanes": 1,
+        "length_m": 600.0,
+        "name": "Valley Road",
+        "polyline": [],
+        "q_pcu_h_lane": 1800.0,
+        "to": "west",
+        "v_mps": 13.0,
+        "w_mps": 5.0
+      },
+      {
+        "classes": [
+          "car",
+          "van",
+          "bus",
+          "emergency"
+        ],
+        "from": "safe",
+        "id": "safe-east",
+        "jam_pcu_per_m_lane": 0.14,
+        "lanes": 1,
+        "length_m": 800.0,
+        "name": "Valley Road",
+        "polyline": [],
+        "q_pcu_h_lane": 1800.0,
+        "to": "east",
+        "v_mps": 13.0,
+        "w_mps": 5.0
+      },
+      {
+        "classes": [
+          "car",
+          "van",
+          "bus",
+          "emergency"
+        ],
+        "from": "west",
+        "id": "west-junction",
+        "jam_pcu_per_m_lane": 0.14,
+        "lanes": 1,
+        "length_m": 600.0,
+        "name": "Valley Road",
+        "polyline": [],
+        "q_pcu_h_lane": 1800.0,
+        "to": "junction",
+        "v_mps": 13.0,
+        "w_mps": 5.0
+      }
+    ],
+    "hazard": [],
+    "hazard_rule": [],
+    "household": [
+      {
+        "building": "care-home",
+        "drivers": 0,
+        "id": "care-residents",
+        "policy": "await_ride",
+        "ready_s": 0,
+        "vehicles": 0,
+        "vehicles_used": 1
+      },
+      {
+        "building": "house-0",
+        "drivers": 1,
+        "id": "family-0",
+        "policy": "self_drive",
+        "vehicles": 1,
+        "vehicles_used": 1
+      },
+      {
+        "building": "house-1",
+        "drivers": 1,
+        "id": "family-1",
+        "policy": "self_drive",
+        "vehicles": 1,
+        "vehicles_used": 1
+      },
+      {
+        "building": "house-2",
+        "drivers": 1,
+        "id": "family-2",
+        "policy": "self_drive",
+        "vehicles": 1,
+        "vehicles_used": 1
+      },
+      {
+        "building": "house-3",
+        "drivers": 1,
+        "id": "family-3",
+        "policy": "self_drive",
+        "vehicles": 1,
+        "vehicles_used": 1
+      },
+      {
+        "building": "house-4",
+        "drivers": 1,
+        "id": "family-4",
+        "policy": "self_drive",
+        "vehicles": 1,
+        "vehicles_used": 1
+      },
+      {
+        "building": "house-5",
+        "drivers": 1,
+        "id": "family-5",
+        "policy": "self_drive",
+        "vehicles": 1,
+        "vehicles_used": 1
+      },
+      {
+        "building": "house-6",
+        "drivers": 1,
+        "id": "family-6",
+        "policy": "self_drive",
+        "vehicles": 1,
+        "vehicles_used": 1
+      },
+      {
+        "building": "house-7",
+        "drivers": 1,
+        "id": "family-7",
+        "policy": "self_drive",
+        "vehicles": 1,
+        "vehicles_used": 1
+      },
+      {
+        "building": "house-8",
+        "drivers": 1,
+        "id": "family-8",
+        "policy": "self_drive",
+        "vehicles": 1,
+        "vehicles_used": 1
+      },
+      {
+        "building": "house-9",
+        "drivers": 1,
+        "id": "family-9",
+        "policy": "self_drive",
+        "vehicles": 1,
+        "vehicles_used": 1
+      }
+    ],
+    "intervention": [],
+    "junction": [],
+    "movement": [],
+    "node": [
+      {
+        "id": "east",
+        "x_m": 1800.0,
+        "y_m": 0.0
+      },
+      {
+        "id": "junction",
+        "x_m": 600.0,
+        "y_m": 0.0
+      },
+      {
+        "id": "safe",
+        "x_m": 2600.0,
+        "y_m": 0.0
+      },
+      {
+        "id": "west",
+        "x_m": 0.0,
+        "y_m": 0.0
+      }
+    ],
+    "outage": [],
+    "person": [
+      {
+        "assistance": "none",
+        "household": "family-0",
+        "id": "family-0-a",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-0",
+        "id": "family-0-b",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-1",
+        "id": "family-1-a",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-1",
+        "id": "family-1-b",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-2",
+        "id": "family-2-a",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-2",
+        "id": "family-2-b",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-3",
+        "id": "family-3-a",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-3",
+        "id": "family-3-b",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-4",
+        "id": "family-4-a",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-4",
+        "id": "family-4-b",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-5",
+        "id": "family-5-a",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-5",
+        "id": "family-5-b",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-6",
+        "id": "family-6-a",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-6",
+        "id": "family-6-b",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-7",
+        "id": "family-7-a",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-7",
+        "id": "family-7-b",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-8",
+        "id": "family-8-a",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-8",
+        "id": "family-8-b",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-9",
+        "id": "family-9-a",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "none",
+        "household": "family-9",
+        "id": "family-9-b",
+        "kind": "resident",
+        "present": true
+      },
+      {
+        "assistance": "ride",
+        "household": "care-residents",
+        "id": "resident-1",
+        "kind": "institutional",
+        "present": true
+      },
+      {
+        "assistance": "ride",
+        "household": "care-residents",
+        "id": "resident-2",
+        "kind": "institutional",
+        "present": true
+      },
+      {
+        "assistance": "ride",
+        "household": "care-residents",
+        "id": "resident-3",
+        "kind": "institutional",
+        "present": true
+      },
+      {
+        "assistance": "ride",
+        "household": "care-residents",
+        "id": "resident-4",
+        "kind": "institutional",
+        "present": true
+      }
+    ],
+    "plan": [],
+    "portal": [
+      {
+        "edge": "east-safe",
+        "id": "town-line",
+        "receiving_id": "county-shelter",
+        "service_pcu_h": 900.0
+      }
+    ],
+    "provider": [
+      {
+        "aliases": [],
+        "id": "community-transport",
+        "name": "Community transport (fictional, no vehicle assigned)"
+      }
+    ],
+    "request": [
+      {
+        "board_s": 60,
+        "earliest_s": 0,
+        "eligible_destinations": [
+          "county-shelter"
+        ],
+        "id": "ride-1",
+        "latest_arrival_s": 1500,
+        "party": [
+          "resident-1"
+        ],
+        "pickup": "care-home",
+        "unload_s": 60
+      },
+      {
+        "board_s": 60,
+        "earliest_s": 0,
+        "eligible_destinations": [
+          "county-shelter"
+        ],
+        "id": "ride-2",
+        "latest_arrival_s": 1500,
+        "party": [
+          "resident-2"
+        ],
+        "pickup": "care-home",
+        "unload_s": 60
+      },
+      {
+        "board_s": 60,
+        "earliest_s": 0,
+        "eligible_destinations": [
+          "county-shelter"
+        ],
+        "id": "ride-3",
+        "latest_arrival_s": 1500,
+        "party": [
+          "resident-3"
+        ],
+        "pickup": "care-home",
+        "unload_s": 60
+      },
+      {
+        "board_s": 60,
+        "earliest_s": 0,
+        "eligible_destinations": [
+          "county-shelter"
+        ],
+        "id": "ride-4",
+        "latest_arrival_s": 1500,
+        "party": [
+          "resident-4"
+        ],
+        "pickup": "care-home",
+        "unload_s": 60
+      }
+    ],
+    "routing": {
+      "compliance": 0.5,
+      "cooldown_s": 600,
+      "hysteresis": 0.1,
+      "information_lag_s": 300,
+      "update_s": 300
+    },
+    "run": {
+      "crs": "local",
+      "deadline_s": 1500,
+      "epoch": "2025-01-07T09:00:00-08:00",
+      "horizon_s": 1800,
+      "id": "no-ride",
+      "mode": "synthetic",
+      "seed": 7,
+      "tick_ms": 1000,
+      "title": "Every car gets out; four people do not"
+    },
+    "schema_version": 1,
+    "signal": [],
+    "turn_ban": [],
+    "vehicle": [],
+    "zone": [
+      {
+        "geometry": [],
+        "id": "Z",
+        "name": "Fictional canyon",
+        "portals": [],
+        "release_offset_s": 0
+      }
+    ]
+  }
+}

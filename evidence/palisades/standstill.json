@@ -1,0 +1,1359 @@
+{
+ "command": "cargo run --release -p lco-engine --example standstill locked/palisades C 11   (inside source-r1.tar.gz)",
+ "note": "Arm C to 24:00. No ordinary traffic enters after 16:00. A diagnosis made after scoring; nothing was changed because of it.",
+ "runs": [
+  {
+   "arm": "C",
+   "cars": 6134,
+   "cars_crossed": 3745,
+   "crossed": 5621,
+   "gridlock_s": null,
+   "seed": 2000,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5590,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5578,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 3,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8324,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2284,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 13505,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 4892,
+     "still_for_an_hour": 0,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 18930,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5132,
+     "still_for_an_hour": 8154,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 24469,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5577,
+     "still_for_an_hour": 14880,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 29799,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5621,
+     "still_for_an_hour": 20526,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 27427,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5621,
+     "still_for_an_hour": 26427,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 27375,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5621,
+     "still_for_an_hour": 27247,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 27408,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5621,
+     "still_for_an_hour": 27266,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 27421,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5621,
+     "still_for_an_hour": 27289,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 27438,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5621,
+     "still_for_an_hour": 27309,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 27459,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5621,
+     "still_for_an_hour": 27323,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 27472,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5621,
+     "still_for_an_hour": 27345,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 122,
+    "decided_to_stay": 863,
+    "horizon_reached": 3341,
+    "never_informed": 574,
+    "no_ride_available": 1614,
+    "no_route": 180
+   }
+  },
+  {
+   "arm": "C",
+   "cars": 6121,
+   "cars_crossed": 5700,
+   "crossed": 8460,
+   "gridlock_s": null,
+   "seed": 2001,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5512,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5405,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8238,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2098,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 9584,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 6071,
+     "still_for_an_hour": 0,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 9746,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 7623,
+     "still_for_an_hour": 0,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 13363,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8434,
+     "still_for_an_hour": 2487,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 19636,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8460,
+     "still_for_an_hour": 8794,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 17010,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8460,
+     "still_for_an_hour": 15397,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 16700,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8460,
+     "still_for_an_hour": 16522,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 16658,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8460,
+     "still_for_an_hour": 16534,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 16670,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8460,
+     "still_for_an_hour": 16544,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 16676,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8460,
+     "still_for_an_hour": 16555,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 16689,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8460,
+     "still_for_an_hour": 16561,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 16706,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8460,
+     "still_for_an_hour": 16573,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 82,
+    "decided_to_stay": 902,
+    "horizon_reached": 479,
+    "never_informed": 606,
+    "no_ride_available": 1613,
+    "no_route": 173
+   }
+  },
+  {
+   "arm": "C",
+   "cars": 6116,
+   "cars_crossed": 5426,
+   "crossed": 8088,
+   "gridlock_s": null,
+   "seed": 2002,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5498,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5361,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 3,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8530,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2004,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 10102,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 6142,
+     "still_for_an_hour": 0,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 11279,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 7426,
+     "still_for_an_hour": 281,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 16787,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 7994,
+     "still_for_an_hour": 5098,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 22319,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8088,
+     "still_for_an_hour": 12104,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 19826,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8088,
+     "still_for_an_hour": 18322,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 19629,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8088,
+     "still_for_an_hour": 19496,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 19638,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8088,
+     "still_for_an_hour": 19512,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 19654,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8088,
+     "still_for_an_hour": 19521,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 19671,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8088,
+     "still_for_an_hour": 19535,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 19693,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8088,
+     "still_for_an_hour": 19554,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 19710,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8088,
+     "still_for_an_hour": 19579,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 116,
+    "decided_to_stay": 899,
+    "horizon_reached": 846,
+    "never_informed": 578,
+    "no_ride_available": 1610,
+    "no_route": 178
+   }
+  },
+  {
+   "arm": "C",
+   "cars": 6140,
+   "cars_crossed": 4152,
+   "crossed": 6292,
+   "gridlock_s": null,
+   "seed": 2003,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5313,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5463,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 5,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8512,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2085,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 12439,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 5506,
+     "still_for_an_hour": 0,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 17516,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5787,
+     "still_for_an_hour": 6364,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 23425,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6252,
+     "still_for_an_hour": 13102,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 28680,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6292,
+     "still_for_an_hour": 19515,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 26310,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6292,
+     "still_for_an_hour": 25122,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 26099,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6292,
+     "still_for_an_hour": 25960,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 26112,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6292,
+     "still_for_an_hour": 25985,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 26126,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6292,
+     "still_for_an_hour": 25999,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 26139,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6292,
+     "still_for_an_hour": 26009,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 26154,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6292,
+     "still_for_an_hour": 26019,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 26168,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6292,
+     "still_for_an_hour": 26037,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 89,
+    "decided_to_stay": 896,
+    "horizon_reached": 2714,
+    "never_informed": 560,
+    "no_ride_available": 1616,
+    "no_route": 148
+   }
+  },
+  {
+   "arm": "C",
+   "cars": 6136,
+   "cars_crossed": 5773,
+   "crossed": 8603,
+   "gridlock_s": null,
+   "seed": 2004,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5445,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5437,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 10,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8672,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2155,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 10184,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 6356,
+     "still_for_an_hour": 0,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 9692,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 7554,
+     "still_for_an_hour": 0,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 11225,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8480,
+     "still_for_an_hour": 841,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 15922,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8603,
+     "still_for_an_hour": 6290,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 13899,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8603,
+     "still_for_an_hour": 11113,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 13430,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8603,
+     "still_for_an_hour": 12976,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 13164,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8603,
+     "still_for_an_hour": 13028,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 13178,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8603,
+     "still_for_an_hour": 13046,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 13188,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8603,
+     "still_for_an_hour": 13061,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 13201,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8603,
+     "still_for_an_hour": 13075,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 13218,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8603,
+     "still_for_an_hour": 13085,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 112,
+    "decided_to_stay": 856,
+    "horizon_reached": 386,
+    "never_informed": 578,
+    "no_ride_available": 1618,
+    "no_route": 162
+   }
+  },
+  {
+   "arm": "C",
+   "cars": 6134,
+   "cars_crossed": 4573,
+   "crossed": 6874,
+   "gridlock_s": null,
+   "seed": 2005,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5341,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5388,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8259,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2169,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 11428,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 6004,
+     "still_for_an_hour": 0,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 15632,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6336,
+     "still_for_an_hour": 3871,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 21142,
+     "of_those_on_blocked_roads": 35,
+     "residents_out": 6824,
+     "still_for_an_hour": 11103,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 26382,
+     "of_those_on_blocked_roads": 35,
+     "residents_out": 6874,
+     "still_for_an_hour": 17431,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 24151,
+     "of_those_on_blocked_roads": 35,
+     "residents_out": 6874,
+     "still_for_an_hour": 22957,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 23935,
+     "of_those_on_blocked_roads": 35,
+     "residents_out": 6874,
+     "still_for_an_hour": 23805,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 23954,
+     "of_those_on_blocked_roads": 35,
+     "residents_out": 6874,
+     "still_for_an_hour": 23821,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 23968,
+     "of_those_on_blocked_roads": 35,
+     "residents_out": 6874,
+     "still_for_an_hour": 23838,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 23987,
+     "of_those_on_blocked_roads": 35,
+     "residents_out": 6874,
+     "still_for_an_hour": 23856,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 24005,
+     "of_those_on_blocked_roads": 35,
+     "residents_out": 6874,
+     "still_for_an_hour": 23873,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 24027,
+     "of_those_on_blocked_roads": 35,
+     "residents_out": 6874,
+     "still_for_an_hour": 23892,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 99,
+    "decided_to_stay": 873,
+    "horizon_reached": 2098,
+    "never_informed": 585,
+    "no_ride_available": 1603,
+    "no_route": 183
+   }
+  },
+  {
+   "arm": "C",
+   "cars": 6140,
+   "cars_crossed": 5435,
+   "crossed": 8066,
+   "gridlock_s": null,
+   "seed": 2006,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5450,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5406,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 3,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8442,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2034,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 10906,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 5740,
+     "still_for_an_hour": 0,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 10810,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 7381,
+     "still_for_an_hour": 0,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 15250,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8013,
+     "still_for_an_hour": 3248,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 20837,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8066,
+     "still_for_an_hour": 10574,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 18668,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8066,
+     "still_for_an_hour": 16805,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 18350,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8066,
+     "still_for_an_hour": 18003,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 18141,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8066,
+     "still_for_an_hour": 18016,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 18149,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8066,
+     "still_for_an_hour": 18026,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 18168,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8066,
+     "still_for_an_hour": 18035,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 18184,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8066,
+     "still_for_an_hour": 18050,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 18191,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8066,
+     "still_for_an_hour": 18066,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 106,
+    "decided_to_stay": 881,
+    "horizon_reached": 832,
+    "never_informed": 611,
+    "no_ride_available": 1613,
+    "no_route": 206
+   }
+  },
+  {
+   "arm": "C",
+   "cars": 6116,
+   "cars_crossed": 4575,
+   "crossed": 6813,
+   "gridlock_s": null,
+   "seed": 2007,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5345,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5373,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 1,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8593,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2085,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 13257,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 5220,
+     "still_for_an_hour": 335,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 16958,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 6305,
+     "still_for_an_hour": 5170,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 22419,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 6793,
+     "still_for_an_hour": 13268,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 28046,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 6813,
+     "still_for_an_hour": 18960,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 26223,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 6813,
+     "still_for_an_hour": 25046,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 26238,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 6813,
+     "still_for_an_hour": 26109,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 26254,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 6813,
+     "still_for_an_hour": 26124,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 26281,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 6813,
+     "still_for_an_hour": 26143,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 26294,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 6813,
+     "still_for_an_hour": 26164,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 26310,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 6813,
+     "still_for_an_hour": 26181,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 26323,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 6813,
+     "still_for_an_hour": 26195,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 95,
+    "decided_to_stay": 941,
+    "horizon_reached": 2106,
+    "never_informed": 605,
+    "no_ride_available": 1582,
+    "no_route": 173
+   }
+  },
+  {
+   "arm": "C",
+   "cars": 6139,
+   "cars_crossed": 5979,
+   "crossed": 8908,
+   "gridlock_s": null,
+   "seed": 2008,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5438,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5239,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 3,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8226,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2146,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 9694,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 5814,
+     "still_for_an_hour": 0,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 8692,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 7589,
+     "still_for_an_hour": 0,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 9633,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8697,
+     "still_for_an_hour": 620,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 12747,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8908,
+     "still_for_an_hour": 1249,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 10560,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8908,
+     "still_for_an_hour": 7684,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 10378,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8908,
+     "still_for_an_hour": 9527,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 10067,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8908,
+     "still_for_an_hour": 9822,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 9962,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8908,
+     "still_for_an_hour": 9836,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 9968,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8908,
+     "still_for_an_hour": 9844,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 9982,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8908,
+     "still_for_an_hour": 9854,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 9990,
+     "of_those_on_blocked_roads": 1,
+     "residents_out": 8908,
+     "still_for_an_hour": 9867,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 114,
+    "decided_to_stay": 866,
+    "horizon_reached": 62,
+    "never_informed": 585,
+    "no_ride_available": 1595,
+    "no_route": 185
+   }
+  },
+  {
+   "arm": "C",
+   "cars": 6165,
+   "cars_crossed": 4235,
+   "crossed": 6338,
+   "gridlock_s": null,
+   "seed": 2009,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5483,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5290,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 1,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8351,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2159,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 11712,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 5687,
+     "still_for_an_hour": 0,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 16655,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 5851,
+     "still_for_an_hour": 5435,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 21797,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6292,
+     "still_for_an_hour": 12243,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 27410,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6338,
+     "still_for_an_hour": 17864,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 24791,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6338,
+     "still_for_an_hour": 23294,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 24483,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6338,
+     "still_for_an_hour": 24324,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 24468,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6338,
+     "still_for_an_hour": 24336,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 24481,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6338,
+     "still_for_an_hour": 24354,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 24488,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6338,
+     "still_for_an_hour": 24366,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 24510,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6338,
+     "still_for_an_hour": 24374,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 24517,
+     "of_those_on_blocked_roads": 4,
+     "residents_out": 6338,
+     "still_for_an_hour": 24393,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 112,
+    "decided_to_stay": 822,
+    "horizon_reached": 2682,
+    "never_informed": 582,
+    "no_ride_available": 1605,
+    "no_route": 174
+   }
+  },
+  {
+   "arm": "C",
+   "cars": 6103,
+   "cars_crossed": 4509,
+   "crossed": 6772,
+   "gridlock_s": null,
+   "seed": 2010,
+   "series": [
+    {
+     "cars_on_road": 0,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 0
+    },
+    {
+     "cars_on_road": 5467,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 0,
+     "still_for_an_hour": 0,
+     "t_s": 3600
+    },
+    {
+     "cars_on_road": 5472,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 5,
+     "still_for_an_hour": 0,
+     "t_s": 7200
+    },
+    {
+     "cars_on_road": 8365,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 2090,
+     "still_for_an_hour": 0,
+     "t_s": 10800
+    },
+    {
+     "cars_on_road": 11258,
+     "of_those_on_blocked_roads": 0,
+     "residents_out": 5809,
+     "still_for_an_hour": 0,
+     "t_s": 14400
+    },
+    {
+     "cars_on_road": 15188,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6191,
+     "still_for_an_hour": 3823,
+     "t_s": 18000
+    },
+    {
+     "cars_on_road": 20952,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6711,
+     "still_for_an_hour": 10434,
+     "t_s": 21600
+    },
+    {
+     "cars_on_road": 27207,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6772,
+     "still_for_an_hour": 16381,
+     "t_s": 25200
+    },
+    {
+     "cars_on_road": 24804,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6772,
+     "still_for_an_hour": 23315,
+     "t_s": 28800
+    },
+    {
+     "cars_on_road": 24578,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6772,
+     "still_for_an_hour": 24446,
+     "t_s": 32400
+    },
+    {
+     "cars_on_road": 24597,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6772,
+     "still_for_an_hour": 24460,
+     "t_s": 36000
+    },
+    {
+     "cars_on_road": 24606,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6772,
+     "still_for_an_hour": 24481,
+     "t_s": 39600
+    },
+    {
+     "cars_on_road": 24626,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6772,
+     "still_for_an_hour": 24490,
+     "t_s": 43200
+    },
+    {
+     "cars_on_road": 24642,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6772,
+     "still_for_an_hour": 24508,
+     "t_s": 46800
+    },
+    {
+     "cars_on_road": 24659,
+     "of_those_on_blocked_roads": 34,
+     "residents_out": 6772,
+     "still_for_an_hour": 24527,
+     "t_s": 50400
+    }
+   ],
+   "unresolved": {
+    "cue_not_understood": 118,
+    "decided_to_stay": 921,
+    "horizon_reached": 2169,
+    "never_informed": 565,
+    "no_ride_available": 1596,
+    "no_route": 174
+   }
+  }
+ ]
+}

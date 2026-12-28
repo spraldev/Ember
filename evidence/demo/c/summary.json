@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "disclaimer": "Research simulation • Synthetic population • Unsuitable for live evacuation decisions.",
+  "scenario_id": "studio",
+  "scenario_sha256": "6fc8b1e40c268fbb7d18d26b4b427cb35ad237cd9e804ff48f0e0b7e18e787ab",
+  "mode": "synthetic",
+  "seed": 1842,
+  "t_s": 7200,
+  "finished": true,
+  "persons": {
+    "total": 30611,
+    "accepted": 29726,
+    "accepted_by_deadline": 29531
+  },
+  "by_assistance": {
+    "none": {
+      "total": 26179,
+      "accepted": 25766,
+      "accepted_by_deadline": 25763
+    },
+    "ride": {
+      "total": 4393,
+      "accepted": 3944,
+      "accepted_by_deadline": 3752
+    },
+    "wheelchair": {
+      "total": 39,
+      "accepted": 16,
+      "accepted_by_deadline": 16
+    }
+  },
+  "states": {
+    "at_origin": 0,
+    "waiting": 0,
+    "boarding": 0,
+    "traveling": 0,
+    "transferring": 0,
+    "unloading": 0,
+    "accepted": 29726,
+    "unresolved": 885
+  },
+  "unresolved": {
+    "cue_not_understood": 55,
+    "decided_to_stay": 200,
+    "no_route": 4,
+    "never_informed": 216,
+    "no_ride_available": 360,
+    "horizon_reached": 50
+  },
+  "persons_absent": 0,
+  "persons_crossed": 29002,
+  "persons_late": 195,
+  "persons_possibly_exposed": 30,
+  "civilian_cars": 10246,
+  "civilian_cars_crossed": 10245,
+  "background_vehicles": 2134,
+  "background_vehicles_crossed": 2134,
+  "civilian_clearance_s": null,
+  "full_acceptance_s": null,
+  "p50_accept_s": 2382.0,
+  "p95_accept_s": 4490.0,
+  "requests_total": 568,
+  "requests_done": 358,
+  "standing": {
+    "at_deadline": {
+      "accepted": 29531,
+      "own_car": 7,
+      "ride_under_way": 50,
+      "ride_assigned": 92,
+      "ride_all_busy": 423,
+      "ride_ran_out_of_time": 35,
+      "not_informed": 216,
+      "not_understood": 55,
+      "declined": 200,
+      "preparing": 2
+    },
+    "at_horizon": {
+      "accepted": 29726,
+      "arriving": 50,
+      "own_car": 4,
+      "ride_ran_out_of_time": 358,
+      "ride_unreachable": 2,
+      "not_informed": 216,
+      "not_understood": 55,
+      "declined": 200
+    }
+  },
+  "persons_in_requests": 1154,
+  "trips": 25,
+  "reroutes": 668,
+  "vehicle_moves": 448500,
+  "gridlock_s": null
+}

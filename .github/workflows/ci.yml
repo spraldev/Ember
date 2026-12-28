@@ -1,0 +1,77 @@
+name: ci
+on:
+  push:
+  pull_request:
+  schedule: [{ cron: "0 9 * * *" }]
+permissions: { contents: read }
+env: { CARGO_TERM_COLOR: never }
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo fmt --all -- --check
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+
+  test:
+    strategy:
+      fail-fast: false
+      matrix: { os: [ubuntu-latest, macos-latest], mode: ["", "--release"] }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --workspace --locked ${{ matrix.mode }}
+      - run: cargo test --workspace --doc --locked ${{ matrix.mode }}
+
+  # Cold start from documented inputs, then without a network.
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo fetch --locked
+      - run: ./scripts/demo-offline.sh
+
+  contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: ./scripts/check-bindings.sh
+      - run: cargo test --workspace --locked -- --list
+      - run: ./scripts/check-test-matrix.sh
+
+  tauri-example:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --locked
+        working-directory: examples/tauri-integration
+
+  # The desktop app: its Rust tests, its real pages against the real engine, and the acceptance run
+  # that compares it with the command line.
+  desktop:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cargo test --release --locked --manifest-path desktop/src-tauri/Cargo.toml
+      - run: cargo build --release --locked --manifest-path desktop/src-tauri/Cargo.toml --example bridge
+      - run: node --test --test-timeout=300000 desktop/ui-tests/*.test.mjs
+      - run: scripts/acceptance.py
+
+  # Kept apart: external tools, public downloads, long searches. A failure here says so without
+  # hiding behind, or blocking, the jobs above.
+  external:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m venv .sumo && .sumo/bin/pip install eclipse-sumo==1.26.0
+      - run: SUMO_BIN=$(ls -d $PWD/.sumo/lib/python3*/site-packages/sumo/bin) scripts/sumo/compare.py --require --out /tmp/sumo
+      - run: LCO_FUZZ_CASES=20000 cargo test --release --locked -p lco-engine --test fuzz
+      - run: scripts/mutants.py --jobs 1
+      - run: ./scripts/verify-historical.sh

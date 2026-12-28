@@ -1,0 +1,70 @@
+/* raised and recessed surfaces lit from above and only on screens
+   layout lives in the other files and nothing here moves anything */
+@media screen{
+:root{
+--raise:inset 0 1px 0 #fff,0 0 0 1px #302b2014,0 1px 1px #26221629,0 2px 0 #cfccc2,0 4px 7px #2a22171f;
+--panel-raise:inset 0 1px 0 #fff,0 1px 1px #322d2326,0 2px 0 #cdc9bf,0 6px 11px #3a322217,0 14px 30px #3f37241a;
+--float:inset 0 1px 0 #fff,0 1px 1px #26221633,0 3px 0 #c7c3b9,0 7px 12px #2a221733,0 16px 30px #26221626;
+--well:inset 0 1px 3px #302a1e33,inset 0 0 0 1px #302a1e0f,0 1px 0 #fff;
+--face:linear-gradient(#fffefb,#efeee8);
+--face-dark:linear-gradient(#41423d,#232420);
+--face-red:linear-gradient(#ea4b38,#d02f1d);
+--sheet:linear-gradient(165deg,#fffefb,#f8f7f2)}
+main:not(.map){background:linear-gradient(170deg,#f3f2ec,#e7e5dd 85%)}
+
+/* header and the panels around the map cast onto what lies below them */
+body>header{position:relative;z-index:3;border-bottom:0;background:linear-gradient(#fffefc,#f4f3ed);box-shadow:inset 0 1px 0 #fff,0 1px 0 #cfccc2,0 3px 10px #362b1721}
+nav .active:after{bottom:0;height:3px;border-radius:3px 3px 0 0;background:linear-gradient(#ea4b38,#d02f1d);box-shadow:0 -1px 4px #db392640}
+.brand svg{filter:drop-shadow(0 1px 0 #8f1d1059) drop-shadow(0 2px 2px #8f1d1033)}
+.mode button:hover{background:var(--face);box-shadow:var(--raise)}
+.side{position:relative;z-index:2;border-right:0;background:linear-gradient(90deg,#fefdfa,#faf9f4);box-shadow:inset -1px 0 0 #fff,1px 0 0 #cbc7bc,4px 0 14px #2a221729}
+.sidefoot{border-top:0;background:linear-gradient(#fbfaf6,#f1f0ea);box-shadow:inset 0 1px 0 #fff,0 -1px 0 #dbd8ce,0 -5px 12px #3a322212}
+.dock{position:relative;z-index:1;border-top:0;background:linear-gradient(#fefdfa,#f3f2ec);box-shadow:inset 0 1px 0 #fff,0 -1px 0 #cbc7bc,0 -4px 12px #2a22171f}
+.side section,.headline,#additional{border-top-color:#dbd8ce;box-shadow:inset 0 1px 0 #fff}
+#viewport.stage{background:radial-gradient(ellipse at 50% 40%,#f6f5f0,#e6e4db)}
+
+/* buttons stand up and go down when pressed */
+.soft,.dark,.red,.primary{border:0;transition:background-color .12s,color .12s,transform .06s,box-shadow .06s,filter .12s}
+.soft{background:var(--face);box-shadow:var(--raise)}
+.soft:hover:not(:disabled){background:linear-gradient(#fff,#f6f5f0)}
+.dark,.soft.on,.soft.on:hover:not(:disabled),.mapbar .on,.maptools .on{color:#fff;background:var(--face-dark);box-shadow:inset 0 1px 0 #ffffff3d,0 1px 1px #0003,0 2px 0 #121310,0 4px 7px #14141033}
+.dark:hover:not(:disabled){background:linear-gradient(#4d4e48,#2d2e2a)}
+.red,.primary{background:var(--face-red);text-shadow:0 1px 0 #8f1d1066;box-shadow:inset 0 1px 0 #ffffff66,0 1px 1px #7a190e59,0 2px 0 #a32617,0 5px 9px #95231038}
+.primary{box-shadow:inset 0 1px 0 #ffffff66,0 1px 1px #7a190e59,0 3px 0 #a32617,0 7px 13px #95231040}
+.red:hover:not(:disabled),.primary:hover:not(:disabled){background:linear-gradient(#e2432f,#c12917)}
+.soft:active:not(:disabled),.dark:active:not(:disabled),.red:active:not(:disabled),.primary:active:not(:disabled){transform:translateY(2px);box-shadow:inset 0 2px 5px #0000003d,0 0 0 1px #302b2014}
+
+/* what is typed into is cut into the panel and what opens a list stands on it */
+input:not([type=range],[type=checkbox],[type=file]){border-color:#d5d2c8;background:linear-gradient(#f4f3ed,#fdfcf9);box-shadow:inset 0 1px 3px #302a1e2e,0 1px 0 #fff}
+select{border:0;box-shadow:var(--raise);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%235f615c' stroke-width='1.5'/%3E%3C/svg%3E"),var(--face);background-position:right 10px center,0 0;background-repeat:no-repeat}
+.tabs,.segments{background:#e4e2d9;box-shadow:var(--well)}
+.tabs .on,.segments .on{background:var(--face);box-shadow:var(--raise)}
+.progress,.stack{background:#d9d6cc;box-shadow:var(--well)}
+.progress{height:7px;border-radius:5px}
+.progress i{border-radius:5px;background:linear-gradient(#ee5a47,#cf2f1d);box-shadow:inset 0 1px 0 #ffffff59}
+.stack{height:10px;border-radius:6px}
+.stack i{box-shadow:inset 0 1px 0 #ffffff4d,inset 0 -1px 0 #0000001f}
+.dot,.key{box-shadow:inset 0 1px 0 #ffffff59,0 1px 1px #0003}
+input[type=range]{background:linear-gradient(#bfbcb1,#d9d6cc) center/100% 5px no-repeat}
+input[type=range]::-webkit-slider-thumb{width:16px;height:20px;border:1px solid #a9a79d;border-radius:4px;background:linear-gradient(90deg,transparent 43%,#918e84 44% 55%,transparent 56%) center/100% 50% no-repeat,linear-gradient(135deg,#fff,#e3e1d8);box-shadow:inset 0 1px 0 #fff,0 1px 0 #a39f95,0 3px 5px #19170d38}
+
+/* sheets and what floats over the map */
+.sheet{border-color:#e3e0d7;background:var(--sheet);box-shadow:var(--panel-raise)}
+.sheet+.sheet,.space{margin-top:18px}.grid>.sheet+.sheet{margin-top:0}
+.paper{border:0;border-radius:4px;background:#fffefb;box-shadow:0 1px 2px #25221926,0 5px 0 -1px #f5f4ee,0 6px 2px -1px #27261e36,0 11px 0 -3px #fdfcf8,0 12px 1px -3px #27261e20,0 18px 38px #26241621}
+.mapbar,.maptools,.layers,.hint{border:0;background:var(--sheet);box-shadow:var(--float)}
+.mapbar button:hover:not(.on),.maptools button:hover:not(.on){background:#e9e7df}
+.pin{background:var(--face-dark);box-shadow:inset 0 1px 0 #ffffff40,0 1px 0 #121310,0 3px 6px #14141059}
+.pin:hover{background:var(--face-red)}
+#marks .way,#marks .household{background:linear-gradient(#fffefa,#f0eee6);box-shadow:inset 0 1px 0 #fff,0 0 0 1px #302b2026,0 2px 0 #c2beb2,0 3px 6px #2a221740}
+#marks .way:hover,#marks .shut,#marks .household:hover{color:#fff;background:var(--face-red);box-shadow:inset 0 1px 0 #ffffff59,0 2px 0 #a32617,0 3px 6px #95231040}
+#marks .site{background:var(--face-dark);box-shadow:inset 0 1px 0 #ffffff4d,0 0 0 2px #fffdf7,0 3px 5px 1px #2a221766}
+#marks .shelter{background:linear-gradient(#4b9870,#2d6849)}
+#marks .site:hover{background:var(--face-red)}
+.mini{border:0;box-shadow:0 1px 0 #fff,0 0 0 1px #302b201f}
+.mini:after,#viewport:after{content:'';position:absolute;inset:0;pointer-events:none;border-radius:inherit;box-shadow:inset 0 2px 7px #1b180f47}
+#viewport:after{box-shadow:inset 0 5px 12px -5px #1b180f4d}
+dialog{border:0;background:var(--sheet);box-shadow:inset 0 1px 0 #fff,0 1px 1px #26221640,0 4px 0 #c7c3b9,0 24px 60px #1b180f66}
+dialog>.row{background:linear-gradient(#fffefc,#f7f6f1);box-shadow:inset 0 1px 0 #fff}
+#msg{background:var(--face-dark);box-shadow:inset 0 1px 0 #ffffff33,0 2px 0 #121310,0 10px 24px #14141059}
+}

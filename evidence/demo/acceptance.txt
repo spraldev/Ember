@@ -1,0 +1,67 @@
+
+A. Every car left. Who is waiting?  (scenarios/no-ride.toml, seed 7, branch at second 300)
+  ok   no van: cars out, cars, people arrived, people: [10, 10, 20, 24]
+  ok   one staffed van: the same: [10, 10, 24, 24]
+  ok   people whose outcome differs: ['resident-1', 'resident-2', 'resident-3', 'resident-4']
+  ok   they left and arrived after the van came
+  ok   everyone, every request and every trip join up: [0, 0]
+  ok   desktop and command line, no van: identical people, requests and trips: [True, True, True]
+  ok   desktop and command line, van: identical people, requests and trips: [True, True, True]
+
+B. Three plans, one fleet  (scenarios/shared-vans.toml)
+  ok   4 vans, 4 drivers, 15 min: riders served, recounted, best possible by hand: [8, 8, 8]
+  ok   4 vans, 4 drivers, 15 min: schedule keeps every rule: []
+  ok   4 vans, 4 drivers, 15 min: proof: infeasible
+  ok   5 vans, 5 drivers, 15 min: riders served, recounted, best possible by hand: [10, 10, 10]
+  ok   5 vans, 5 drivers, 15 min: schedule keeps every rule: []
+  ok   5 vans, 5 drivers, 15 min: proof: infeasible
+  ok   6 vans, 6 drivers, 15 min: riders served, recounted, best possible by hand: [12, 12, 12]
+  ok   6 vans, 6 drivers, 15 min: schedule keeps every rule: []
+  ok   6 vans, 6 drivers, 15 min: proof: feasible
+  ok   4 vans, 6 drivers, 15 min: riders served, recounted, best possible by hand: [8, 8, 8]
+  ok   4 vans, 6 drivers, 15 min: schedule keeps every rule: []
+  ok   4 vans, 6 drivers, 15 min: proof: infeasible
+  ok   4 vans, 4 drivers, 23 min: riders served, recounted, best possible by hand: [8, 8, 8]
+  ok   4 vans, 4 drivers, 23 min: schedule keeps every rule: []
+  ok   4 vans, 4 drivers, 23 min: proof: infeasible
+  ok   4 vans, 4 drivers, 24 min: riders served, recounted, best possible by hand: [12, 12, 12]
+  ok   4 vans, 4 drivers, 24 min: schedule keeps every rule: []
+  ok   4 vans, 4 drivers, 24 min: proof: feasible
+  ok   alone and in pairs, served: [4, 4, 4, 8, 8, 8, 8]
+  ok   two staffed vans are the smallest addition that works: [('2', '12')]
+  ok   desktop and command line, 4 vans, 15 min: same schedule and proof
+  ok   desktop and command line, 6 vans, 15 min: same schedule and proof
+  ok   desktop and command line, 4 vans, 24 min: same schedule and proof
+
+Bound  (scenarios/cut.toml)
+  ok   verified bound, sum of the cut, maximum flow by hand: [8, 8, 8]
+
+C. Town planning exercise  (bundled Altadena map, synthetic people)
+  ok   desktop and command line, as set: identical people, requests, trips and totals: [True, True, True, True]
+  ok   as set: everyone, every request and every trip join up: 0
+       29,531 of 30,611 people out by the deadline, 10,245 of 10,246 cars out
+  ok   desktop and command line, with the selected projects: identical people, requests, trips and totals: [True, True, True, True]
+  ok   with the selected projects: everyone, every request and every trip join up: 0
+       29,903 of 30,611 people out by the deadline, 10,245 of 10,246 cars out
+  ok   both plans have the same people
+  ok   same random draws: only families at a school are ready earlier, by the ten minutes the school project removes: {(True, -600), (False, 0)}
+
+Same answer with one thread and with all
+  ok   100 paired runs
+  ok   a long job is cancelled within two seconds: ('cancelled', True)
+  ok   a cancelled search ends as cancelled, or was already complete
+
+Damaged results are noticed
+  ok   the audit finds a person without their request (truncated demand)
+  ok   the audit finds a wrong denominator
+  ok   the audit finds a removed person
+  ok   the audit finds a passenger delivered twice
+  ok   checksums find an edited file: [True, False]
+  ok   a branch from an edited run is refused: 8
+  ok   a schedule for six vans is not accepted for four: ['unknown van or driver']
+  ok   a schedule for 24 minutes is not accepted for 15
+  ok   a finished result is not reused for other input
+  ok   nor overwritten: 6
+  ok   the engine's verifiers refuse a proof or schedule of other inputs: [0, 2]
+
+51 of 51 checks passed in 16 s. Files: runs/acceptance

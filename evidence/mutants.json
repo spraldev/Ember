@@ -1,0 +1,203 @@
+[
+ {
+  "mutant": "deadline_le_to_lt",
+  "file": "crates/sim/src/outcome.rs",
+  "status": "caught",
+  "tests": [
+   "accepted_exactly_at_the_deadline_is_on_time"
+  ],
+  "seconds": 7.7
+ },
+ {
+  "mutant": "deadline_lt_in_fleet",
+  "file": "crates/fleet/src/model.rs",
+  "status": "caught",
+  "tests": [
+   "unloading_may_end_exactly_when_the_door_closes"
+  ],
+  "seconds": 33.0
+ },
+ {
+  "mutant": "double_a_seat",
+  "file": "crates/fleet/src/model.rs",
+  "status": "caught",
+  "tests": [
+   "a_part_filled_last_load_still_travels",
+   "a_party_at_the_edge_of_a_load_is_never_split",
+   "a_party_larger_than_every_vehicle_is_called_incompatible_not_late",
+   "a_small_search_window_delays_people_but_forgets_nobody",
+   "exact_matches_brute_force",
+   "full_parties_beyond_any_old_limit_are_represented_and_served",
+   "larger_demand_with_enough_buses_is_served_completely",
+   "late_parties_are_collected_or_told_apart_from_the_ones_left_in_the_queue",
+   "losing_a_bus_puts_its_share_back_into_the_queue",
+   "random_systems_0_to_299_keep_every_ledger",
+   "random_systems_300_to_599_keep_every_ledger",
+   "random_systems_600_to_899_keep_every_ledger",
+   "random_systems_900_to_1199_keep_every_ledger",
+   "single_riders_fill_fourteen_buses_and_thirteen_leave_one_behind",
+   "stopping_and_going_on_changes_nothing",
+   "t09_06_convertible_layout_loses_seats",
+   "t09_08_inseparable_oversized_party_rejected"
+  ],
+  "seconds": 13.1
+ },
+ {
+  "mutant": "double_a_wheelchair_place",
+  "file": "crates/fleet/src/model.rs",
+  "status": "caught",
+  "tests": [
+   "a_plan_left_undecided_on_its_own_is_not_called_a_failure",
+   "a_schedule_of_other_inputs_is_rejected",
+   "a_suggested_schedule_is_checked_first",
+   "every_resolving_repair_carries_a_schedule_that_holds",
+   "exact_matches_brute_force",
+   "flagship_simulation_serves_eight_ten_and_twelve",
+   "flagship_trips_replay_through_the_verifier",
+   "more_vans_no_longer_leave_the_old_answer_in_place",
+   "optimiser_finds_the_two_van_repair",
+   "random_systems_0_to_299_keep_every_ledger",
+   "random_systems_300_to_599_keep_every_ledger",
+   "random_systems_600_to_899_keep_every_ledger",
+   "random_systems_900_to_1199_keep_every_ledger",
+   "removals_in_a_branch_match_a_run_without_the_resource",
+   "removing_a_van_mid_trip_keeps_every_rider_accounted_for",
+   "t09_18_one_second_late_fails",
+   "t10_09_abc_serves_8_of_12",
+   "t10_11_second_unloading_at_24",
+   "t10_12_fifteen_minutes_excludes_a_second_trip",
+   "t10_13_one_extra_staffed_van_serves_10",
+   "t10_15_two_extra_unstaffed_vans_serve_8",
+   "t10_17_removing_any_site_clears_conflict",
+   "t10_19_shared_driver_conflict_identified",
+   "t10_21_exhausted_search_returns_unknown",
+   "t10_23_tampered_overlapping_witness_rejected"
+  ],
+  "seconds": 13.7
+ },
+ {
+  "mutant": "drop_queued_seconds",
+  "file": "crates/traffic/src/detector.rs",
+  "status": "caught",
+  "tests": [
+   "cars_still_waiting_at_the_line_are_measured_while_they_wait",
+   "detector::tests::a_span_that_reaches_the_stop_line_owns_the_queue",
+   "detector::tests::a_stop_over_several_bins_is_split_at_their_edges",
+   "detector::tests::adjacent_spans_share_every_vehicle_second_without_duplication",
+   "detector::tests::t13_02_occupied_stationary_is_zero",
+   "detector::tests::t13_03_moving_and_stopped_vehicle_seconds_give_5_mps",
+   "detector::tests::t13_05_stopped_queue_is_included",
+   "speed_is_distance_over_time_with_the_stops_in_it"
+  ],
+  "seconds": 29.2
+ },
+ {
+  "mutant": "duplicate_a_page",
+  "file": "crates/ingest/src/pages.rs",
+  "status": "caught",
+  "tests": [
+   "pages::tests::t02_23_truncated_pagination_is_detected"
+  ],
+  "seconds": 11.5
+ },
+ {
+  "mutant": "duplicate_a_source",
+  "file": "crates/bounds/src/relax.rs",
+  "status": "caught",
+  "tests": [
+   "node_names_cannot_collide_with_internal_arcs",
+   "t11_02_no_path_leaves_everyone_deficient",
+   "t11_03_deadline_5_gives_8",
+   "t11_06_deadline_before_first_transit_gives_0",
+   "t11_21_relaxed_pass_is_inconclusive",
+   "t11_24_later_release_cannot_raise_relaxed_flow"
+  ],
+  "seconds": 3.2
+ },
+ {
+  "mutant": "erase_blocked_occupant",
+  "file": "crates/traffic/src/kernel.rs",
+  "status": "caught",
+  "tests": [
+   "random_systems_0_to_299_keep_every_ledger",
+   "random_systems_300_to_599_keep_every_ledger",
+   "random_systems_600_to_899_keep_every_ledger",
+   "random_systems_900_to_1199_keep_every_ledger",
+   "random_systems_conserve_vehicles",
+   "t05_14_two_pcu_bus_served_after_four_half_credits",
+   "t06_22_reopening_permits_recovery",
+   "t07_22_hard_blockage_retains_occupant"
+  ],
+  "seconds": 5.1
+ },
+ {
+  "mutant": "leak_future_closure",
+  "file": "crates/sim/src/sim.rs",
+  "status": "caught",
+  "tests": [
+   "a_barrier_that_nobody_announced_is_a_blockage",
+   "a_future_closure_leaves_earlier_choices_unchanged"
+  ],
+  "seconds": 8.8
+ },
+ {
+  "mutant": "reset_a_credit",
+  "file": "crates/traffic/src/kernel.rs",
+  "status": "caught",
+  "tests": [
+   "saturation_flow_and_free_flow_time_do_not_depend_on_cell_size"
+  ],
+  "seconds": 8.1
+ },
+ {
+  "mutant": "reuse_a_driver",
+  "file": "crates/fleet/src/heuristic.rs",
+  "status": "caught",
+  "tests": [
+   "a_part_filled_last_load_still_travels",
+   "a_party_at_the_edge_of_a_load_is_never_split",
+   "a_small_search_window_delays_people_but_forgets_nobody",
+   "a_suggested_schedule_is_checked_first",
+   "exact_matches_brute_force",
+   "flagship_simulation_serves_eight_ten_and_twelve",
+   "flagship_trips_replay_through_the_verifier",
+   "full_parties_beyond_any_old_limit_are_represented_and_served",
+   "larger_demand_with_enough_buses_is_served_completely",
+   "losing_a_bus_puts_its_share_back_into_the_queue",
+   "more_vans_no_longer_leave_the_old_answer_in_place",
+   "optimiser_finds_the_two_van_repair",
+   "random_systems_0_to_299_keep_every_ledger",
+   "random_systems_300_to_599_keep_every_ledger",
+   "random_systems_600_to_899_keep_every_ledger",
+   "random_systems_900_to_1199_keep_every_ledger",
+   "removals_in_a_branch_match_a_run_without_the_resource",
+   "removing_a_van_mid_trip_keeps_every_rider_accounted_for",
+   "single_riders_fill_fourteen_buses_and_thirteen_leave_one_behind",
+   "t10_21_exhausted_search_returns_unknown",
+   "t10_24_exact_objective_dominates_heuristic",
+   "unused_resources_never_cost_a_rider"
+  ],
+  "seconds": 79.5
+ },
+ {
+  "mutant": "reuse_a_driver_exact",
+  "file": "crates/fleet/src/exact.rs",
+  "status": "caught",
+  "tests": [
+   "exact::tests::every_driver_assignment_is_listed_once_and_no_driver_twice",
+   "exact_matches_brute_force",
+   "no_budget_is_never_reported_as_impossible",
+   "the_bound_is_never_below_what_can_be_done"
+  ],
+  "seconds": 15.1
+ },
+ {
+  "mutant": "reverse_a_direction",
+  "file": "crates/ingest/src/network.rs",
+  "status": "caught",
+  "tests": [
+   "t02_06_oneway_minus_one_reverses_the_road"
+  ],
+  "seconds": 36.3
+ }
+]

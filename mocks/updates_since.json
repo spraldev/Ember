@@ -1,0 +1,208 @@
+{
+  "request": {
+    "limit": 20,
+    "run": "run-mock-4",
+    "since_seq": 0
+  },
+  "response": {
+    "events": [
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 0,
+        "subject": "person-000-0",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 1,
+        "subject": "person-000-1",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 2,
+        "subject": "person-000-2",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 3,
+        "subject": "person-000-3",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 4,
+        "subject": "person-001-0",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 5,
+        "subject": "person-001-1",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 6,
+        "subject": "person-001-2",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 7,
+        "subject": "person-002-0",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 8,
+        "subject": "person-002-1",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 9,
+        "subject": "person-003-0",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 10,
+        "subject": "person-004-0",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 11,
+        "subject": "person-004-1",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 12,
+        "subject": "person-004-2",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 13,
+        "subject": "person-004-3",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 14,
+        "subject": "person-005-0",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 15,
+        "subject": "person-005-1",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 16,
+        "subject": "person-005-2",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 17,
+        "subject": "person-006-0",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 18,
+        "subject": "person-006-1",
+        "tick": 0,
+        "to": "at_origin"
+      },
+      {
+        "from": "",
+        "kind": "person",
+        "reason": "start",
+        "seq": 19,
+        "subject": "person-007-0",
+        "tick": 0,
+        "to": "at_origin"
+      }
+    ],
+    "frames": 51,
+    "gap": false,
+    "more": true,
+    "next_seq": 20,
+    "people": {
+      "accepted": 69,
+      "at_origin": 278,
+      "boarding": 2,
+      "transferring": 12,
+      "traveling": 20,
+      "unloading": 0,
+      "unresolved": 0,
+      "waiting": 21
+    },
+    "run": "run-mock-4",
+    "state": "paused",
+    "t_s": 1500.0
+  }
+}

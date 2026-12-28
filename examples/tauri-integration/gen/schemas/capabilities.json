@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Lets the main window use channels and the commands of this app.","local":true,"windows":["main"],"permissions":["core:default"]}}

@@ -1,0 +1,21 @@
+# Patch for lco branch: one staffed four-seat van appears at the yard.
+[[patch]]
+op = "add_vehicle"
+[patch.vehicle]
+id = "rescue-van"
+provider = "community-transport"
+depot = "bus-yard"
+class = "van"
+pcu = 1.5
+seat_layouts = [{ seats = 4, wheelchairs = 0 }]
+shift_start_s = 0
+shift_end_s = 7200
+fictional = true
+
+[[patch]]
+op = "add_crew"
+[patch.crew]
+id = "rescue-driver"
+shift_start_s = 0
+shift_end_s = 7200
+fictional = true
